@@ -33,5 +33,5 @@ This task would be so much easier and consumer-friendly if terms of service, pri
 
 ## LICENSE
 
-All content within this repository is governed by the license in the `LICENSE` file, with the exception of any and all content within the `companies` directory, which is under copyright of its respective owners.
+All content within this repository is governed by the license in the `LICENSE` file, with the exception of any and all content within the `domains` directory, which is under copyright of its respective owners.
 
