@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from dataclasses import dataclass, field
 
 from bs4 import BeautifulSoup
 
@@ -44,8 +45,73 @@ def _match_header(header: str) -> str | None:
     return None
 
 
-def split_legaltxt(text: str) -> dict[str, str]:
-    """Split a legal.txt into {doc_key: section_text} for recognized sections.
+@dataclass
+class LegalTxtDoc:
+    key: str                       # e.g. "tos", "pp", "tos-corporate"
+    metadata: dict[str, str] = field(default_factory=dict)  # title, covers, updated, ...
+    body: str = ""
+
+
+@dataclass
+class LegalTxt:
+    version: str                   # standard semver, e.g. "1.0.0"
+    standard_date: str             # YYYYMMDD
+    docs: dict[str, LegalTxtDoc]
+
+
+_DOC_HEADER = re.compile(r"^==\s*doc:\s*([A-Za-z0-9-]+)\s*==\s*$", re.MULTILINE)
+_META = re.compile(r"^([A-Za-z][A-Za-z0-9_-]*):\s*(.*)$")
+
+
+def detect_legaltxt_version(text: str) -> int:
+    """Return 2 if text uses the '== doc: ... ==' v2 format, else 1."""
+    return 2 if _DOC_HEADER.search(text) else 1
+
+
+def parse_legaltxt_v2(text: str) -> LegalTxt:
+    """Parse a v2 legal.txt (CRLF normalized; see README spec).
+
+    Sections: '== doc: <key> ==', then 'key: value' metadata lines, then a
+    '--' separator line, then the body. The 'legal-txt' doc carries the
+    standard revision in its 'standard:' metadata as '<semver> (<YYYYMMDD>)'.
+    Doc keys may carry a variant suffix, e.g. 'tos-corporate'.
+    """
+    text = text.replace("\r\n", "\n")
+    docs: dict[str, LegalTxtDoc] = {}
+    version, standard_date = "", ""
+    current: LegalTxtDoc | None = None
+    in_body = False
+    for line in text.split("\n"):
+        m = _DOC_HEADER.match(line.strip())
+        if m:
+            current = LegalTxtDoc(key=m.group(1))
+            docs[current.key] = current
+            in_body = False
+            continue
+        if current is None:
+            continue
+        if not in_body:
+            if line.strip() == "--":
+                in_body = True
+                continue
+            mm = _META.match(line.strip())
+            if mm:
+                current.metadata[mm.group(1).lower()] = mm.group(2).strip()
+                continue
+        current.body += line + "\n"
+    lt = docs.pop("legal-txt", None)
+    if lt:
+        std = lt.metadata.get("standard", "")
+        m = re.match(r"([0-9]+\.[0-9]+\.[0-9]+)\s*\((\d{8})\)", std)
+        if m:
+            version, standard_date = m.group(1), m.group(2)
+    for doc in docs.values():
+        doc.body = doc.body.strip() + "\n"
+    return LegalTxt(version=version, standard_date=standard_date, docs=docs)
+
+
+def split_legaltxt_v1(text: str) -> dict[str, str]:
+    """Split a v1 legal.txt ('#'-header) into {doc_key: section_text}.
 
     Sections whose header does not map to a known doc type are skipped here;
     they remain available in the whole legal.txt file.
@@ -72,3 +138,10 @@ def split_legaltxt(text: str) -> dict[str, str]:
         for k, v in sections.items()
         if any(l.strip() for l in v)
     }
+
+
+def split_legaltxt(text: str) -> dict[str, str]:
+    """Split a legal.txt (v2 preferred, v1 fallback) into {doc_key: body}."""
+    if detect_legaltxt_version(text) == 2:
+        return {k: d.body for k, d in parse_legaltxt_v2(text).docs.items()}
+    return split_legaltxt_v1(text)
