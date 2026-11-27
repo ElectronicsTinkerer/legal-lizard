@@ -6,17 +6,6 @@ from dataclasses import dataclass, field
 
 from bs4 import BeautifulSoup
 
-# Header text in legal.txt -> output doc key. Order matters (first match wins).
-HEADER_TO_DOC = [
-    ("terms of service", "tos"),
-    ("terms and conditions", "tos"),
-    ("acceptable use", "aup"),
-    ("privacy", "pp"),
-    ("cookie", "cp"),
-    ("code of conduct", "coc"),
-]
-
-
 def html_to_text(html: str) -> str:
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript"]):
@@ -37,14 +26,6 @@ def looks_like_html(text: str, content_type: str = "") -> bool:
     return sample.startswith("<!doctype") or "<html" in sample or "<body" in sample
 
 
-def _match_header(header: str) -> str | None:
-    h = header.lower()
-    for needle, key in HEADER_TO_DOC:
-        if needle in h:
-            return key
-    return None
-
-
 @dataclass
 class LegalTxtDoc:
     key: str                       # e.g. "tos", "pp", "tos-corporate"
@@ -63,13 +44,8 @@ _DOC_HEADER = re.compile(r"^==\s*doc:\s*([A-Za-z0-9-]+)\s*==\s*$", re.MULTILINE)
 _META = re.compile(r"^([A-Za-z][A-Za-z0-9_-]*):\s*(.*)$")
 
 
-def detect_legaltxt_version(text: str) -> int:
-    """Return 2 if text uses the '== doc: ... ==' v2 format, else 1."""
-    return 2 if _DOC_HEADER.search(text) else 1
-
-
-def parse_legaltxt_v2(text: str) -> LegalTxt:
-    """Parse a v2 legal.txt (CRLF normalized; see README spec).
+def parse_legaltxt(text: str) -> LegalTxt:
+    """Parse a v1 legal.txt (CRLF normalized; see README spec).
 
     Sections: '== doc: <key> ==', then 'key: value' metadata lines, then a
     '--' separator line, then the body. The 'legal-txt' doc carries the
@@ -110,38 +86,6 @@ def parse_legaltxt_v2(text: str) -> LegalTxt:
     return LegalTxt(version=version, standard_date=standard_date, docs=docs)
 
 
-def split_legaltxt_v1(text: str) -> dict[str, str]:
-    """Split a v1 legal.txt ('#'-header) into {doc_key: section_text}.
-
-    Sections whose header does not map to a known doc type are skipped here;
-    they remain available in the whole legal.txt file.
-    """
-    sections: dict[str, list[str]] = {}
-    current: str | None = None
-    for line in text.splitlines():
-        stripped = line.strip()
-        if stripped.startswith("#"):
-            content = stripped.lstrip("#").strip()
-            if not content:
-                continue  # banner line of #'s: separator only, not a terminator
-            key = _match_header(content)
-            if key:
-                current = key
-                sections.setdefault(key, [])
-            # Unrecognized '#' comment lines (e.g. '# Covers: *.x.org')
-            # do not end the current section.
-            continue
-        if current:
-            sections[current].append(line)
-    return {
-        k: "\n".join(v).strip() + "\n"
-        for k, v in sections.items()
-        if any(l.strip() for l in v)
-    }
-
-
 def split_legaltxt(text: str) -> dict[str, str]:
-    """Split a legal.txt (v2 preferred, v1 fallback) into {doc_key: body}."""
-    if detect_legaltxt_version(text) == 2:
-        return {k: d.body for k, d in parse_legaltxt_v2(text).docs.items()}
-    return split_legaltxt_v1(text)
+    """Split a legal.txt into {doc_key: body}."""
+    return {k: d.body for k, d in parse_legaltxt(text).docs.items()}

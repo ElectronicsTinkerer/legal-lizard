@@ -7,7 +7,7 @@ from pathlib import Path
 from .config import load_config
 from .fetch import FetchError, PoliteFetcher
 from .format import sentence_per_line
-from .parse import detect_legaltxt_version, html_to_text, looks_like_html, parse_legaltxt_v2, split_legaltxt
+from .parse import html_to_text, looks_like_html, parse_legaltxt, split_legaltxt
 from .writer import write_if_changed
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
@@ -74,9 +74,8 @@ def main(argv: list[str] | None = None) -> int:
                 if is_legaltxt and result == "written":
                     # legal.txt is saved whole above; also split its sections
                     # into per-type files (e.g. tos.txt, tos-corporate.txt).
-                    if detect_legaltxt_version(raw) == 2:
-                        lt = parse_legaltxt_v2(raw)
-                        print(f"legal.txt standard: {lt.version} ({lt.standard_date})")
+                    lt = parse_legaltxt(raw)
+                    print(f"legal.txt standard: {lt.version} ({lt.standard_date})")
                     for key, section in split_legaltxt(raw).items():
                         section_dest = org_dir / f"{key}.txt"
                         formatted = sentence_per_line(section)

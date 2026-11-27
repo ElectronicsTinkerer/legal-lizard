@@ -5,13 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from legal_lizard.config import domain_from_key, load_config
 from legal_lizard.format import sentence_per_line
-from legal_lizard.parse import (
-    detect_legaltxt_version,
-    html_to_text,
-    looks_like_html,
-    parse_legaltxt_v2,
-    split_legaltxt,
-)
+from legal_lizard.parse import html_to_text, looks_like_html, parse_legaltxt, split_legaltxt
 from legal_lizard.writer import write_if_changed
 
 SAMPLE_HTML = """
@@ -22,20 +16,25 @@ SAMPLE_HTML = """
 </body></html>
 """
 
-SAMPLE_LEGALTXT = """################################
-# TERMS OF SERVICE
-# Covers: *.example.org
-################################
-Last updated: 2026-01-01
-
-1. You agree to these terms. We may change them at any time.
-
-################################
-# PRIVACY POLICY
-# Covers: *.example.org
-################################
-We collect basic request data. We protect it.
-"""
+SAMPLE_LEGALTXT = (
+    "== doc: legal-txt ==\r\n"
+    "title: legal.txt\r\n"
+    "standard: 1.0.0 (20261127)\r\n"
+    "--\r\n"
+    "\r\n"
+    "== doc: tos ==\r\n"
+    "title: Terms of Service\r\n"
+    "covers: *.example.org\r\n"
+    "updated: 2026-01-01\r\n"
+    "--\r\n"
+    "1. You agree to these terms. We may change them at any time.\r\n"
+    "\r\n"
+    "== doc: pp ==\r\n"
+    "title: Privacy Policy\r\n"
+    "covers: *.example.org\r\n"
+    "--\r\n"
+    "We collect basic request data. We protect it.\r\n"
+)
 
 
 def test_domain_from_key():
@@ -113,39 +112,20 @@ def test_split_legaltxt_maps_sections():
     assert "Covers" not in sections["tos"]
 
 
-SAMPLE_LEGALTXT_V2 = (
-    "== doc: legal-txt ==\r\n"
-    "title: legal.txt\r\n"
-    "standard: 1.0.0 (20261127)\r\n"
-    "--\r\n"
-    "\r\n"
+SAMPLE_LEGALTXT_VARIANTS = (
     "== doc: tos ==\r\n"
     "title: Terms of Service\r\n"
-    "covers: *.example.org\r\n"
-    "updated: 2026-01-01\r\n"
     "--\r\n"
-    "You agree to these terms. We may change them.\r\n"
-    "\r\n"
+    "General terms.\r\n"
     "== doc: tos-corporate ==\r\n"
     "title: Corporate Terms of Service\r\n"
     "--\r\n"
     "Corporate users agree to more.\r\n"
-    "\r\n"
-    "== doc: pp ==\r\n"
-    "title: Privacy Policy\r\n"
-    "updated: 2023-07-08\r\n"
-    "--\r\n"
-    "We collect basic request data. We protect it.\r\n"
 )
 
 
-def test_detect_legaltxt_version():
-    assert detect_legaltxt_version(SAMPLE_LEGALTXT_V2) == 2
-    assert detect_legaltxt_version(SAMPLE_LEGALTXT) == 1
-
-
-def test_parse_legaltxt_v2_metadata_and_standard():
-    lt = parse_legaltxt_v2(SAMPLE_LEGALTXT_V2)
+def test_parse_legaltxt_metadata_and_standard():
+    lt = parse_legaltxt(SAMPLE_LEGALTXT)
     assert lt.version == "1.0.0"
     assert lt.standard_date == "20261127"
     assert "legal-txt" not in lt.docs
@@ -156,16 +136,16 @@ def test_parse_legaltxt_v2_metadata_and_standard():
     assert "\r" not in tos.body  # CRLF normalized
 
 
-def test_parse_legaltxt_v2_variant_keys():
-    lt = parse_legaltxt_v2(SAMPLE_LEGALTXT_V2)
-    assert set(lt.docs) == {"tos", "tos-corporate", "pp"}
+def test_parse_legaltxt_variant_keys():
+    lt = parse_legaltxt(SAMPLE_LEGALTXT_VARIANTS)
+    assert set(lt.docs) == {"tos", "tos-corporate"}
     assert "Corporate users agree to more." in lt.docs["tos-corporate"].body
 
 
-def test_split_legaltxt_dispatches_v2():
-    sections = split_legaltxt(SAMPLE_LEGALTXT_V2)
-    assert set(sections) == {"tos", "tos-corporate", "pp"}
-    assert "We collect basic request data." in sections["pp"]
+def test_split_legaltxt_variant_keys():
+    sections = split_legaltxt(SAMPLE_LEGALTXT_VARIANTS)
+    assert set(sections) == {"tos", "tos-corporate"}
+    assert "Corporate users agree to more." in sections["tos-corporate"]
 
 
 def test_write_if_changed(tmp_path):
