@@ -1,0 +1,8 @@
+[org.zrcn]
+has_legaltxt = true
+
+[com.duckduckgo]
+has_legaltxt = false
+tos = "https://duckduckgo.com/terms"
+aup = "https://duckduckgo.com/acceptable-use"
+pp = "https://duckduckgo.com/privacy"
