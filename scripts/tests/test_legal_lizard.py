@@ -38,7 +38,7 @@ def test_domain_from_key():
 
 
 def test_load_config(tmp_path):
-    cfg = tmp_path / "companies.toml"
+    cfg = tmp_path / "domains.toml"
     cfg.write_text(
         "[org.example]\nhas_legaltxt = true\n\n"
         "[com.example]\nhas_legaltxt = false\n"
@@ -59,7 +59,7 @@ def test_load_config(tmp_path):
 
 
 def test_load_config_real_file():
-    repo_cfg = Path(__file__).resolve().parent.parent.parent / "companies.toml"
+    repo_cfg = Path(__file__).resolve().parent.parent.parent / "domains.toml"
     orgs = {o.key: o for o in load_config(repo_cfg)}
     assert orgs["org.zrcn"].out_dir == "org/zrcn"
     assert orgs["com.duckduckgo"].out_dir == "com/duckduckgo"

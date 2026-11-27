@@ -1,4 +1,4 @@
-"""Command-line orchestration: scrape all orgs in companies.toml."""
+"""Command-line orchestration: scrape all orgs in domains.toml."""
 from __future__ import annotations
 
 import argparse
@@ -18,8 +18,8 @@ def build_parser() -> argparse.ArgumentParser:
         prog="scrape.py",
         description="Scrape legal documents into domains/<specifier>/<name>/<doc>.txt",
     )
-    p.add_argument("--config", default=REPO_ROOT / "companies.toml",
-                   help="path to companies.toml")
+    p.add_argument("--config", default=REPO_ROOT / "domains.toml",
+                   help="path to domains.toml")
     p.add_argument("--output-dir", default=REPO_ROOT / "domains",
                    help="root directory; orgs land in <output-dir>/<specifier>/<name>/")
     p.add_argument("--org", help="only process this org key (e.g. com.duckduckgo)")

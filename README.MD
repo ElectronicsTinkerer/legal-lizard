@@ -4,14 +4,14 @@ Legal Lizard is an attempt to put companies' terms of service (TOS), privacy pol
 
 The directory structure is as follows:
 
-* `domains` mirrors the structure of `companies.toml`: each org key like `com.duckduckgo` becomes `domains/com/duckduckgo/`, containing one text file per tracked legal document (e.g. `tos.txt`, `pp.txt`, `legal.txt`).
+* `domains` mirrors the structure of `domains.toml`: each org key like `com.duckduckgo` becomes `domains/com/duckduckgo/`, containing one text file per tracked legal document (e.g. `tos.txt`, `pp.txt`, `legal.txt`).
 * `scripts` contains the system for scraping and parsing the online documents and formatting them into the text files contained in each org's directory under `domains`.
 
 ## Running the scraper
 
 ```sh
 pip install -r scripts/requirements.txt
-python3 scripts/scrape.py                 # scrape all orgs in companies.toml
+python3 scripts/scrape.py                 # scrape all orgs in domains.toml
 python3 scripts/scrape.py --org com.duckduckgo   # one org only
 python3 scripts/scrape.py --dry-run       # report without writing
 ```
@@ -24,7 +24,7 @@ To run once a day via cron, add e.g.:
 
 Files are only rewritten when their content changes, so `git diff` shows exactly what a company changed.
 
-The plan is to have a script run once a day and pull down a copy of the terms for every company listed in `companies.toml`. To make viewing git diffs easier, every period '.' character will be converted to a period followed by a newline. For lists, each list level includes two spaces at the start of the line to maintain the visual distinction of list items. Formatting and lists are modified to use markdown for inline formatting. For example, a bold and underline section would be formatted like `<u>**this**</u>`.
+The plan is to have a script run once a day and pull down a copy of the terms for every company listed in `domains.toml`. To make viewing git diffs easier, every period '.' character will be converted to a period followed by a newline. For lists, each list level includes two spaces at the start of the line to maintain the visual distinction of list items. Formatting and lists are modified to use markdown for inline formatting. For example, a bold and underline section would be formatted like `<u>**this**</u>`.
 
 
 ## A plea for legal.txt

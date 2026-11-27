@@ -1,4 +1,4 @@
-"""Load watched organizations from companies.toml."""
+"""Load watched organizations from domains.toml."""
 from __future__ import annotations
 
 import tomllib

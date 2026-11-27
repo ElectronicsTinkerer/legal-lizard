@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Entry point: scrape legal documents for all orgs in companies.toml."""
+"""Entry point: scrape legal documents for all orgs in domains.toml."""
 import sys
 from pathlib import Path
 
