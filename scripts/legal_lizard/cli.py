@@ -4,10 +4,12 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from .config import load_config
+from . import extractors  # noqa: F401  (loads per-org extractor overrides)
+from .config import OrgConfig, load_config
+from .extract import extract_main_content
 from .fetch import FetchError, PoliteFetcher
 from .format import sentence_per_line
-from .parse import html_to_text, looks_like_html, parse_legaltxt, split_legaltxt
+from .parse import looks_like_html, parse_legaltxt, split_legaltxt
 from .writer import write_if_changed
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
@@ -30,13 +32,22 @@ def build_parser() -> argparse.ArgumentParser:
     return p
 
 
-def scrape_url(fetcher: PoliteFetcher, url: str, dest: Path, dry_run: bool) -> tuple[str, str]:
-    """Fetch one URL, format it, and write it to dest.
+def scrape_url(fetcher: PoliteFetcher, url: str, dest: Path, dry_run: bool,
+               org: OrgConfig | None = None) -> tuple[str, str]:
+    """Fetch one URL, extract the legal text, format it, and write it to dest.
 
     Returns (result, raw_text) where result is 'written' or 'unchanged'.
     """
     raw = fetcher.fetch(url)
-    text = html_to_text(raw) if looks_like_html(raw) else raw
+    if looks_like_html(raw):
+        keep = drop = None
+        if org is not None and org.extract:
+            keep = org.extract.get("keep")
+            drop = org.extract.get("drop")
+        text = extract_main_content(raw, org_key=org.key if org else None,
+                                    keep=keep, drop=drop)
+    else:
+        text = raw
     formatted = sentence_per_line(text)
     if dry_run:
         print(f"[dry-run] would write {dest} ({len(formatted)} chars)")
@@ -69,7 +80,7 @@ def main(argv: list[str] | None = None) -> int:
 
         for url, dest, is_legaltxt in jobs:
             try:
-                result, raw = scrape_url(fetcher, url, dest, args.dry_run)
+                result, raw = scrape_url(fetcher, url, dest, args.dry_run, org=org)
                 stats[result] += 1
                 if is_legaltxt and result == "written":
                     # legal.txt is saved whole above; also split its sections

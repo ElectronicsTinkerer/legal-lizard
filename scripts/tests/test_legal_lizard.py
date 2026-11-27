@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from legal_lizard.config import domain_from_key, load_config
+from legal_lizard.extract import extract_main_content, register_extractor
 from legal_lizard.format import sentence_per_line
 from legal_lizard.parse import html_to_text, looks_like_html, parse_legaltxt, split_legaltxt
 from legal_lizard.writer import write_if_changed
@@ -146,6 +147,75 @@ def test_split_legaltxt_variant_keys():
     sections = split_legaltxt(SAMPLE_LEGALTXT_VARIANTS)
     assert set(sections) == {"tos", "tos-corporate"}
     assert "Corporate users agree to more." in sections["tos-corporate"]
+
+
+NAV_PAGE = """
+<html><body>
+<header><nav><a href="/">Home</a><a href="/products">Products</a>
+<button aria-hidden="true">Main navigation menu closed</button></nav></header>
+<main><article>
+<h1>Terms of Service</h1>
+<p>These Terms govern your use of the service. We may update them at any time.</p>
+<p>By using the service you agree to these Terms. Please read them carefully.</p>
+</article></main>
+<footer><a href="/privacy">Privacy Statement</a><p>(c) 2026 Example Corp.</p></footer>
+</body></html>
+"""
+
+
+def test_extract_main_content_drops_nav_and_footer():
+    text = extract_main_content(NAV_PAGE)
+    assert "These Terms govern your use" in text
+    assert "agree to these Terms" in text
+    assert "Home" not in text
+    assert "Privacy Statement" not in text
+    assert "Main navigation menu closed" not in text
+    assert "Example Corp" not in text
+
+
+def test_extract_main_content_keep_selector():
+    text = extract_main_content(NAV_PAGE, keep="article")
+    assert "These Terms govern your use" in text
+    assert "Home" not in text
+
+
+def test_extract_main_content_drop_selector():
+    page = "<html><body><div id='content'><p>Legal body text here.</p>" \
+           "<div class='promo'>Buy now!</div></div></body></html>"
+    text = extract_main_content(page, drop=".promo")
+    assert "Legal body text here." in text
+    assert "Buy now!" not in text
+
+
+def test_extract_main_content_registry_override():
+    @register_extractor("com.test")
+    def _extract(soup):
+        return soup.select_one("article")
+    try:
+        text = extract_main_content(NAV_PAGE, org_key="com.test")
+        assert "These Terms govern your use" in text
+        assert "Home" not in text
+    finally:
+        from legal_lizard import extract as _ex
+        _ex._REGISTRY.pop("com.test", None)
+
+
+def test_extract_main_content_falls_back_when_empty():
+    tiny = "<html><body><p>Hi.</p></body></html>"
+    text = extract_main_content(tiny)
+    assert "Hi." in text
+
+
+def test_load_config_extract_table(tmp_path):
+    cfg = tmp_path / "domains.toml"
+    cfg.write_text(
+        '[com.example]\n'
+        'tos = "https://example.com/terms"\n'
+        'extract = { keep = "article", drop = "header, footer" }\n'
+    )
+    (org,) = load_config(cfg)
+    assert org.extract == {"keep": "article", "drop": "header, footer"}
+    assert org.docs == {"tos": "https://example.com/terms"}
 
 
 def test_write_if_changed(tmp_path):

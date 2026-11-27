@@ -7,6 +7,8 @@ The directory structure is as follows:
 * `domains` mirrors the structure of `domains.toml`: each org key like `com.duckduckgo` becomes `domains/com/duckduckgo/`, containing one text file per tracked legal document (e.g. `tos.txt`, `pp.txt`, `legal.txt`).
 * `scripts` contains the system for scraping and parsing the online documents and formatting them into the text files contained in each org's directory under `domains`.
 
+The plan is to have a script run once a day and pull down a copy of the terms for every company listed in `domains.toml`. To make viewing git diffs easier, every period '.' character will be converted to a period followed by a newline.
+
 ## Running the scraper
 
 ```sh
@@ -24,8 +26,22 @@ To run once a day via cron, add e.g.:
 
 Files are only rewritten when their content changes, so `git diff` shows exactly what a company changed.
 
-The plan is to have a script run once a day and pull down a copy of the terms for every company listed in `domains.toml`. To make viewing git diffs easier, every period '.' character will be converted to a period followed by a newline. For lists, each list level includes two spaces at the start of the line to maintain the visual distinction of list items. Formatting and lists are modified to use markdown for inline formatting. For example, a bold and underline section would be formatted like `<u>**this**</u>`.
+### Extraction of legal text from HTML pages
 
+HTML pages are not stored raw. The `scripts/legal_lizard/extract.py` script first removes site boilerplate (e.g., nav menus, headers, footers, cookie banners, hidden elements, etc.) and keeps the most likely main-content container, so we're just tracking the stuff we care about. Per-org customization is possible two ways:
+
+* Declarative, in `domains.toml`, using CSS selectors:
+
+  ```toml
+  [com.example]
+  tos = "https://example.com/terms"
+  extract = { keep = "article", drop = "header, footer, .promo" }
+  ```
+
+  `keep` restricts output to the first matching element; `drop` removes matching elements before the generic extraction runs.
+* Programmatic, for complex cases. A function in `scripts/legal_lizard/extractors/` is registered with `@register_extractor("com.example")` that takes a `BeautifulSoup` and returns the element or text to keep.
+
+Sites without any override get the generic extraction; if that yields too little text, the scraper falls back to the previous whole-page behavior. Plain-text and legal.txt documents are never run through the HTML extractor.
 
 ## A plea for legal.txt
 
