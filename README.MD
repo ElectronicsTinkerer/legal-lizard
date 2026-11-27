@@ -29,7 +29,29 @@ The plan is to have a script run once a day and pull down a copy of the terms fo
 
 ## A plea for legal.txt
 
-This task would be so much easier and consumer-friendly if terms of service, privacy policies, and other documents were placed in a easy to find location. Here I propose a `legal.txt` file, similar to `robots.txt` and `security.txt`. `legal.txt` is a file that is placed at the root URL of a domain (e.g. `example.com/legal.txt`). It includes ALL legal agreements that pertain to users and systems interacting with the services provided by the website or company. See [zrcn.org's](https://zrcn.org/legal.txt) for an example.
+This task would be so much easier and consumer-friendly if terms of service, privacy policies, and other documents were placed in a easy to find location. Here I propose a `legal.txt` file, similar to `robots.txt` and `security.txt`. `legal.txt` is a file that is placed at common location (e.g. `example.com/legal.txt`). It includes ALL legal agreements that pertain to users and systems interacting with the services provided by the website or company. See [zrcn.org's](https://zrcn.org/legal.txt) for a live example.
+
+### legal.txt format
+
+Below is the v1.0.0 (20261127) specification for `legal.txt`.
+
+* Must be served over HTTPS and as `text/plain` in UTF-8, with CRLF (`\r\n`) line endings per RFC2616.
+* Should be placed under the `/.well-known/` path (see RFC8615) but may also be placed at the website root. Both locations may contain a `legal.txt` file (which shall be the same!)
+* The file is a sequence of document sections:
+
+```
+== doc: <key> ==
+title: <human-readable title>
+covers: <glob, optional>
+updated: <YYYY-MM-DD, optional>
+--
+<body text>
+```
+
+* `<key>` is the document type (`tos`, `pp`, `aup`, `cp`, …). When a site offers multiple variants of one type (e.g. GitHub's general vs. corporate terms), the key carries a suffix: `tos-corporate`.
+* A `legal-txt` document section identifies the standard itself: its `standard:` metadata is `<semver> (<YYYYMMDD>)`, e.g. `standard: 1.0.0 (20261127)` — the semver of the spec and the ISO-ordered date of that revision.
+* Metadata lines are `key: value` and appear only between the `== doc: ==` header and the `--` separator; everything after `--` is body text.
+* Additional keys not defined above may be added but do not expect universal parser support.
 
 ## LICENSE
 
