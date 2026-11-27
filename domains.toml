@@ -1,8 +1,30 @@
-[org.zrcn]
-has_legaltxt = true
+# Note: keep domains in alhpabetical order within each
+# dictionary nesting to make maintaining this a little
+# easier. Thanks!
+#
+# If a website has a text, markdown, or similar version
+# of their docs, I'd recommend using a link to these
+# over using a link to a pretty HTML page.
+
+[com.avigilon]
+has_legaltxt = false
+tos = "https://www.avigilon.com/terms-of-service"
 
 [com.duckduckgo]
 has_legaltxt = false
 tos = "https://duckduckgo.com/terms"
 aup = "https://duckduckgo.com/acceptable-use"
 pp = "https://duckduckgo.com/privacy"
+
+[com.github]
+has_legaltxt = false
+tos = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-terms-of-service"
+tos_corporate = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-corporate-terms-of-service"
+tos_additional_products_and_features = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
+tos_partner_success_offering = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-partner-success-offering-terms"
+# tos_community_guidelines = 
+# tos_community_coc = 
+
+[org.zrcn]
+has_legaltxt = true
+

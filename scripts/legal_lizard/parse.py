@@ -12,6 +12,7 @@ HEADER_TO_DOC = [
     ("acceptable use", "aup"),
     ("privacy", "pp"),
     ("cookie", "cp"),
+    ("code of conduct", "coc"),
 ]
 
 
