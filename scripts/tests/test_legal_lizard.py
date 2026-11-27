@@ -76,6 +76,16 @@ def test_sentence_per_line_preserves_domains_and_numbers():
     assert "zrcn.org and 1.5 percent.\n" in out
 
 
+def test_sentence_per_line_preserves_abbreviations():
+    out = sentence_per_line(
+        "The type of request (e.g. GET, POST) matters. "
+        "Use i.e. and etc. sparingly, as J. Smith said. Done."
+    )
+    assert "(e.g. GET, POST) matters.\n" in out
+    assert "i.e. and etc. sparingly, as J. Smith said.\n" in out
+    assert out.endswith("Done.\n")
+
+
 def test_html_to_text_strips_scripts_and_styles():
     text = html_to_text(SAMPLE_HTML)
     assert "track()" not in text
