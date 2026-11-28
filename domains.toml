@@ -67,3 +67,17 @@ pp = "https://www.x.com/privacy"
 [org.zrcn]
 has_legaltxt = true
 
+[social.bsky]
+has_legaltxt = false
+community-guidelines = "https://bsky.social/about/support/community-guidelines"
+copyright-policy = "https://bsky.social/about/support/copyright"
+tos = "https://bsky.social/about/support/tos"
+pp = "https://bsky.social/about/support/privacy-policy"
+
+[social.mastodon]
+# The HTML pages are a JS shell; the legal text lives in the instance API
+# (JSON with an HTML "content" field), which render_document unwraps.
+has_legaltxt = false
+tos = "https://mastodon.social/api/v1/instance/terms_of_service"
+pp = "https://mastodon.social/api/v1/instance/privacy_policy"
+
