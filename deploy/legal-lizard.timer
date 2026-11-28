@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Legal Lizard scraper daily at 06:00
+
+[Timer]
+OnCalendar=*-*-* 06:00:00
+Persistent=true
+RandomizedDelaySec=10min
+Unit=legal-lizard.service
+
+[Install]
+WantedBy=timers.target

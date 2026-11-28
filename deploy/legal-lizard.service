@@ -1,0 +1,22 @@
+[Unit]
+Description=Legal Lizard: scrape legal documents, commit per-org changes, push
+Documentation=https://github.com/ElectronicsTinkerer/legal-lizard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Placeholders (@...@) are substituted by install.sh.
+User=@SERVICE_USER@
+Group=@SERVICE_USER@
+WorkingDirectory=@REPO@
+ExecStart=@PYTHON@ @REPO@/scripts/auto_update.py --repo @REPO@
+Environment=PYTHONUNBUFFERED=1
+# Needs write access to the repo (.git, domains/) and read access to the
+# account's SSH key in ~/.ssh for the push.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

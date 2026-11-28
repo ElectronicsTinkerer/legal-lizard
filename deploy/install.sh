@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+# Install the Legal Lizard systemd timer+service for an existing service account.
+#
+# Usage:
+#   sudo ./install.sh --user legal-lizard --repo /opt/legal-lizard \
+#       [--python /usr/bin/python3] [--git-name "Legal Lizard"] \
+#       [--git-email "legal-lizard@localhost"] [--user-units]
+#
+# --user must be an EXISTING account; this script fails if it does not exist.
+# The account needs an SSH key authorized for git@github.com (push access);
+# this script only warns if that key cannot reach GitHub.
+set -euo pipefail
+
+USER_NAME=""
+REPO=""
+PYTHON=""
+GIT_NAME="Legal Lizard"
+GIT_EMAIL="legal-lizard@localhost"
+USER_UNITS=0
+
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        --user) USER_NAME="${2:?--user needs a value}"; shift 2 ;;
+        --repo) REPO="${2:?--repo needs a value}"; shift 2 ;;
+        --python) PYTHON="${2:?--python needs a value}"; shift 2 ;;
+        --git-name) GIT_NAME="${2:?}"; shift 2 ;;
+        --git-email) GIT_EMAIL="${2:?}"; shift 2 ;;
+        --user-units) USER_UNITS=1; shift ;;
+        -h|--help) sed -n '2,12p' "$0"; exit 0 ;;
+        *) echo "unknown argument: $1" >&2; exit 2 ;;
+    esac
+done
+
+[[ -n "$USER_NAME" ]] || { echo "error: --user is required" >&2; exit 2; }
+[[ -n "$REPO" ]] || { echo "error: --repo is required" >&2; exit 2; }
+
+# The service account must already exist.
+if ! id -u "$USER_NAME" >/dev/null 2>&1; then
+    echo "error: service account '$USER_NAME' does not exist; create it first, e.g.:" >&2
+    echo "  sudo useradd --system --home-dir $REPO --shell /usr/sbin/nologin $USER_NAME" >&2
+    exit 1
+fi
+
+REPO=$(readlink -f "$REPO")
+[[ -d "$REPO/.git" ]] || { echo "error: $REPO is not a git repository" >&2; exit 1; }
+PYTHON=${PYTHON:-$(command -v python3)}
+[[ -x "$PYTHON" ]] || { echo "error: python not found at $PYTHON" >&2; exit 1; }
+
+SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+
+# Repo-local git identity: the service account has no global git config.
+git -C "$REPO" config user.name "$GIT_NAME"
+git -C "$REPO" config user.email "$GIT_EMAIL"
+
+if [[ $USER_UNITS -eq 1 ]]; then
+    UNIT_DIR="$HOME/.config/systemd/user"
+    SYSTEMCTL="systemctl --user"
+else
+    [[ $EUID -eq 0 ]] || { echo "error: system install needs root (or use --user-units)" >&2; exit 1; }
+    UNIT_DIR="/etc/systemd/system"
+    SYSTEMCTL="systemctl"
+fi
+mkdir -p "$UNIT_DIR"
+
+for unit in legal-lizard.service legal-lizard.timer; do
+    sed -e "s|@SERVICE_USER@|$USER_NAME|g" \
+        -e "s|@REPO@|$REPO|g" \
+        -e "s|@PYTHON@|$PYTHON|g" \
+        "$SCRIPT_DIR/$unit" > "$UNIT_DIR/$unit"
+done
+echo "installed units to $UNIT_DIR"
+
+# Push uses the SSH remote, so the service account needs a working key.
+if command -v ssh >/dev/null 2>&1; then
+    if sudo -u "$USER_NAME" ssh -o BatchMode=yes -o ConnectTimeout=10 -T git@github.com >/dev/null 2>&1; then
+        echo "SSH auth to git@github.com OK for $USER_NAME"
+    else
+        echo "WARNING: $USER_NAME cannot SSH to git@github.com (BatchMode)." >&2
+        echo "         Push will fail until an authorized key is in ~$USER_NAME/.ssh." >&2
+    fi
+fi
+
+$SYSTEMCTL daemon-reload
+$SYSTEMCTL enable --now legal-lizard.timer
+echo "enabled legal-lizard.timer (daily 06:00, persistent)"
+$SYSTEMCTL list-timers legal-lizard.timer --no-pager || true

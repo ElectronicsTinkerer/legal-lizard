@@ -1,0 +1,102 @@
+"""Automation helpers: run the scraper, commit changes per org, and push.
+
+Used by scripts/auto_update.py (typically driven by the systemd timer) so a
+scheduled run scrapes every org, creates one commit per org whose files
+changed, and then pushes once to the remote.
+"""
+from __future__ import annotations
+
+import subprocess
+from dataclasses import dataclass
+from pathlib import Path
+
+
+class GitError(RuntimeError):
+    """A git subprocess failed."""
+
+
+def _git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess:
+    proc = subprocess.run(
+        ["git", "-C", str(repo), *args],
+        capture_output=True, text=True,
+    )
+    if check and proc.returncode != 0:
+        raise GitError(f"git {' '.join(args)} failed (exit {proc.returncode}): "
+                       f"{proc.stderr.strip()}")
+    return proc
+
+
+def run_scraper(argv: list[str]) -> int:
+    """Run the scraper in-process; returns its exit code."""
+    from .cli import main
+    return main(argv)
+
+
+@dataclass
+class OrgChange:
+    org_key: str          # e.g. "com.duckduckgo"
+    org_dir: str          # repo-relative, e.g. "domains/com/duckduckgo"
+    doc_keys: list[str]   # sorted file stems, e.g. ["legal.txt", "tos"]
+
+
+def changed_paths(repo: Path, under: str = "domains/") -> list[str]:
+    """Repo-relative paths with any staged/unstaged/untracked change under `under`."""
+    proc = _git(repo, "status", "--porcelain", "--", under)
+    paths = []
+    for line in proc.stdout.splitlines():
+        if not line.strip():
+            continue
+        # Format: "XY <path>"; renames are "XY <old> -> <new>".
+        path_part = line[3:]
+        if " -> " in path_part:
+            path_part = path_part.split(" -> ", 1)[1]
+        paths.append(path_part.strip().strip('"'))
+    return paths
+
+
+def group_by_org(paths: list[str]) -> list[OrgChange]:
+    """Group changed paths under domains/ by org.
+
+    'domains/com/duckduckgo/tos.md' -> OrgChange('com.duckduckgo',
+    'domains/com/duckduckgo', ['tos.md', ...]). File stems keep their extension
+    so 'legal.txt' stays distinguishable from 'legal-txt.md' style docs.
+    """
+    stems: dict[str, set[str]] = {}
+    dirs: dict[str, str] = {}
+    for p in paths:
+        parts = Path(p).parts
+        if len(parts) < 4 or parts[0] != "domains":
+            continue
+        org_key = ".".join(parts[1:3])
+        org_dir = str(Path(*parts[:3]))
+        stems.setdefault(org_key, set()).add(parts[3])
+        dirs[org_key] = org_dir
+    return [OrgChange(key, dirs[key], sorted(stems[key])) for key in sorted(stems)]
+
+
+def commit_message(change: OrgChange) -> str:
+    lines = [f"Detected updates to {change.org_key}", "Sections"]
+    lines += [f"- {stem}" for stem in change.doc_keys]
+    return "\n".join(lines)
+
+
+def commit_org(repo: Path, change: OrgChange, dry_run: bool = False) -> bool:
+    """Stage and commit one org's directory. Returns True if a commit was made
+    (or, in dry-run, would have been made); False when nothing changed."""
+    _git(repo, "add", "--", change.org_dir)
+    staged = _git(repo, "diff", "--cached", "--quiet", "--", change.org_dir,
+                  check=False)
+    if staged.returncode == 0:
+        return False
+    if not dry_run:
+        _git(repo, "commit", "-m", commit_message(change), "--", change.org_dir)
+    return True
+
+
+def current_branch(repo: Path) -> str:
+    return _git(repo, "rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+
+
+def push(repo: Path, remote: str, branch: str) -> None:
+    """Push branch to remote; raises GitError on failure (e.g. auth or non-fast-forward)."""
+    _git(repo, "push", remote, branch)
