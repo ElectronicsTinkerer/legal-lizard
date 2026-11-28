@@ -83,8 +83,8 @@ fi
 if [[ $NO_VENV -eq 0 ]]; then
     VENV="$REPO/.venv"
     "${RUN_AS[@]}" "$PYTHON" -m venv "$VENV"
-    "${RUN_AS[@]}" "$VENV/bin/python" -m pip install --quiet --upgrade pip
-    "${RUN_AS[@]}" "$VENV/bin/python" -m pip install --quiet -r "$REPO/scripts/requirements.txt"
+    "${RUN_AS[@]}" "$VENV/bin/python" -m pip install --upgrade pip
+    "${RUN_AS[@]}" "$VENV/bin/python" -m pip install -r "$REPO/scripts/requirements.txt"
     PYTHON="$VENV/bin/python"
     echo "created venv at $VENV and installed scripts/requirements.txt"
 fi
