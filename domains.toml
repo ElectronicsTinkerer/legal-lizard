@@ -38,6 +38,19 @@ tos = "https://duckduckgo.com/terms"
 aup = "https://duckduckgo.com/acceptable-use"
 pp = "https://duckduckgo.com/privacy"
 
+[com.facebook]
+# Note: Facebook/Meta has a ton of "Community Standards" that I'm not sure
+# are or are not legally binding and each has its own link. As such, I have
+# not added them (yet) as it seems that directly linking to each section
+# is probably not the best approach.
+# See: https://transparency.meta.com/policies/community-standards/
+# Also, just like WhatsApp below, all their pages are generated via JS.
+# Meta ain't making this easy.
+# has_legaltxt = false
+# robots_override = true
+# pp = "https://www.facebook.com/privacy/policy/"
+# top = "https://www.facebook.com/legal/terms"
+
 [com.github]
 has_legaltxt = false
 site-policy = "https://docs.github.com/api/article/body?pathname=/en/site-policy"
@@ -123,6 +136,21 @@ pp = "https://www.spotify.com/us/legal/privacy-policy/"
 privacy-california-notice = "https://www.spotify.com/us/legal/notice-at-collection/"
 tos = "https://www.spotify.com/us/legal/end-user-agreement/"
 user-guidelines = "https://www.spotify.com/us/legal/user-guidelines/"
+
+[com.whatsapp]
+# All the pages are generated via JS. Ugh... Ignoring this one for now.
+# Note that this is definitely not close to all of the relevant links.
+has_legaltxt = false
+# cp = "https://www.whatsapp.com/legal/cookies"
+# dpf = "https://www.whatsapp.com/legal/data-privacy-framework"
+# ip-policy = "https://www.whatsapp.com/legal/ip-policy"
+# pp = "https://www.whatsapp.com/legal/privacy-policy"
+# pp-eea = "https://www.whatsapp.com/legal/privacy-policy-eea"
+# pp-uk = "https://www.whatsapp.com/legal/privacy-policy-uk"
+# pp-us = "https://www.whatsapp.com/legal/usa-regional-privacy-notice"
+# tos = "https://www.whatsapp.com/legal/terms-of-service"
+# tos-eea = "https://www.whatsapp.com/legal/terms-of-service-eea"
+# tos-uk = "https://www.whatsapp.com/legal/terms-of-service-uk"
 
 [com.x]
 # This is too complicated. Someone tell the X people that this needs to be simplified...
