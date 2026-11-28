@@ -6,6 +6,24 @@
 # of their docs, I'd recommend using a link to these
 # over using a link to a pretty HTML page.
 
+[ai.mistral]
+has_legaltxt = false
+# The content column is div.prose; the generic pipeline mistakes the
+# page's Tailwind classes (e.g. "pt-nav") for navigation boilerplate.
+extract = { keep = "div.prose" }
+aup = "https://legal.mistral.ai/terms/usage-policy/?lang=en"
+cp = "https://legal.mistral.ai/terms/cookie-policy/?lang=en"
+licenses = "https://legal.mistral.ai/terms/license-notice/"
+pp = "https://legal.mistral.ai/terms/privacy-policy/?lang=en"
+pp-applicants = "https://legal.mistral.ai/terms/applicant-privacy-policy/"
+tos-commercial = "https://legal.mistral.ai/terms/commercial-terms-of-service/"
+tos-commercial-additional = "https://legal.mistral.ai/terms/additional-terms/"
+tos-commercial-data-processing = "https://legal.mistral.ai/terms/data-processing-addendum/"
+tos-commercial-partner-served-deployment = "https://legal.mistral.ai/terms/partner-served-deployment-terms/"
+tos-connectors = "https://legal.mistral.ai/terms/connectors-terms/"
+tos-eea = "https://legal.mistral.ai/terms/eu-consumers-terms-of-service/?lang=en"
+tos-row = "https://legal.mistral.ai/terms/row-consumer-terms/?lang=en"
+
 [com.amazon]
 has_legaltxt = false
 # NOTE: I'm not sure how to handle Amazon since they have a unique "nodeId"

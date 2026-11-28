@@ -1,0 +1,1 @@
+**Mistral Code.**Mistral Code includes software components from continue.dev licensed under Apache 2.0. This license does not affect your proprietary rights over your Input or Output as it does not apply to Your Input or Output, which remain subject to the applicable Terms.
