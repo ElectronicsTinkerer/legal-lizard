@@ -91,7 +91,7 @@ class LegalTxt:
     docs: dict[str, LegalTxtDoc]
 
 
-_DOC_HEADER = re.compile(r"^==\s*doc:\s*([A-Za-z0-9-]+)\s*==\s*$", re.MULTILINE)
+_DOC_HEADER = re.compile(r"^==\s*doc:\s*([A-Za-z0-9_-]+)\s*==\s*$", re.MULTILINE)
 _META = re.compile(r"^([A-Za-z][A-Za-z0-9_-]*):\s*(.*)$")
 
 
@@ -100,7 +100,7 @@ def parse_legaltxt(text: str) -> LegalTxt:
 
     Sections: '== doc: <key> ==', then 'key: value' metadata lines, then a
     '--' separator line, then the body. The 'legal-txt' doc carries the
-    standard revision in its 'standard:' metadata as '<semver> (<YYYYMMDD>)'.
+    standard revision in its 'standard:' metadata as '<semver>/<YYYYMMDD>'.
     Doc keys may carry a variant suffix, e.g. 'tos-corporate'.
     """
     text = text.replace("\r\n", "\n")
@@ -129,7 +129,7 @@ def parse_legaltxt(text: str) -> LegalTxt:
     lt = docs.pop("legal-txt", None)
     if lt:
         std = lt.metadata.get("standard", "")
-        m = re.match(r"([0-9]+\.[0-9]+\.[0-9]+)\s*\((\d{8})\)", std)
+        m = re.match(r"([0-9]+\.[0-9]+\.[0-9]+)/(\d{8})", std)
         if m:
             version, standard_date = m.group(1), m.group(2)
     for doc in docs.values():

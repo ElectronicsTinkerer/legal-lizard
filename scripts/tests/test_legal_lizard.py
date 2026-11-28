@@ -4,8 +4,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from legal_lizard.config import domain_from_key, load_config
-from legal_lizard.extract import extract_main_content, register_extractor
+from legal_lizard.extract import extract_main_content, extract_main_soup, register_extractor
 from legal_lizard.format import sentence_per_line
+from legal_lizard.legaltxt_build import build_legaltxt
+from legal_lizard.markdown import html_to_markdown
 from legal_lizard.parse import html_to_text, looks_like_html, parse_legaltxt, split_legaltxt
 from legal_lizard.writer import write_if_changed
 
@@ -20,7 +22,7 @@ SAMPLE_HTML = """
 SAMPLE_LEGALTXT = (
     "== doc: legal-txt ==\r\n"
     "title: legal.txt\r\n"
-    "standard: 1.0.0 (20261127)\r\n"
+    "standard: 1.0.0/20261127\r\n"
     "--\r\n"
     "\r\n"
     "== doc: tos ==\r\n"
@@ -235,6 +237,50 @@ def test_load_config_extract_table(tmp_path):
     (org,) = load_config(cfg)
     assert org.extract == {"keep": "article", "drop": "header, footer"}
     assert org.docs == {"tos": "https://example.com/terms"}
+
+
+def test_sentence_per_line_leaves_markdown_structure_alone():
+    md = "# Terms of Service\nSee [the policy](https://x.com/p) for details. More.\n- item one. Two.\n1. first. second.\n| A | B |\n"
+    out = sentence_per_line(md)
+    assert out.startswith("# Terms of Service\n")
+    assert "[the policy](https://x.com/p) for details.\nMore.\n" in out
+    assert "- item one.\nTwo.\n" in out or "- item one. Two.\n" in out
+    assert "| A | B |\n" in out
+
+
+def test_html_to_markdown_headings_lists_links_table():
+    html = (
+        "<h1>Terms</h1>"
+        "<p>Hello <a href=\"https://x.com\">link</a> and <strong>bold</strong>.</p>"
+        "<ul><li>one</li><li>two<ul><li>nested</li></ul></li></ul>"
+        "<ol><li>first</li><li>second</li></ol>"
+        "<table><tr><th>A</th><th>B</th></tr><tr><td>1</td><td>2</td></tr></table>"
+    )
+    md = html_to_markdown(html)
+    assert md.startswith("# Terms\n")
+    assert "Hello [link](https://x.com) and **bold**." in md
+    assert "- one\n" in md and "- two\n" in md and "  - nested\n" in md
+    assert "1. first\n" in md and "2. second\n" in md
+    assert "| A | B |\n| --- | --- |\n| 1 | 2 |" in md
+
+
+def test_extract_main_soup_returns_soup():
+    soup = extract_main_soup(NAV_PAGE)
+    assert soup.find("article") is not None
+    assert soup.find("nav") is None
+
+
+def test_build_legaltxt_roundtrip():
+    docs = {"tos": "# Terms of Service\nYou agree to these terms. We may change them.\n",
+            "pp": "# Privacy Policy\nWe collect data. We protect it.\n"}
+    lt = build_legaltxt(docs)
+    assert "\r\n" in lt
+    parsed = parse_legaltxt(lt)
+    assert parsed.version == "1.0.0"
+    assert parsed.standard_date == "20261127"
+    assert set(parsed.docs) == {"tos", "pp"}
+    assert parsed.docs["tos"].metadata["title"] == "Terms of Service"
+    assert "You agree to these terms." in parsed.docs["tos"].body
 
 
 def test_write_if_changed(tmp_path):

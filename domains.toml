@@ -19,11 +19,11 @@ pp = "https://duckduckgo.com/privacy"
 [com.github]
 has_legaltxt = false
 tos = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-terms-of-service"
-tos_corporate = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-corporate-terms-of-service"
-tos_additional_products_and_features = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
-tos_partner_success_offering = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-partner-success-offering-terms"
-# tos_community_guidelines = 
-# tos_community_coc = 
+tos-corporate = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-corporate-terms-of-service"
+tos-additional-products-and-features = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
+tos-partner-success-offering = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-partner-success-offering-terms"
+# tos-community-guidelines = 
+# tos-community-coc = 
 
 [org.zrcn]
 has_legaltxt = true

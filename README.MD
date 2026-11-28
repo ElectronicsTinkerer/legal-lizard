@@ -4,7 +4,7 @@ Legal Lizard is an attempt to put companies' terms of service (TOS), privacy pol
 
 The directory structure is as follows:
 
-* `domains` mirrors the structure of `domains.toml`: each org key like `com.duckduckgo` becomes `domains/com/duckduckgo/`, containing one text file per tracked legal document (e.g. `tos.txt`, `pp.txt`, `legal.txt`).
+* `domains` mirrors the structure of `domains.toml`: each org key like `com.duckduckgo` becomes `domains/com/duckduckgo/`, containing one markdown file per tracked legal document (e.g. `tos.md`, `pp.md`) plus a `legal.txt` — fetched from the site when `has_legaltxt = true`, otherwise generated from the scraped documents.
 * `scripts` contains the system for scraping and parsing the online documents and formatting them into the text files contained in each org's directory under `domains`.
 
 The plan is to have a script run once a day and pull down a copy of the terms for every company listed in `domains.toml`. To make viewing git diffs easier, every period '.' character will be converted to a period followed by a newline.
@@ -25,6 +25,16 @@ To run once a day via cron, add e.g.:
 ```
 
 Files are only rewritten when their content changes, so `git diff` shows exactly what a company changed.
+
+### Output format
+
+Per-document files use the `.md` extension and keep markdown formatting from the source
+page (headings, lists, links, emphasis, tables) so they stay readable; HTML boilerplate
+(nav menus, headers, footers) is stripped before conversion. Within text blocks, every
+sentence-ending `.` still becomes `.`+newline for diff-friendly output. Each org directory
+also contains a `legal.txt` (v1, CRLF, see spec below): fetched directly from the site when
+`has_legaltxt = true`, otherwise generated from the scraped `.md` documents. `legal.txt`
+files are pinned to CRLF in git via `.gitattributes`.
 
 ### Extraction of legal text from HTML pages
 
@@ -51,7 +61,7 @@ Besides, wouldn't it be nice if all the agents scraping your website knew where 
 
 ### legal.txt format
 
-Below is the v1.0.0 (20261127) specification for `legal.txt`.
+Below is the v1.0.0/20261127 specification for `legal.txt`.
 
 * Must be served over HTTPS and as `text/plain` in UTF-8, with CRLF (`\r\n`) line endings per RFC2616.
 * Should be placed under the `/.well-known/` path (see RFC8615) but may also be placed at the website root. Both locations may contain a `legal.txt` file (which shall be the same!)
@@ -67,7 +77,7 @@ updated: <YYYY-MM-DD, optional>
 ```
 
 * `<key>` is the document type (`tos`, `pp`, `aup`, `cp`, …). When a site offers multiple variants of one type (e.g. GitHub's general vs. corporate terms), the key carries a suffix: `tos-corporate`.
-* A `legal-txt` document section identifies the standard itself: its `standard:` metadata is `<semver> (<YYYYMMDD>)`, e.g. `standard: 1.0.0 (20261127)` — the semver of the spec and the ISO-ordered date of that revision.
+* A `legal-txt` document section identifies the standard itself: its `standard:` metadata is `<semver>/<YYYYMMDD>`, e.g. `standard: 1.0.0/20261127` — the semver of the spec and the ISO-ordered date of that revision.
 * Metadata lines are `key: value` and appear only between the `== doc: ==` header and the `--` separator; everything after `--` is body text.
 * Body content should be formatted using markdown (headings, lists, emphasis, links) so the plain-text file stays readable and diff-friendly. This is a recommendation and consumers must accept plain unformatted text as well.
 * Additional keys not defined above may be added but do not expect universal parser support.

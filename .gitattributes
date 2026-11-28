@@ -1,0 +1,2 @@
+# legal.txt files are CRLF per the v1 spec; keep them byte-stable in git
+domains/**/legal.txt text eol=crlf

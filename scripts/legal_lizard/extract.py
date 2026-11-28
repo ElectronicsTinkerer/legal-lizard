@@ -116,6 +116,37 @@ def get_extractor(org_key: str) -> Extractor | None:
 # ---------------------------------------------------------------------------
 # Public entry point
 # ---------------------------------------------------------------------------
+def extract_main_soup(
+    html: str,
+    org_key: str | None = None,
+    keep: str | None = None,
+    drop: str | None = None,
+) -> BeautifulSoup:
+    """Like extract_main_content, but returns the cleaned soup (or a soup of
+    the selected element) so callers can convert the DOM to markdown."""
+    soup = BeautifulSoup(html, "html.parser")
+    if org_key:
+        fn = get_extractor(org_key)
+        if fn is not None:
+            result = fn(soup)
+            if isinstance(result, (Tag, BeautifulSoup)):
+                return result if isinstance(result, BeautifulSoup) else BeautifulSoup(str(result), "html.parser")
+            if isinstance(result, str):
+                return BeautifulSoup(result, "html.parser")
+    if drop:
+        for el in soup.select(drop):
+            el.decompose()
+    if keep:
+        el = soup.select_one(keep)
+        if el is not None:
+            return BeautifulSoup(str(el), "html.parser")
+    strip_boilerplate(soup)
+    main = _pick_main_container(soup)
+    if _score(main) >= 200:
+        return main if isinstance(main, BeautifulSoup) else BeautifulSoup(str(main), "html.parser")
+    return soup
+
+
 def extract_main_content(
     html: str,
     org_key: str | None = None,
@@ -132,30 +163,11 @@ def extract_main_content(
     Always ends with html_to_text-style cleanup; falls back to plain
     html_to_text(html) when nothing better is found.
     """
-    soup = BeautifulSoup(html, "html.parser")
-
-    if org_key:
-        fn = get_extractor(org_key)
-        if fn is not None:
-            result = fn(soup)
-            if isinstance(result, (Tag, BeautifulSoup)):
-                return html_to_text(str(result))
-            if isinstance(result, str):
-                return html_to_text(result) if "<" in result else result
-
-    if drop:
-        for el in soup.select(drop):
-            el.decompose()
-
-    if keep:
-        el = soup.select_one(keep)
-        if el is not None:
-            return html_to_text(str(el))
-
-    strip_boilerplate(soup)
-    main = _pick_main_container(soup)
-    text = html_to_text(str(main))
-    if len(text.strip()) < 200:
+    soup = extract_main_soup(html, org_key=org_key, keep=keep, drop=drop)
+    text = html_to_text(str(soup))
+    if len(text.strip()) < 200 and soup is not None:
         # Heuristic picked something too small; fall back to the whole cleaned page.
-        text = html_to_text(str(soup))
+        full = BeautifulSoup(html, "html.parser")
+        strip_boilerplate(full)
+        text = html_to_text(str(full))
     return text
