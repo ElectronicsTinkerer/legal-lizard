@@ -69,6 +69,7 @@ updated: <YYYY-MM-DD, optional>
 * `<key>` is the document type (`tos`, `pp`, `aup`, `cp`, …). When a site offers multiple variants of one type (e.g. GitHub's general vs. corporate terms), the key carries a suffix: `tos-corporate`.
 * A `legal-txt` document section identifies the standard itself: its `standard:` metadata is `<semver> (<YYYYMMDD>)`, e.g. `standard: 1.0.0 (20261127)` — the semver of the spec and the ISO-ordered date of that revision.
 * Metadata lines are `key: value` and appear only between the `== doc: ==` header and the `--` separator; everything after `--` is body text.
+* Body content should be formatted using markdown (headings, lists, emphasis, links) so the plain-text file stays readable and diff-friendly. This is a recommendation and consumers must accept plain unformatted text as well.
 * Additional keys not defined above may be added but do not expect universal parser support.
 
 ## LICENSE
