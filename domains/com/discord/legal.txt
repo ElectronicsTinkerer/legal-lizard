@@ -1,0 +1,1445 @@
+== doc: legal-txt ==
+title: legal.txt
+standard: 1.0.0/20261127
+--
+
+== doc: community-guidelines ==
+title: Discord Community Guidelines
+--
+Archived Versions
+
+# Discord Community Guidelines
+
+#### Effective: April 15, 2024
+
+#### Last Updated: March 15, 2024
+
+*Editor's Note: This version of our Community Guidelines is out of date as of September 29, 2025.
+Please see our current Community Guidelines*[*here*](https://discord.com/guidelines)*.*
+
+‍
+
+We created Discord to be the best place to talk, hang out, and have fun with friends online.
+Our Community Guidelines ensure everyone can express themselves and find community — but not at the expense of anyone else.
+
+These Guidelines explain what isn’t allowed on Discord.
+Everyone on Discord must follow these rules, and they apply to all parts of our platform, including your content, behaviors, servers, and Apps.
+To learn more about the requirements for developing a bot or other App, please refer to our [Discord Developer Terms of Service](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) and our [Discord Developer Policy](https://discord.com/developers/docs/policies-and-agreements/developer-policy).
+
+If you plan to monetize your content, please review the additional rules outlined in our [Monetization Policy](https://support.discord.com/hc/en-us/articles/10575066024983) and [Monetization Terms](https://support.discord.com/hc/en-us/articles/10575066024983).
+
+Our Trust & Safety team reviews reports by users, moderators, trusted third-party partners, or where required by law.
+When we reactively or proactively discover a violation of these Guidelines, we may take [a number of enforcement steps](https://support.discord.com/hc/en-us/articles/18210965981847-Discord-Warning-System) against them, including issuing warnings, removing content, suspending or removing the violative accounts and/or servers, and potentially reporting them to law enforcement.
+We may consider relevant [off-platform behavior when making assessments for violations of specific Community Guidelines](https://discord.com/safety/off-platform-behaviors-policy-explainer).
+
+If you come across an account, server, or content that appears to break these Guidelines, please [report it to us](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord).
+‍
+
+## Respect Each Other
+
+**1. Do not promote, coordinate, or engage in harassment.** We do not allow any type of harassing behavior, including sustained bullying, sexual harassment, ban or block evasion, or coordinating server joins for the purpose of harassing server members (“server raiding”). (See our [Bullying, Harassment, and Threats Policy Explainer](https://discord.com/safety/bullying-harassment-threats-policy-explainer) for more.)
+
+**2. Do not threaten to harm another individual or group of people.** This includes direct, indirect, and suggestive threats. (See our [Bullying, Harassment, and Threats Policy Explainer](https://discord.com/safety/bullying-harassment-threats-policy-explainer) for more.)
+
+**3. Do not share or threaten to share the personally identifiable information (PII) of an individual without consent.**This includes providing services that facilitate doxxing, such as buying or selling doxxes or compiling doxxes for others. (See our [Doxxing Policy Explainer](https://discord.com/safety/doxxing-policy-explainer) for more.)
+
+**4. Do not use hate speech or engage in other hateful conduct.**This includes the use of hate symbols, imagery, and claims that deny the history of mass human atrocities.
+
+We consider **hate speech** to be any form of expression that either attacks other people or promotes hatred or violence against them based on their protected characteristics.
+(See our [Hateful Conduct Policy Explainer](https://discord.com/safety/hateful-conduct-policy-explainer) for more.)
+
+**5. Do not organize, promote, or support violent extremism.** This also includes coordinating violent acts; glorifying or promoting violence or the perpetrators of violent acts; and promoting conspiracy theories that could encourage or incite violence against others. (See our [Violent Extremism](https://discord.com/safety/violent-extremism-policy-explainer) and [Violence and Graphic Content Policy Explainers](https://discord.com/safety/violence-graphic-content-policy-explainer) for more.)
+
+**6. Do not solicit, share, or make any attempt to distribute content that depicts, promotes, or attempts to normalize child sexual abuse.**Also, do not post content or engage in conduct that in any way sexualizes children. This includes real as well as manipulated media, animation (such as lolicon), and any type of digital creation (note that this includes AI-generated media).
+
+We report child sexual abuse material (CSAM) and grooming to the [National Center for Missing & Exploited Children](https://www.missingkids.org/), which may subsequently work with local law enforcement.
+(See our [Teen and Child Safety Policy Explainer](https://discord.com/safety/child-safety-policy-explainer) for more.)
+
+**7. If you are under the age of 18, do not engage in sexual conduct or any conduct that puts your online or physical safety at risk.**This includes consensual sexual interactions between teens, as well as any encouragement or coordination of potentially risky behaviors, such as vigilantism.
+
+We want teens to be able to express themselves freely on Discord as much as possible, but given the risks associated with online dating, we will remove spaces that encourage or facilitate dating between teens.
+(See our [Teen and Child Safety Policy Explainer](https://discord.com/safety/child-safety-policy-explainer) for more.)
+
+**8. Do not solicit sexual content from or engage in any sexual conduct with anyone under the age of 18.**We report child sexual abuse material (CSAM) and grooming to the [National Center for Missing & Exploited Children](https://www.missingkids.org/), which may subsequently work with local law enforcement. (See our [Teen and Child Safety Policy Explainer](https://discord.com/safety/child-safety-policy-explainer) for more.)
+
+**9. Do not make sexually explicit content available to anyone under the age of 18.**You must be age 18 or older to engage with adult content on Discord.
+
+Server owners must apply an age-restricted label to any channels that contain sexually explicit content.
+
+Users may not post sexually explicit content in any space that cannot be age-restricted, including in avatars, custom statuses or bios, server banners, server icons, invite splashes, emoji, and stickers.
+(See our [Sexual Content Policy Explainer](https://discord.com/safety/sexual-content-policy-explainer) for more.)
+
+**10. Do not share, distribute, or create sexually explicit or sexually suggestive content of other people without the subject’s consent.** This includes the non-consensual distribution of intimate media that was created either with or without an individual’s consent. (See our [Non-Consensual Adult Intimate Media Policy Explainer](https://discord.com/safety/non-consensual-intimate-media-policy-explainer) for more.)
+
+**11. Do not share content that glorifies, promotes, or normalizes suicide or other acts of physical self-harm.**This includes content that encourages others to cut, burn, or starve themselves, as well as content that normalizes eating disorders, such as anorexia and bulimia. Self-harm acts or threats used as a form of emotional manipulation or coercion are also prohibited. (See our [Suicide and Self-Harm Policy Explainer](https://discord.com/safety/suicide-self-harm-policy-explainer) for more.)
+
+**12. Do not share real media depicting gore, excessive violence, or animal harm, especially with the intention to harass or shock others.**(See our [Violence and Graphic Content Policy Explainer](https://discord.com/safety/violence-graphic-content-policy-explainer) for more.)
+
+## Respect Discord
+
+**13. Do not send unsolicited bulk messages (or spam) to others.**Also, do not facilitate this activity, such as by selling spambots, server “raid” tools, account-creation tools, token generators, CAPTCHA-solving services, or other spam tools. (See our [Platform Manipulation Policy Explainer](https://discord.com/safety/platform-manipulation-policy-explainer) for more.)
+
+**14. Do not use self-bots or user-bots.**Each account must be associated with a human, not a bot. (See our [Platform Manipulation Policy Explainer](https://discord.com/safety/platform-manipulation-policy-explainer) for more.)
+
+**15. Do not engage with our service in an inauthentic way.**This includes artificially inflating server membership, manipulating engagement metrics, and selling artificial engagement services. (See our [Platform Manipulation Policy Explainer](https://discord.com/safety/platform-manipulation-policy-explainer) for more.)
+
+**16. Do not sell or purchase Discord assets**, including accounts, usernames, servers, server permissions, or custom server invite links. (See our [Platform Manipulation Policy Explainer](https://discord.com/safety/platform-manipulation-policy-explainer) for more.)
+
+Abuse of Discord's paid features or monetization opportunities are covered under our [Paid Service Terms](https://discord.com/terms/paid-services-terms).
+
+**17. Do not share false or misleading information (otherwise known as misinformation).** Content that is false, misleading, and can lead to significant risk of physical or societal harm may not be shared on Discord. We may remove content if we reasonably believe its spread could result in damage to physical infrastructure, injury of others, obstruction of participation in civic processes, or the endangerment of public health. (See our [Misinformation Policy Explainer](https://discord.com/safety/misinformation-policy-explainer) for more.)
+
+**18. Do not misrepresent your identity on Discord in a deceptive or harmful way.**This includes creating fake profiles and attempts to impersonate an individual, group, or organization. (See our [Identity and Authenticity Policy Explainer](https://discord.com/safety/identity-authenticity-policy-explainer) for more.)
+
+**19. Do not evade permanent Discord-level enforcement actions.** This includes creating new or using existing accounts or communities after being removed for violating our platform rules. (See our [Identity and Authenticity Policy Explainer](https://discord.com/safety/identity-authenticity-policy-explainer) for more.)
+
+**20. Do not engage in activities that could damage or compromise the security of an account, network, or system.**This includes using deceptive techniques to trick others into revealing sensitive information (phishing), using malicious software (malware), and flooding a target with traffic in order to make a resource unavailable (denial-of-service attacks). (See our [Deceptive Practices Policy Explainer](https://discord.com/safety/deceptive-practices-policy-explainer) for more.)
+
+**21. Do not use or attempt to use Discord to promote, coordinate, or execute financial scams.**A financial scam is any intentionally deceptive act taken with the intent to receive an illegal, unethical, or otherwise dishonest gain. (See our [Deceptive Practices Policy Explainer](https://discord.com/safety/deceptive-practices-policy-explainer) for more.)
+
+**22. Do not engage in activities that fraudulently generate a profit at the expense of others.**This includes facilitating, providing instructions for, and participating in fraud. We do not allow coordinated efforts to defraud businesses, price gouging, forgery, money laundering, counterfeit goods, or tools that facilitate illegal behavior. (See our [Deceptive Practices Policy Explainer](https://discord.com/safety/deceptive-practices-policy-explainer) for more.)
+
+**23. Do not submit false, misleading, or abusive reports or requests to Discord’s support teams.**A report or request will be considered false or misleading if it contains demonstrably untrue information submitted with the intent to manipulate staff into taking a desired action. (See our [Discord Support Abuse Policy Explainer](https://discord.com/safety/discord-support-abuse-policy-explainer) for more.)
+
+## Follow the Law
+
+**24. Do not share content that violates anyone's intellectual property or other rights.** This includes sharing or selling game cheats or hacks. (See our [Unauthorized Copyright Access Policy](https://discord.com/safety/copyright-trademark-policy-explainer) for more.)
+
+For more information on how Discord handles copyright complaints, please view our[Copyright & Intellectual Property Policy](https://support.discord.com/hc/en-us/articles/4410339349655-Discord-s-Copyright-IP-Policy).
+
+**25. Do not organize, promote, or engage in the selling or facilitation of sales of regulated or potentially dangerous goods.**Regulated goods have laws in place that restrict the purchase, sale, trade, or ownership of the goods. Dangerous goods have a reasonable potential to cause real-world, physical harm to individuals. (See our [Dangerous and Regulated Goods Policy Explainer](https://discord.com/safety/dangerous-regulated-goods-policy-explainer) for more.)
+
+**26. Do not coordinate or participate in illegal gambling.**Users are responsible for complying with applicable gambling laws and regulation. (See our [Gambling Policy Explainer](https://discord.com/safety/gambling-policy-explainer) for more.)
+
+**27. Do not organize, promote, or engage in any other illegal activity**, such as human trafficking or sexual solicitation. (See our [Human Trafficking](https://discord.com/safety/human-trafficking-policy-explainer) and [Sexual Solicitation Policy Explainers](https://discord.com/safety/sexual-solicitation-policy-explainer) for more.)
+‍
+
+If you see any content or activity that violates these Guidelines, our [Terms of Service](https://discord.com/terms), or our other policies, please report it to us.
+You can learn more on how to report to us [here](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord). However, please note that we strongly discourage and [may take action against vigilantism](https://discord.com/safety/child-safety-policy-explainer), as this behavior can put individuals in harm’s way and can also interfere with our investigations and ability to report to law enforcement.
+
+These Guidelines will continue to evolve over time.
+This means we may take action against an account, server, or content that violates the spirit of these Guidelines when we encounter a new threat or harm that is not explicitly covered in the current version.
+
+We will always make our best effort to notify you when we update these Guidelines, but it is up to you to follow the spirit of them: Keep Discord safe and help us continue to make it the best place to talk, hang out and have fun with friends online.
+Thanks for doing your part.‍
+
+‍
+
+== doc: cp ==
+title: Cookie Policy
+--
+Archived Versions
+
+# Cookie Policy
+
+#### Effective: April 15, 2024
+
+#### Last Updated: March 15, 2024
+
+We may receive information from cookies (small text files placed on your computer or device) and similar technologies.
+First-party cookies are placed by us (and our third-party service providers) and allow you to use the services and help us analyze and improve your experience and the services.
+You can control cookies as described in the “How to control your privacy” section of Discord’s Privacy Policy.
+The services use the following types of cookies:
+
+- **Strictly Necessary Cookies**: These are required for services to function and to meet our legal obligations. If you try to use tools to disable these cookies, parts of the services may not work properly.
+
+- **Functional Cookies**: These help us provide enhanced functionality on the services like remembering language preferences. Disabling these could affect some service functionality.
+
+- **Performance Cookies**: These allow us or our third-party analytics providers to learn how you and others use and engage with the services so we can understand and improve them.
+
+### **Manage cookies**
+
+To control how information is collected and used from cookies on the services, you can take one or more of the following steps.
+
+- You can disable and manage some cookies through your browser settings. You will need to manage your settings for each browser you use. You can find instructions for how to manage Cookies in popular browsers such as [Internet Explorer](https://support.microsoft.com/en-us/windows/delete-and-manage-cookies-168dab11-0753-043d-7c16-ede5947fc64d#ie=ie-10), [Firefox](https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer?redirectlocale=en-US&redirectslug=Cookies), [Chrome](https://support.google.com/chrome/answer/95647?hl=en&ref_topic=14666), [Safari (iOS)](https://support.apple.com/en-us/HT201265), [Safari (Mac)](https://support.apple.com/guide/safari/manage-cookies-and-website-data-sfri11471/mac), and [Opera](https://blogs.opera.com/news/2015/08/how-to-manage-cookies-in-opera/).
+
+- To disable analytics cookies, you can use the browser controls discussed above or, for certain providers, you can use their individual opt-out mechanisms, such as Google Analytics Opt-Out.
+
+- Your mobile device may also include browser settings to manage the use of cookies. Your device may also have settings to control the collection and use of information in your apps.
+
+- Third party groups also enable you to limit how cookies are used for advertising purposes by participating third parties. You can learn more at [Network Advertising Initiative](https://optout.networkadvertising.org/), the [Digital Advertising Alliance](https://optout.aboutads.info/), and for users in the EU, the [European Interactive Digital Advertising Alliance](https://www.youronlinechoices.com/).
+
+- Depending on where you are accessing our services, you may be able to adjust your cookie preferences at any time through a cookies banner or by selecting “Cookie Settings” from the footer or menu on our website.
+
+If you disable or remove cookies, some parts of the services may not function properly.
+Information may be collected to remember your opt-out preferences.
+
+Questions or concerns about your privacy? You can email us at [privacy@discord.com](mailto:privacy@discord.com).
+
+== doc: tos ==
+title: Discord's Terms of Service
+--
+Archived Versions
+
+# Discord's Terms of Service
+
+#### Effective: September 29, 2025
+
+#### Last Updated: August 29, 2025
+
+Who we are
+
+Age requirements and responsibility of parents and legal guardians
+
+What you can expect from us
+
+Your Discord account
+
+Content in Discord’s services
+
+Your content
+
+Discord's content
+
+Other content
+
+Software in Discord’s services
+
+Copyright
+
+Discord’s paid services
+
+Restrictions on your use of Discord’s services
+
+Term & Termination
+
+Appeals
+
+Indemnity
+
+Services “AS IS”
+
+Data Charges
+
+Limitation of liability
+
+Settling disputes between you and Discord
+
+More important stuff
+
+Welcome! Discord enables you to build meaningful connections around the joy of playing games through voice, video and text features.
+We’re happy you’re here.
+
+These terms set forth our legal obligations to each other.
+They apply to your use of our services.
+
+‍**IMPORTANT NOTE: The section titled “**[**Settling Disputes Between You and Discord**](https://discord.com/terms#16)**” contains an arbitration clause and class-action waiver that applies to all U.S. or Canada-based Discord users.
+Please read this section carefully as it may significantly affect your legal rights, including your right to file a lawsuit in court.**
+
+When we say “Discord,” “we,” “us,” and “our” in these terms, we mean Discord Inc., its subsidiaries, and its related companies.
+
+When we say “services” in these terms, we mean Discord’s services, apps, websites, and other products.
+
+When we say “you” or “your,” we mean you.
+If you’re accessing our services on behalf of a legal entity (like your employer), you agree that you have the authority to bind that entity to these terms, and “you” and “your” will refer to that entity.
+
+We also have a [Privacy Policy](https://discord.com/privacy), [Community Guidelines](https://discord.com/guidelines), and other policies (as [listed here](https://support.discord.com/hc/articles/4420312247575) or as otherwise made available to you) that apply to your use of our services and are incorporated into these terms.
+You should read these policies—we’ve worked hard to make them simple and clear, and they contain important information about your use of our services.
+If you use our APIs, SDKs, or other developer services or software, Discord’s [Developer Terms of Service](https://discord.com/developers/docs/legal) and [Developer Policy](https://discord.com/developers/docs/policy) apply to that use.
+Discord’s [Paid Services Terms](https://discord.com/terms/paid-services-terms) apply to any purchase you make through Discord, and Discord’s [Monetization Terms](https://support.discord.com/hc/en-us/articles/5330075836311-Monetization-Terms) apply to any sales you make through Discord.
+By using Discord’s services, you agree to these terms.
+
+Together, these rules make Discord possible, and they matter to us.
+If you believe others aren’t following them, please let us know [by reporting it to us](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord).
+
+## Who we are
+
+We’re Discord! Discord Inc. is located at 444 De Haro Street #200, San Francisco, CA 94107, USA.
+Discord Netherlands B.V.
+is located at Schiphol Boulevard 195, 1118 BG Schiphol, Netherlands
+
+## Age requirements and responsibility of parents and legal guardians
+
+By accessing our services, you confirm that you’re at least 13 years old and meet the minimum age required by the laws in your country.
+Our services are not designed for nor directed towards users under the age of 13. We may take additional steps, including the use of third-party services, to determine whether you are old enough to create a Discord account or access certain features or spaces.
+By creating a Discord account or using our services, you accept and agree to be bound by these terms and represent that you have either reached the age of "majority" where you live or your parent or legal guardian agrees to be bound by these terms on your behalf.
+If you do not know whether you have reached the age of majority where you live, or do not understand this section, please ask your parent or legal guardian for help and ask them to read these terms with you.
+We maintain a [list of minimum ages](https://support.discord.com/hc/en-us/articles/360040724612) around the world as a resource for you, but we aren’t able to guarantee that it is always accurate.
+If you’re a parent or legal guardian, and you allow your child (who must meet the minimum age for your country) to use the services, then you and the minor child accept and agree to be bound by these terms and are responsible for all use of the Discord account or services, including your child’s activity on the services and purchases made by them, whether the minor’s account is now open or created later.
+
+## What you can expect from us
+
+Discord provides services that help you connect with other Discord users and communities.
+Discord users communicate primarily via “servers,” which are digital spaces made up of different types of channels.
+Text channels allow users to interact via text-based messages, as well as images, GIFs, emoji, and other uploadable media.
+Voice channels allow users to communicate by voice and/or streaming video.
+Users can also communicate one-to-one using direct messages, or communicate with a limited number of users via group direct messages.
+We’re always evolving our services, and we may create other types of spaces in the future!
+
+Users create servers, and users choose which servers to join and who their “friends” are.
+All users must follow our [Community Guidelines](https://discord.com/guidelines) and other policies, but in servers, the server owners and admins control the server permissions and additional rules, including establishing membership requirements and creating custom roles and what those roles can do within the server.
+Server owners and admins also control whether to make their server available in Server Discovery, whether to publish their server invite link on public websites, whether to enable community growth and safety features, and whether to add bots or other apps.
+These permissions, like the size of a server, may change over time.
+
+Discord is designed to make communicating with the people you want to speak to as easy as possible.
+Posts appear in text channels in the order in which they’re made.
+Voice and video communication happens in real time.
+We may build features that help you create content, communicate with others, discover or access content or third-party services, or join conversations more easily, or may highlight content and activity available to you on Discord that might be of interest.
+This may include the ability for you, or other users, to connect a Discord account and communicate on and off Discord through third-party services (like [in-game features](https://support.discord.com/hc/en-us/articles/27893392334359-In-game-Features-Powered-by-Discord-FAQ)). Our services may also include certain features and content that are provided or sponsored by others or that you can purchase from us or others (additional [terms](https://discord.com/terms/paid-services-terms) may apply). Learn more below about the [content](https://discord.com/terms#5) and [software](https://discord.com/terms#6) that may be in our services.
+
+Discord is designed to integrate with your device to make it easy to share what you’re up to.
+When Discord is running, we may identify active games and other applications on your device to allow you to quickly call a friend while in a game, stream what you’re doing on your device, share your status (including what game you're playing or what song you’re listening to if you link a music account), and more.
+Sharing gameplay and other activity status is fundamental to the Discord experience.
+You can change your Settings at any time, and you’re in control of whether or not you connect other accounts to Discord.
+
+Discord’s services may be personalized to each user based on a variety of factors, including their activity, preferences they identified in their Settings, and servers they belong to, so that you can see content and communities that may be of interest to you (such as features or activity on Discord, promotions from us, and sponsored content). You can control whether and to what extent Discord personalizes your experience in your Settings.
+
+Discord also takes user safety seriously.
+We provide features and services that are designed to help keep users safe.
+Certain features and settings may have different defaults depending on your age or where you live, and some may not be optional at all.
+We also provide tools and resources like [Family Center](https://discord.com/safety-family-center) and our [Guardian’s Guide](https://discord.com/safety-parents) to help parents and guardians better understand how Discord works, how their teens may use Discord, and how they can develop collaborative approaches to build positive online behaviors.
+We also provide features to help make Discord more accessible [as described here](https://discord.com/accessibility).
+
+We’re actively developing new features and products to improve Discord.
+As part of these efforts, we may add or remove features, start offering new services, or stop offering some services entirely (or just in some places or for some users) if they no longer make sense from a business perspective or create risk for Discord, our users, or other third parties.
+While we try to avoid disruptions, we cannot guarantee that there will not be an outage or change to the services, and your content may not be retrievable due to such outages or changes.
+We are not liable for any such outages or service changes.
+
+## Your Discord account
+
+To access the services on an ongoing basis, you will need to create a Discord account.
+You can provide a username and password, and a way of contacting you (such as an email address and/or phone number). You’ll also need to provide your birthday.
+In some cases, you may be required to verify your account or provide additional information.
+
+You are responsible for the security of your account, and you agree to [notify us](https://support.discord.com/hc/en-us/requests/new?ticket_form_id=360000029212) immediately if you believe your account has been compromised.
+If you use a password, it must be strong, and we (strongly) recommend that you use that password only for your Discord account and that you enable two-factor authentication.
+
+You must always provide accurate information to Discord and maintain the accuracy of the information associated with your account.
+We may assume that any communications we’ve received from your account or the associated contact information have been made by you, and that any purchases made using your account were made by you.
+
+If you get locked out of your account, we’ll need to contact you at the email or phone number associated with your account.
+If your account is compromised or you no longer have access to your email account or phone number, we may not be able to restore your access to your account or the servers you’ve created.
+
+You agree not to license, sell, lend, or transfer your account, Discord username, vanity URL, or other unique identifier without our prior written approval.
+We also reserve the right to delete, change, or reclaim your username, URL, or other identifier.
+
+## Content in Discord’s services
+
+#### **Your content**
+
+When we say “your content” in these terms, we mean all the things you add (upload, post, share, stream, etc.) to our services.
+This includes text, links, GIFs, emoji, photos, videos, documents, or other media.
+If we come up with another way for you to add content to the services, it includes that too.
+
+You don’t have any obligation to add content to the services.
+If you choose to add content to the services, you are responsible for ensuring that you have the right to do so, that you have the right to grant the licenses in this section of these terms, and that your content is lawful.
+We take no responsibility for any of your content, and we are not responsible for others’ use of your content.
+
+Our services allow users to add content in a number of different ways, including via direct messages, group direct messages, and in small and large servers.
+Some of these servers may be larger spaces, and if you share content within them, that content may be more likely to be accessed by a lot of people.
+For example, some servers are available in the Server Discovery section of the app and do not require an invite link to join.
+Other server owners may publish their server invite link on public websites.
+Anyone can access these spaces.
+You should be aware that these permissions are set by server owners or admins, and they may change over time.
+Please understand where you are posting on Discord, familiarize yourself with the relevant server permissions when joining and posting in a certain space, and choose the right space, features, and settings for you and your content.
+
+Your content is yours, but you give us a license (which is a form of permission) to it when you use Discord.
+Your content may be protected by certain intellectual property rights.
+We don’t own those.
+But by using our services, you grant us a license to use, reproduce, distribute, create derivative works of, display, and perform your content.
+The rights you grant in this license are for the limited purpose of providing, developing, and improving our services as permitted by applicable laws.
+This license is worldwide, non-exclusive (which means you can still license your content to others), royalty-free (which means there are no fees for this license), sublicensable, and transferable.
+Learn more about how we use your content in our [Privacy Policy](https://discord.com/privacy).
+
+We reserve the right to block, remove, and/or permanently delete your content if we determine it is in breach of these terms, our [Community Guidelines](https://discord.com/guidelines), our other policies, or any applicable law or regulation, or if it creates risk for Discord or negatively impacts the experience or interests of other Discord users to continue to make it available.
+You agree that we may disclose your content to third parties outside of the services when we believe we’re required to do so by law or regulation or that doing so is necessary to prevent harm to a person or to protect Discord’s rights and property.
+
+We [welcome feedback](https://support.discord.com/hc/en-us/requests/new?ticket_form_id=360000029212) on our services.
+By sending us feedback, you grant us a non-exclusive, perpetual, irrevocable, transferable license to use the feedback and ideas generated from the feedback without any restrictions, attribution, or compensation to you.
+
+#### **Discord’s content**
+
+Our services include some content that belongs to us, such as the design of our apps and websites, our art and images, and content written by us.
+You may use our software as outlined in these terms.
+You may only use our trademarks (or other brand indicia) and copyrights as permitted in our [Brand Guidelines](https://discord.com/branding) or with our prior written permission.
+We retain all intellectual property rights in our content.
+
+#### **Other content**
+
+*Other people’s content.* Our services might also provide you with access to other people’s content. You may not use this content without that person’s consent, or as allowed by law. Other people’s content is theirs and doesn’t necessarily reflect Discord’s own views. Discord doesn’t endorse or verify the accuracy or reliability of content shared by Discord users. We work hard to try to make Discord a safe, positive, and inclusive place, but cannot always prevent you from encountering content that you may find objectionable or offensive. You agree we will not be liable for any harm caused by that content. You may [report content](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord) that you think violates any of our policies. We have the right, but not the obligation, to review such reports and block or remove content at our discretion.
+
+*Third-party features and content.* Our services may also contain links to or allow you to access third-party websites, features, apps, or other content. This may include sponsored content (like Quests or other sponsored formats). We are not responsible for the content or services available from these third parties.
+
+## Software in Discord’s services
+
+*License to our software.* Some of our services allow you to download client software. So long as you comply with these terms, we grant you a worldwide, non-exclusive, personal, non-transferable, non-sublicensable, and non-assignable license to download, install, and run that software, solely to access our services.
+
+You may not copy, modify, create derivative works based upon, distribute, sell, lease, or sublicense any of our software or services.
+You also may not reverse engineer or decompile our software or services, attempt to do so, or assist anyone in doing so, unless you have our written consent or applicable law permits it.
+
+Although we are granting you this license, we retain any intellectual property rights we have in our software and services.
+
+*Open source.* Some of Discord’s services [include software](https://discord.com/acknowledgements) subject to separate [open source license terms](https://discord.com/licenses), and your use of those services are subject to your compliance with those license terms, when applicable. We encourage you to review them, as some licenses may explicitly override these terms.
+
+*Third-party services.* Discord may allow you to access apps, bots, or other products, features, or services developed by third parties (“third-party services”). For example, third parties can build apps for content moderation or interactive games that server administrators can add to their servers on Discord, or that incorporate certain Discord-powered features or functions (such as messaging capabilities) into their services (such as games played off Discord). It’s your choice whether to use these third-party services and whether to participate in Discord servers or other spaces that incorporate them. You should review any terms and policies provided by the third parties before doing so as they govern your use of their services. While these third parties do need to follow all policies that apply to them (which may include these Terms, our [Community Guidelines](https://discord.com/guidelines), [Developer Terms of Service](https://discord.com/developers/docs/legal), and [Developer Policy](https://discord.com/developers/docs/policy)), Discord is not responsible for any third-party services. The third parties control the operation, functionality, and availability of their services, including whether to make them available in our discovery surfaces. Discord does not warrant or endorse, and will not have any liability for, any third-party services. You may report third-party apps (including bots and Activities) that you think violate any of our applicable policies through this [form](https://support.discord.com/hc/en-us/requests/new?ticket_form_id=12275528604823) or reporting options we make available via our services. We have the right, but not the obligation, to review such reports and take enforcement actions at our discretion.
+
+## Copyright
+
+We respect the intellectual property of others and expect our users to do the same.
+See our [Copyright & IP Policy](https://support.discord.com/hc/articles/4410339349655) for information on how to file a copyright complaint.
+
+## Discord’s paid services
+
+We won’t charge you a fee to use the basic functionality of our services, but you may be able to pay for additional features and products.
+Discord’s [Paid Services Terms](https://discord.com/terms/paid-services-terms) also apply to any purchase you make using Discord’s supported purchase flows, and you may also be asked to agree to separate terms such as our [Monetization Terms](https://support.discord.com/hc/en-us/articles/5330075836311-Monetization-Terms) before purchasing or selling new offerings through Discord.
+
+## Restrictions on your use of Discord’s services
+
+When using our services, you must comply with these terms and all applicable laws, rules, and regulations, and you must only use the services for authorized and acceptable purposes.
+You must also adhere to our [Community Guidelines](https://discord.com/guidelines) and other policies, which contain more detailed rules about your content and behavior when using Discord and how we enforce them on Discord.
+
+Fundamentally, do not do, try to do, or encourage or help others to do any of the following:
+
+- **Don’t use the services to do harm to yourself or others.** Among other things, this includes trying to gain access to another user’s account or any non-public portions of the services; infringing anyone else’s intellectual property rights or any other proprietary rights; exploiting, harassing, bullying, spamming, auto-messaging, or auto-dialing people through our services; and using our services to plan or cause real-world harm to someone else.
+
+- **Don’t use the services to do harm to Discord.** Among other things, this includes trying to gain access to, intentionally overburdening, or attacking our systems; scraping our services without our written consent, including by using any robot, spider, crawler, scraper, or other automatic device, process, or software; selling, licensing, or otherwise commercializing content or data obtained from our services; transmitting viruses or other malicious code to our services; using any unauthorized software designed to modify the services; abusing or defrauding us or our payment systems; copying, dismantling, or reverse engineering any of our services or using our intellectual property without permission; and misusing our reporting or customer service mechanisms.
+
+- **Don’t use the services to do anything else that’s illegal.** This includes using the services to plan or commit any crime or do anything else that is illegal.
+
+We encourage you to [report content](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord) or conduct that you believe violates these restrictions.
+You can learn more about our approach to safety and content moderation in our [Safety Center](https://discord.com/safety/our-approach-to-content-moderation). **If you or someone else is in immediate danger, please contact your local law enforcement agency.
+Please note that you cannot contact law enforcement or other emergency services via our services.**
+
+## Term & Termination
+
+Your right to terminate.
+You’re free to stop using Discord’s services at any time and for any reason.
+To terminate this agreement, you may delete your Discord account through the Settings page in the Discord app (the gear icon next to your username) and discontinue use of the services.
+Certain provisions of these terms will survive termination as outlined below in the “Survival” section.
+
+Disabling your account limits the processing of your personal information as described in our [Privacy Policy](https://discord.com/privacy). Disabling your account does not terminate this agreement.
+
+Our right to terminate.
+Subject to applicable law, we reserve the right to suspend or terminate your account and/or your access to some or all of our services with or without notice, at our discretion for any reason, or for the following reasons:
+
+- You breach, or you encourage or help others to breach, these terms (including, our [Community Guidelines](https://discord.com/guidelines), our other policies, or additional terms that apply to specific services).
+
+- We’re required to do so to comply with a legal requirement or court order.
+
+- We reasonably believe termination is necessary to prevent harm to you, us, other users, or third parties.
+
+- Your account has been inactive for more than two years.
+
+- Continuing to allow your account to be active, giving you access to some or all services, or hosting your content creates risk for Discord, other users, or third parties.
+
+However, we will give you advance notice if reasonable to do so or required by applicable law.
+
+## Appeals
+
+We value transparency and work hard to give you context for the decisions we make.
+You can appeal any enforcement action we take under these terms or other policies, including terminations, suspensions, or content removals through this [form](https://dis.gd/request) or available [in-app options](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord). If you reside in the European Union, your appeal must be submitted within six months of the day the relevant decision has been notified to you.
+
+## Indemnity
+
+You will indemnify and hold Discord and its officers, directors, employees and agents harmless from and against any claims, liabilities, damages, and costs (including reasonable legal and accounting fees) related to (a) your access to or use of our services or third-party services, (b) your content, (c) your violation of these terms, or (d) your negligence or willful misconduct.
+
+## Services “AS IS”
+
+We work hard to offer great services, but we can’t guarantee any minimum levels of quality of services (which may also depend on factors beyond our control, such as the quality of your internet access and equipment). TO THE FULLEST EXTENT PERMITTED BY LAW, DISCORD, ITS AFFILIATES, AND THEIR RESPECTIVE SUPPLIERS MAKE NO WARRANTIES, EITHER EXPRESS OR IMPLIED, ABOUT THE SERVICES.
+THE SERVICES ARE PROVIDED “AS IS.” WE ALSO DISCLAIM ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT, AND NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF DEALING OR USAGE OF TRADE.
+THE LAWS OF CERTAIN JURISDICTIONS OR STATES DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES.
+TO THE EXTENT SUCH WARRANTIES CANNOT BE DISCLAIMED UNDER THE LAWS OF YOUR JURISDICTION, WE LIMIT THE DURATION AND REMEDIES OF SUCH WARRANTIES TO THE FULL EXTENT PERMISSIBLE UNDER THOSE LAWS.
+
+## Data Charges
+
+You are responsible for any mobile charges that you may incur for using our services.
+This includes data charges and charges for messaging, such as SMS, MMS, or other messaging protocols or technologies.
+If you are not sure what you may be charged, you should ask your mobile service provider before using our services.
+
+## Limitation of liability
+
+WE DON’T EXCLUDE OR LIMIT OUR LIABILITY TO YOU WHERE IT WOULD BE ILLEGAL TO DO SO.
+IN JURISDICTIONS WHERE THE BELOW TYPES OF EXCLUSIONS AREN’T ALLOWED, WE’RE RESPONSIBLE TO YOU ONLY FOR LOSSES AND DAMAGES THAT ARE A REASONABLY FORESEEABLE RESULT OF OUR FAILURE TO USE REASONABLE CARE AND SKILL OR OUR MATERIALBREACH OF OUR CONTRACT WITH YOU.
+THIS PARAGRAPH DOESN’T AFFECT CONSUMER RIGHTS THAT CAN’T BE WAIVED OR LIMITED BY ANY CONTRACT OR AGREEMENT.
+
+THE INFORMATION PRESENTED ON OR THROUGH THE SERVICES IS MADE AVAILABLE SOLELY FOR INFORMATIONAL PURPOSES.
+WE DO NOT CONFIRM THE ACCURACY, COMPLETENESS, OR USEFULNESS OF THE INFORMATION.
+ANY RELIANCE YOU PLACE ON SUCH INFORMATION IS SOLELY AT YOUR OWN RISK.
+
+IN JURISDICTIONS WHERE EXCLUSIONS OR LIMITATIONS OF LIABILITY ARE ALLOWED, NEITHER DISCORD, ITS AFFILIATES, NOR OUR SUPPLIERS INVOLVED IN CREATING, PRODUCING, OR DELIVERING THE SERVICES WILL BE LIABLE, TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW, FOR ANY INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES, OR DAMAGES FOR LOST PROFITS, LOST REVENUES, LOST SAVINGS, LOST BUSINESS OPPORTUNITY, LOSS OF DATA OR GOODWILL, SERVICE INTERRUPTION, COMPUTER DAMAGE OR SYSTEM FAILURE, OR THE COST OF SUBSTITUTE SERVICES OF ANY KIND ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR FROM THE USE OF OR INABILITY TO USE THE SERVICES, WHETHER BASED ON WARRANTY, CONTRACT, STATUTE, TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT DISCORD OR ITS SUPPLIERS HAVE BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGE, EVEN IF A LIMITED REMEDY PROVIDED IN THESE TERMS IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.
+
+BESIDES THE TYPES OF LIABILITY WE CANNOT LIMIT BY LAW (AS DESCRIBED IN THIS SECTION), DISCORD LIMITS OUR LIABILITY TO YOU TO THE GREATER OF (A) THE AMOUNTS YOU HAVE PAID US IN THE THREE MONTHS BEFORE YOU FIRST ASSERT A CLAIM OR (B) $100 USD (OR THE EQUIVALENT IN YOUR LOCAL CURRENCY).
+
+DISCORD ISN’T LIABLE FOR THE CONDUCT OR CONTENT, WHETHER ONLINE OR OFFLINE, OF ANY USER OF OUR SERVICES.
+
+THE EXCLUSIONS AND LIMITATIONS OF DAMAGES SET FORTH ABOVE ARE FUNDAMENTAL ELEMENTS OF THE BASIS OF THE BARGAIN BETWEEN DISCORD AND YOU.
+THE LIMITATION OF LIABILITY DESCRIBED ABOVE SHALL APPLY FULLY TO RESIDENTS OF NEW JERSEY.
+
+## Settling disputes between you and Discord
+
+PLEASE READ THIS SECTION CAREFULLY.
+IT AFFECTS YOUR LEGAL RIGHTS, INCLUDING YOUR RIGHT TO FILE OR PARTICIPATE IN A LAWSUIT IN COURT AND LIMITING YOUR RIGHTS TO RESOLVE YOUR DISPUTE AS PART OF A CLASS OR REPRESENTATIVE ACTION.
+
+**This section applies to any and all disputes between you and Discord.** “Disputes” means all disagreements between us including but not limited to claims arising out of or relating to any aspect of the relationship between us, these terms, or your use of the services, whether based in contract, tort, statute, fraud, misrepresentation or any other legal theory (each a “Dispute” and collectively “Disputes”).
+
+**“Informal Dispute Resolution.”** Most Disputes can be resolved informally. If you have an issue with the services or Discord, you agree that you will reach out to us and use good faith efforts to settle the Dispute informally through negotiation before initiating a lawsuit or arbitration. This requires emailing [disputes@discordapp.com](mailto:disputes@discordapp.com) a written notice (“Written Notice”) about your issue, which must include: (1) your name; (2) the email address or phone number associated with your Discord account; (3) a detailed description of the issue; and (4) how you’d like to resolve it. This notice must be provided on an individual basis and you, along with your counsel if you have one, must be available personally for a telephone or videoconference to resolve your claims, unless Discord states in writing that you are not personally required to attend.
+
+If the Dispute is not resolved within 60 days after receipt of the Written Notice, you and Discord agree to resolve any remaining Dispute through further informal discussions or one of the formal dispute resolution provisions below.
+
+This Informal Dispute Resolution process, including your personal participation in the meet and confer is a prerequisite and condition precedent to commencing any formal dispute resolution proceeding.
+You and Discord (the “Parties”) agree that any applicable statute of limitations period and filing fees or other deadlines will be tolled while the Parties engage in this Informal Dispute Resolution process.
+The Parties further agree that whether a complaining Party has satisfied the requirements of this Informal Dispute Resolution process, including whether a Written Notice was properly submitted or contained all required information, is an issue that can be decided by a court as a prerequisite to arbitration.
+
+If you reside in the European Union, you may also be entitled to submit your complaint to the Out-of-Court Dispute Settlement (“OCDS”) mechanism under DSA Article 21. Note that a submission via the OCDS mechanism alone, without submitting a Written Notice to [disputes@discordapp.com](mailto:disputes@discordapp.com), will not toll the applicable statutes of limitations or other deadlines.
+
+**Governing Law, Jurisdiction, Class Action Waiver and Time Limitation.**
+
+EXCEPT WHERE PROHIBITED BY APPLICABLE LAW:
+
+**Choice of Law**. These terms and all Disputes between you and Discord, whether in arbitration or court (if a Dispute is non-arbitrable under these terms for any other reason), shall be governed by the law of the United States and the laws of California, without regard to conflicts of law provisions—in other words, any federal law or California law, including any conflict of law principle, that would provide for the application of the laws of another jurisdiction other than the United States or California shall not apply.
+
+**Venue and Jurisdiction**. By agreeing to these terms, you and Discord agree that to the extent any Dispute is not arbitrable—including any arbitration-related litigation, such as a motion to compel arbitration, to stay proceedings pending arbitration, or to confirm, modify, vacate, or enter judgment on an arbitration award—the Dispute must be resolved exclusively by a court of competent jurisdiction, federal or state (including small claims court), located in the County of New Castle, Delaware, and no other court. You and Discord consent to the exercise of personal jurisdiction over you by such courts with respect to any such Dispute.
+
+If you are a consumer residing in the European Union, this clause and these terms in general do not affect any mandatory consumer rights you may have under your local law, and all Disputes arising in connection with the services and/or these terms shall be submitted to the exclusive jurisdiction of the court of Amsterdam, the Netherlands or, if you are a consumer, to a court in your domicile if in an EU Member State.
+
+**Class Action Waiver.** You agree that any Dispute between you and Discord that for any reason is not subject to the “Agreement to Arbitrate” section below may only be pursued by you on an individual basis, and you may not bring a claim as a plaintiff or a class member in a class, collective, or representative action. To the extent a Dispute between you and Discord is subject to arbitration, the provisions set forth in the “Agreement to Arbitrate” apply, including those regarding class arbitration, private attorney general arbitration, arbitration involving joint or consolidated claims, and batching.
+
+**Time for Initiating a Claim.** No action, regardless of form, arising out of or relating to a Dispute may be brought by either Party more than one (1) year after the cause of action has accrued.
+
+‍IF YOU’RE A U.S. OR CANADIAN RESIDENT YOU ALSO AGREE TO THE FOLLOWING “AGREEMENT TO ARBITRATE” WHICH CONTAINS MANDATORY ARBITRATION PROVISIONS.
+PLEASE READ THIS SECTION CAREFULLY – IT MAY SIGNIFICANTLY AFFECT YOUR LEGAL RIGHTS, INCLUDING YOUR RIGHT TO FILE A LAWSUIT IN COURT:
+
+**Agreement to Arbitrate.**
+
+The “Agreement to Arbitrate” includes all provisions following this heading, through and including the paragraph titled “Changes to this Agreement to Arbitrate.”
+
+Only after engaging in the Informal Dispute Resolution process set forth in these Terms, and only after those efforts fail to resolve the Dispute, then either Party may initiate binding arbitration as the sole means to resolve Disputes, subject to the terms of this Agreement to Arbitrate and the applicable arbitration rules.
+
+You and Discord (collectively the “Parties”) agree that this Agreement to Arbitrate is made pursuant to a transaction involving interstate commerce, and shall be governed by the Federal Arbitration Act (“FAA”), 9 U.S.C.
+§§ 1-16.
+
+This Agreement to Arbitrate is intended to be interpreted broadly, and it applies to all Disputes between the Parties, including: (1) claims that arose, were asserted, or involve facts occurring before the existence of this Agreement to Arbitrate or any prior agreement; (2) claims that may arise after the termination of this Agreement to Arbitrate.
+This Agreement to Arbitrate supersedes any prior arbitration agreement between Discord and you.
+
+Except as set forth in the paragraph below titled “Exceptions,” the arbitrator, and not any federal, state, or local court or agency, shall have exclusive authority to resolve: (1) all Disputes; (2) whether a claim is subject to arbitration; and (3) any dispute regarding the payment of administrative or arbitrator fees (including the timing of such payments and remedies for nonpayment). The arbitrator shall be empowered to grant whatever relief would be available in a court under law or in equity.
+The arbitrator has the right to impose sanctions in accordance with the arbitration provider rules and procedures for any frivolous claims or submissions the arbitrator determines have not been filed in good faith, as well as for a Party's failure to comply with this Agreement to Arbitrate or the Informal Dispute Resolution process.
+
+ARBITRATION MEANS THAT YOU WAIVE YOUR RIGHT TO A JURY TRIAL.
+In some instances, the costs of arbitration could exceed the costs of litigation and the right to discovery may be more limited in arbitration than in court.
+YOU HEREBY ACKNOWLEDGE AND AGREE THAT YOU AND DISCORD ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+
+**‍Arbitration Rules.** For residents of the state of California, or Mass Arbitrations involving any residents of the state of California, the arbitration will be administered by ADR Services, Inc. (“ADR Services”) ([https://www.adrservices.com/](https://www.adrservices.com/)). For residents of all states other than California, and Mass Arbitrations involving no residents of California, the arbitration will be administered by National Arbitration and Mediation ("NAM") and resolved before a single arbitrator. For residents of all states other than California if, and only if, NAM is not available to arbitrate, the alternative arbitrator shall be ADR Services, Inc. (“ADR Services”) ([https://www.adrservices.com/](https://www.adrservices.com/)).
+
+Except as modified by this Agreement to Arbitrate, NAM will administer any arbitration in accordance with the NAM “Comprehensive Dispute Resolution Rules and Procedures,” “Fees For Disputes When One of the Parties is a Consumer,” and the “Mass Filing Supplemental Dispute Resolution Rules and Procedures” in effect at the time any demand for arbitration is filed with NAM, excluding any rules or procedures permitting class or representative actions.
+The applicable NAM rules and procedures are available at [www.namadr.com](https://www.namadr.com/) or by emailing National Arbitration and Mediation’s Commercial Department at [commercial@namadr.com](mailto:commercial@namadr.com).
+
+Except as modified by this Agreement to Arbitrate, ADR Services will administer any arbitration in accordance with the ADR Services Arbitration Rules and General Fee Schedule in effect at the time any demand for arbitration is filed with ADR Services, including its rules regarding “Mass Arbitrations,” and excluding any rules permitting class or representative actions.
+The applicable ADR Services rules and procedures are available at [www.adrservices.com](http://www.adrservices.com).
+
+If the amount in controversy does not exceed $10,000, and you do not seek injunctive or declaratory relief, then the arbitration will be conducted solely on the basis of documents you and Discord submit to the arbitrator, unless the arbitrator determines that a hearing is necessary or applicable law requires otherwise.
+If the amount in controversy exceeds $10,000 or seeks declaratory or injunctive relief, either Party may request (or the arbitrator may determine) to hold a hearing, which may be in-person, via videoconference, or via telephone conference.
+You and Discord agree that dispositive motions will be allowed in the arbitration.
+
+**‍Arbitration Costs.** ADR Services and NAM set forth fees for their services, which are available from each provider. If Discord is the Party initiating an arbitration against you, Discord will pay all costs associated with the arbitration, including the entire filing fee. If you initiate an arbitration against Discord, costs will be determined in accordance with the Rules for the applicable arbitration provider, to the extent allowed by law. In all arbitrations, unless otherwise required by law or the arbitration provider’s rules, you are responsible for all other additional arbitration costs incurred, including attorney’s fees and expert witness costs.
+
+The Parties agree that the arbitration provider has discretion to modify the amount or timing of any administrative or arbitration fees due under the applicable rules where it deems appropriate, provided that such modification does not increase the costs to you, and you waive any objection to such fee modification.
+The Parties also agree that a good-faith challenge by either Party to the fees imposed by an arbitration provider does not constitute a default, waiver, or breach of this Section while such challenge remains pending before the arbitration provider, the arbitrator, and/or a court of competent jurisdiction and all due dates for those fees shall be tolled during the pendency of such challenge.
+
+**Offer of Judgment.** At least 14 days before the date set for an arbitration hearing, any Party may serve an offer in writing upon the other Party to allow judgment on specified terms. If the offer made by the offering Party is not accepted by the other Party, and the other Party fails to obtain a more favorable award, the other Party will not recover its post-offer costs and will pay the offering Party’s costs from the time of the offer.
+
+**Arbitration Decision.** The decision of the arbitrator will be in writing and binding on you and Discord, and judgment to enforce the decision may be entered by any court of competent jurisdiction.
+
+Except as explicitly set forth in this Agreement to Arbitrate, the arbitrator, and not any federal, state or local court or agency, shall have exclusive authority to resolve all Disputes arising out of or relating to the interpretation, applicability, enforceability or formation of these terms, including any claim that all or any part of these terms are void or voidable, whether a claim is subject to arbitration, and any dispute regarding the payment of arbitration provider or arbitrator fees (including the timing of such payments and remedies for nonpayment). The arbitrator must follow these terms and can award the same damages and relief as a court.
+The arbitrator has the right to impose sanctions in accordance with the arbitration provider’s rules and procedures for any frivolous claims, improper claims, or submissions the arbitrator determines have not been filed in good faith, as well as for a Party's failure to comply with this Agreement to Arbitrate or claims filed on behalf of a claimant who is not party to this agreement.
+No arbitration award or decision will have any preclusive effect as to issues or claims in any dispute with anyone who is not a named party to the arbitration.
+
+**Arbitration Location**. Except as provided below in the “Mass Filings” section, if you are a resident of the United States and initiate arbitration, such arbitration will take place in the County where you reside, or if no arbitrator is available in that County, then at the closest arbitration location available in the state. If Discord initiates arbitration, and for residents in Canada, arbitration shall be initiated in the County of New Castle, Delaware, United States of America, unless you and Discord otherwise agree or unless the designated arbitrator determines, based on a written objection, that such venue would be unreasonably burdensome to any Party, in which case the arbitrator shall have the discretion to select another venue despite either Party’s initial selection. For any arbitration conducted, the Parties agree to submit to the personal jurisdiction of any federal or state court in New Castle County, Delaware, in order to compel arbitration, to stay proceedings pending arbitration, or to confirm, modify, vacate or enter judgment on the award entered by the arbitrator; and in connection with any such proceeding, the Parties hereby waive any and all jurisdictional and venue defenses otherwise available. The Parties agree that arbitration may take place exclusively by video, where such arrangements are acceptable to the appointed arbitrator.
+
+**Mass Filings.**
+
+For arbitrations before NAM (or any substitute provider for NAM that is agreed upon by the Parties or appointed by a court, due to NAM’s unavailability for any reason), to increase the efficiency of administration and resolution of arbitrations, in the event 100 or more similar arbitration demands (those asserting the same or substantially similar facts or claims, and seeking the same or substantially similar relief) presented by or with the assistance or coordination of the same law firm(s) or organization(s) are submitted to NAM against Discord within reasonably close temporal proximity ("Mass Filing"), the Parties agree (i) to administer the Mass Filing in batches of 100 demands per batch (to the extent there are fewer than 100 arbitration demands left over after the batching described above, a final batch will consist of the remaining demands) with only one batch filed, processed, and adjudicated at a time; (ii) to designate one arbitrator for each batch; (iii) to accept applicable fees, including any related fee reduction determined by NAM; (iv) that 10% of the anticipated total number of batches for the Mass Filing may proceed simultaneously as set forth in this batching provision and Agreement to Arbitrate, but no other demands for arbitration that are part of the Mass Filing may be filed, processed, or adjudicated until the completion of the “Mediation Period” described below, and after a prior batch of 100 is filed, processed, and adjudicated; (v) that fees associated with a demand for arbitration included in a Mass Filing, including fees owed by Discord and the claimants, shall only be due after your demand for arbitration is included in a set of batch proceedings and that batch is properly designated for filing, processing, and adjudication; and (vi) that the staged process of batched proceedings, with each set including 100 demands, shall continue until each demand (including your demand) is adjudicated or otherwise resolved.
+Arbitrator selection for each batch shall be conducted in accordance with the applicable NAM rules and procedures for such selection and shall be subject to any rights to strike an arbitrator provided under applicable state law if the rights granted by law exceed those provided for in the NAM rules.
+Notwithstanding the Section entitled “Arbitration Location,” for arbitrations subject to this “Mass Filings” Section, the arbitrator will determine the location where the proceedings will be conducted.
+**You agree to cooperate in good faith with Discord, the arbitrator, and the arbitration provider to implement such a “batch approach” or other similar approach to provide for an efficient resolution of claims, including the payment of combined reduced fees, set by NAM in its discretion, for each batch of claims.** Any disagreement between the Parties as to whether this provision applies or as to the process or procedure for batching, or whether any demands are properly brought and may be included in a batch, shall be resolved by a procedural arbitrator appointed by NAM.
+This "Batch Arbitration" provision shall in no way be interpreted as increasing the number of claims necessary to trigger the applicability of NAM’s Mass Filing Supplemental Dispute Resolution Rules and Procedures or authorizing class arbitration of any kind.
+If your demand for arbitration is included in the Mass Filing, any statute of limitation applicable to your claims will remain tolled until your demand for arbitration is decided, withdrawn, or is settled.
+
+For arbitrations before NAM, the results of the first completely adjudicated batch of demands will be given to a NAM mediator selected from a group of 5 mediators proposed by NAM, with Discord and the remaining claimants’ counsel being able to strike one mediator each and then rank the remaining mediators and the highest collectively ranked mediator being selected.
+The selected mediator will try to facilitate a resolution of the remaining demands in the Mass Filing.
+After the results of the first batch are provided to the mediator, Discord, the remaining claimants and their counsel, and the mediator will have 90 days (the **“Mediation Period”**) to agree on a resolution or substantive methodology for resolving the outstanding demands.
+If the Parties are unable to resolve the outstanding demands during the Mediation Period and cannot agree on a methodology for resolving them through further arbitrations, either Discord or any remaining claimant may opt out of the arbitration process (“Mass Arbitration Opt Out”) and have the demand(s) proceed in a court of competent jurisdiction.
+Notice of the Mass Arbitration Opt Out will be provided in writing within 60 days of the close of the Mediation Period.
+If neither Discord nor the remaining claimants decide to trigger the Mass Arbitration Opt Out and they cannot agree to a methodology for resolving the remaining demands through further arbitration, the arbitrations will continue with the batching process.
+Absent notice of a Mass Arbitration Opt Out, the arbitrations will proceed in the order determined by the sequential numbers assigned to demands in the Mass Filing.
+
+**Arbitration Proceedings at ADR Services.** Except as set forth in this provision, the paragraphs in the “Mass Filings” provision shall not apply to arbitrations proceeding at ADR Services, which the Parties agree shall be governed by ADR Services Rules, including ADR Services’ rules applicable to “Mass Filings”. For Mass Filings at ADR Services, the Parties also agree that after 10% of the total number of cases that are subject to the Mass Filings have been resolved, Discord and the remaining claimants shall participate in a mediation, and at the conclusion of that process, if the Parties are unable to resolve the outstanding demands and cannot agree on a methodology for resolving them through further arbitrations, either Discord or any remaining claimant may opt out of the arbitration process.
+
+**‍Opt-out.** You can decline this **Agreement to Arbitrate**–and no other provision of these terms–by emailing an opt-out notice to arbitration-opt-out@discord.com within 30 days of September 29, 2025 or when you first register your Discord account, whichever is later; otherwise, you shall be bound to arbitrate Disputes in accordance with the terms of these paragraphs. If you opt out of the Agreement to Arbitrate, Discord also will not be bound by it and there shall be no arbitration agreement existing between you and Discord, whether under these or prior arbitration provisions. If you opt out of the Agreement to Arbitrate, you may exercise your right to a trial by jury or judge, as permitted by applicable law, but any prior existing agreement to arbitrate Disputes will not apply to claims not yet filed. If you opt out of the Agreement to Arbitrate, you will not be opting out of any other provision of these terms and you agree to be bound by all other provisions of these terms, which shall remain in effect as allowable by law.
+
+**‍Exceptions.** You or Discord may still pursue claims, if they qualify, exclusively in a small claims court in the United States on an individual basis for Disputes and actions within the scope of such court’s jurisdiction, regardless of what forum the filing Party initially chose, and you and Discord both consent to venue and personal jurisdiction in that court. The small claims court, and not any arbitrator or arbitration provider, shall have the exclusive authority to resolve Disputes regarding whether a Dispute is properly within the jurisdiction of a small claims court. Additionally, Disputes concerning patents, copyrights, moral rights, trademarks, and trade secrets and claims of piracy or unauthorized use of our services will not be subject to arbitration. Either Party may also seek a declaratory judgment or other equitable relief in a court of competent jurisdiction regarding whether a Party’s claims are time-barred or may be brought in small claims court. Seeking such relief shall not waive a Party’s right to arbitration under this agreement, and any filed arbitrations related to any action filed pursuant to this paragraph shall automatically be stayed (and any applicable statute of limitations tolled) pending the outcome of such action. Either Party may elect to have Disputes regarding whether a complaining Party has satisfied the Informal Dispute Resolution procedures set forth above resolved by a court as a precursor to arbitration; otherwise it shall be resolved in the arbitration.
+
+**Class Arbitration and Collective Relief Waiver.** IF YOU’RE A U.S. RESIDENT, EXCEPT AS PROVIDED HEREIN, UNLESS DISCORD AGREES OTHERWISE IN A SEPARATE WRITING, YOU AND DISCORD AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN OUR INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING AND THE ARBITRATOR MAY AWARD RELIEF ONLY IN FAVOR OF THE INDIVIDUAL PARTY SEEKING RELIEF AND ONLY TO THE EXTENT NECESSARY TO RESOLVE AN INDIVIDUAL PARTY’S CLAIM. Where Discord does consent to consolidation, consolidation may be allowed by agreement or where ordered by a Procedural or Threshold Arbitrator at ADR Services or NAM and you agree to accept such consolidation. In cases consolidated pursuant to this paragraph, the relief may cover the consolidated claims.
+
+If the paragraph titled “Class Arbitration and Collective Relief Waiver,” the paragraph titled “Mass Filings,” or ADR Service’s Mass Arbitration rules are found unenforceable, then the “Agreement to Arbitrate” section will be null and void.
+If any other provision is found to be invalid, unenforceable or illegal, or otherwise conflicts with the rules of the applicable arbitration provider, then the balance of this Agreement to Arbitrate shall remain in effect and shall be construed in accordance with its terms as if the invalid, unenforceable, illegal or conflicting provision were not contained herein.
+
+This subsection does not prevent you or Discord from participating in a class-wide settlement of claims.
+
+**Changes to this Agreement to Arbitrate:** Discord will provide 30 days’ notice of the date of any material changes to this Agreement to Arbitrate. Changes will become effective on the 30th day and apply to all claims not yet filed, regardless of when they accrued. If you consent to these terms on or before the 30th day or continue to use the site after the 30th day, you agree that any unfiled claims of which Discord does not have actual notice under the Informal Dispute Resolution process are subject to the revised clause. If you reject any such changes by opting out of the Agreement to Arbitrate, you may exercise your right to a trial by jury or judge, as permitted by applicable law, but there shall be deemed to be no arbitration agreement between you and Discord and any prior existing agreement to arbitrate Disputes under a prior version of the Agreement to Arbitrate will not apply to claims not yet filed. If Discord changes this Agreement to Arbitrate after the date you first accepted this agreement (or accepted any subsequent changes to this agreement), you agree that your continued use of the Discord product(s) or services 30 days after such change will be deemed acceptance of those changes. If you do not agree to such change, you may opt out of this Agreement to Arbitrate by emailing an opt-out notice to [arbitration-opt-out@discord.com](mailto:arbitration-opt-out@discord.com) before the 30 day period expires.
+
+## More important stuff
+
+You have certain rights that, by law, can’t be limited by these terms, and we in no way intend to restrict those rights in these terms.
+The term “including” as used in these terms means “including without limitation.”
+
+**Entire agreement.** These terms cover the entire agreement between you and Discord for your use of our services.
+
+**Additional terms.** Where additional terms apply to our products or services, the additional terms will control with respect to your use of that product or service to the extent of any conflict with these terms. Additional information about our services is provided for users in Austria [here](https://discord.com/terms/eecc-addendum).
+
+**Bug reporting.** We support the responsible reporting of security vulnerabilities. To report a security issue, please visit [https://discord.com/security](https://discord.com/security).
+
+**Export Control.** You agree to comply with all applicable import, export, and re-export control laws and restrictions, including but not limited to those of the European Union and its member states, the U.S. Department of Commerce Export Administration Regulations (“EAR”) and economic sanctions maintained by the U.S. Office of Foreign Assets Control (“OFAC”), and the International Traffic in Arms Regulations (“ITAR”), and will not use the services to cause a violation of such laws or regulations. You agree to not use our services to store or distribute content that is subject to export controls, unless you have obtained all required government export authorizations. Further, you represent and warrant that you are not on any government list of prohibited or restricted parties, or otherwise subject to equivalent restrictions, as specified in the laws and regulations listed above or in your country’s laws. You may not download or use our services if you are located in a country or region subject to U.S. or E.U. government embargo (including Cuba, Iran, North Korea, Syria, and the Crimea region) unless that use is authorized by the United States and other relevant authorities.
+
+**Waiver, severability, and assignment.** If you fail to follow these terms and we don’t immediately act, that doesn’t mean we’re giving up any of our legal rights (such as acting in the future). If any part of these terms ends up being invalid or unenforceable based on a decision by any court or competent authority, the rest of these terms will not be affected. You may not assign these terms to anyone else without our written consent. We may assign our rights to any of our affiliates or subsidiaries, or to any successor in interest of any business associated with our services.
+
+**Survival.** Any part of these terms that by their nature should survive after termination of these terms will survive. As permitted under applicable law, this includes but may not be limited to the following:
+
+- Our rights to [retain and display certain data](https://support.discord.com/hc/en-us/articles/5431812448791-How-long-Discord-keeps-your-information);
+
+- Any amounts owed will remain due;
+
+- Any indemnification obligations (as applicable) such as those listed under the “Indemnity” section;
+
+- Any disclaimer of warranties such as those under the “Services ‘AS IS’” section;
+
+- Any applicable limitation of liability such as those under the “Limitation of Liability” section;
+
+- Any dispute resolution provisions, including the arbitration agreement, such as those under the “Settling disputes between you and Discord” section.
+‍
+
+**Updates to these terms.** We may decide to update these terms: (1) to reflect changes to our services or our business, (2) for legal or regulatory reasons, (3) to prevent abuse on or of our services, or (4) to better protect or serve users of our services. If these changes materially affect your Discord use or your legal rights, we’ll give you reasonable advance notice (unless the updates are urgent). If you continue to use our services after the changes have taken effect, it means that you agree to the changes. If you don’t agree, you must stop using our services.
+
+**Apple App Store.** If you download the Discord app from the Apple App Store or use our app on an iOS device, the below paragraph applies to you.
+
+These terms grant a non-transferable license to use the Discord App on any Apple/Mac product that you might own or control and as permitted by Apple’s policies.
+Apple has no obligation to furnish any maintenance and support services with respect to the Discord app.
+If the app fails to conform to any applicable warranty, you may notify Apple and Apple will refund the app purchase price to you (if applicable) and, to the maximum extent permitted by applicable law, Apple will have no other warranty obligation whatsoever with respect to the Discord app.
+Apple is not responsible for addressing any claims by you or any third party relating to the Discord app or your possession and use of it, including, but not limited to: (i) product liability claims; (ii) any claim that the Discord app fails to conform to any applicable legal or regulatory requirement; and (iii) claims arising under consumer protection or similar legislation.
+Apple is not responsible for the investigation, defense, settlement and discharge of any third-party claim that your possession and use of the Discord app infringe that third party’s intellectual property rights.
+Apple and its subsidiaries are third-party beneficiaries of these terms, and upon acceptance of the terms, Apple will have the right (and will be deemed to have accepted the right) to enforce these terms against you as a third-party beneficiary thereof.
+You represent and warrant that (i) you are not located in a country that is subject to a U.S. Government embargo, or that has been designated by the U.S. Government as a terrorist-supporting country; and (ii) you are not listed on any U.S. Government list of prohibited or restricted parties.
+You must also comply with any applicable third-party terms of service when using the Discord app.
+
+## Contacting each other
+
+If you have any questions about, or wish to contact us in connection with, these terms, please contact us at [privacy@discord.com](mailto:privacy@discord.com) unless otherwise stated in these terms.
+We may send you electronic communications related to our services.
+Where required, we’ll get your consent before sending you direct marketing, and we’ll make it easy for you to opt out.
+
+For technical support or other assistance with respect to our services, you can submit a request [here](https://support.discord.com/hc/en-us/requests/new).
+
+Discord Inc. is located at 444 De Haro Street #200, San Francisco, CA 94107, USA.
+Discord Netherlands B.V.
+is located at Schiphol Boulevard 195, 1118 BG Schiphol, Netherlands.
+
+== doc: tos-paid-services ==
+title: Paid Services Terms
+--
+Archived Versions
+
+# Paid Services Terms
+
+#### Effective: May 28, 2025
+
+#### Last Updated: May 28, 2025
+
+‍
+
+Thank you for buying something through Discord! These Paid Services Terms apply to anything bought or sold using Discord’s supported purchase flows and supplement our [Terms of Service](https://discord.com/terms). You may also be asked to agree to separate terms before accessing paid products or services.
+If you are under 18 (or the legal age of majority in your place of residence), you need your parent’s or guardian’s permission to make purchases through Discord.
+
+## Use of paid services
+
+We use third-party payment processors to transmit payments to us.
+By providing a payment method to us, you agree that (i) you are authorized to use the payment method you provide; (ii) you will in fact pay for the paid service by the date on which payment is due; (iii) the payment information you provide is true and accurate; (iv) we may retain the payment information and method that you and the issuer of your payment method or the applicable payment network submit to us; and (v) we are authorized to charge you for the paid service using the payment method you present.
+This includes any obligation you may have to pay any taxes applicable to the service you are buying.
+You also agree that we have permission to retain and/or share with financial institutions and our payment processors (including any institutions or processors we retain in the future) information regarding your purchase and your submitted payment information in order to process your purchase and to use the contact information (such as an email address or phone number) submitted by you to provide you with notices and disclosures relating to renewals, recurring charges, and changes affecting your purchase.
+
+## Payment methods
+
+Discord accepts certain payment methods.
+These may vary by country or paid service and may change from time to time.
+You can update your payment methods in the “Billing” section of the Settings page in your Discord account.
+Please note that Discord is not responsible for any fees or charges applied by your financial institution or payment method issuer related to our processing of your payment.
+In some cases, we may allow you to pay against an invoice.
+Invoices will be sent to the email address associated with your account, and we will invoice you no more than forty-five (45) days after the purchase of the relevant service.
+All amounts invoiced are due and payable within thirty (30) days from the date of the invoice, unless otherwise specified on the invoice itself.
+All amounts are payable in United States dollars unless otherwise specified.
+
+## Subscriptions
+
+We may allow you to purchase subscriptions to premium features and content.
+These subscriptions may be sold by Discord or others (see the section on “Stuff sold by others” below for more). Subscriptions purchased through Discord and associated subscription fees are available on the “Subscriptions” section of the Settings page in your Discord account.
+You will find details about the subscriptions you’ve purchased from Discord, the applicable subscription fee, and the next payment due date there as well.
+
+**Billing Cycle & Automatic Subscription Renewal.** We’ll automatically bill you starting on the date you first purchase your subscription (or whenever your payment method is successfully charged), and on each periodic renewal date (monthly, annually, or other renewal period) until cancellation (see “Cancellation” below for more information on how to cancel a subscription). By initiating your first subscription fee payment, you authorize us to charge your payment method for recurring subscription fees on an ongoing basis. For annual subscriptions, we’ll send you a reminder of the then-current subscription fee at least 30 days, and at most 60 days, in advance of your automatic renewal, or as otherwise required by applicable law. Some states and countries have mandatory laws regarding your cancellation rights, and this paragraph does not override those laws. UNLESS YOU NOTIFY US OF YOUR DESIRE TO CANCEL YOUR SUBSCRIPTION (IN ACCORDANCE WITH THE “CANCELLATION” SECTION BELOW), YOU UNDERSTAND THAT YOUR SUBSCRIPTION WILL AUTOMATICALLY CONTINUE AND YOU AUTHORIZE US TO AUTOMATICALLY CHARGE YOUR PAYMENT METHOD FOR THE AMOUNT OF YOUR SUBSCRIPTION FEE AND ANY APPLICABLE TAXES ON EACH PERIODIC RENEWAL DATE.
+
+**Price changes.** We may, from time to time, change the price for subscriptions, but we’ll give you advance notice of such changes and their effective date either via our services (such as a Discord system direct message) or to the contact information associated with your Discord account (or both). Subject to applicable law, you accept the new price by continuing to use or otherwise receive the benefits of the subscription service after the price change effective date. You may also reject the price change by canceling your subscription.
+
+**Cancellation.** You may cancel your subscriptions at any time by going to the “Subscriptions” or “Server Boosts” section of your Settings page. In-app subscription purchases made on iOS or Android devices can be canceled directly through the iOS App Store or Google Play. Following cancellation, you’ll continue to have access to premium features through the end of the current subscription period. For more information on cancellation, please visit [How to Cancel Your Nitro, Server Boosting, or Other Discord Subscriptions](https://support.discord.com/hc/en-us/articles/19580873036695).
+
+**Termination**.We may cancel or suspend any subscription you have purchased if you fail to pay the applicable subscription fees and any applicable taxes in full and in a timely manner according to these Terms. If your payment is not successful (for example, if your payment method expired or has insufficient funds), we may attempt to re-run your payment method. We will also try to provide you notice of the failed payment and the opportunity to make a valid, on time payment to us, but we are not obligated to do so. We may, in our sole discretion, choose not to cancel a subscription immediately for non-payment, in which case you will continue to be responsible for the fees due for the duration of the applicable subscription. In addition, if you fail to pay for a subscription, we may suspend your rights to use that premium service or we may change the type of privileges you have to a non-paid version of the service.
+
+Your subscription may also be terminated, in Discord’s sole discretion, if you violate the Discord Terms of Service or other published policies.
+If your Discord account is terminated, Discord will cancel your subscription where possible.
+If your subscription was purchased via mobile app stores (i.e. Apple iOS or Google Play), you are responsible for ensuring any active subscriptions are canceled.
+If your Discord account is terminated, you will not be entitled to a refund for any unused portion of your subscription.
+
+**Experimental features***.*We may, from time to time, test experimental features to help us improve Discord. Some of these features may be exclusively available for subscribers for a limited period of time. When we do this, we’ll label these features as beta features or similarly indicate that they are experimental features that may be subject to change or removal. You should not rely on these experimental features when deciding to purchase a premium subscription from Discord, as we may modify or remove them at our discretion.
+
+## Virtual Goods
+
+You may be able to purchase virtual goods from Discord through our services.
+If you do so, you’ll have a limited, personal, non-transferable and non-sublicensable license to use your purchased virtual goods, solely within our services and solely in conjunction with the Discord account through which you purchased them.
+Your license to use virtual goods cannot be sold, traded, transferred, exchanged, or used outside of your Discord account.
+You do not own, or have any other right, title, or other proprietary interest in these virtual goods, regardless of any consideration offered or paid in exchange.
+The license to those virtual goods is a software license to access and use the software that enables your access to the virtual goods.
+Virtual goods are not property and have no cash value.
+We reserve the right to control, regulate, change or remove any virtual goods, or terminate provision of virtual goods at any time, in our sole discretion, without any liability to you.
+The license you receive to use virtual goods terminates when your Discord account is deleted or terminated.
+This license may be terminated, in Discord’s sole discretion, if you violate the Discord Terms of Service or any other applicable policy.
+Additionally, if your account is suspended, your access to virtual goods may be suspended or terminated.
+We will not compensate you for this loss or make any refund to you, and we have no liability to you or to any third party associated with the loss of such virtual goods.
+
+## Stuff sold by others
+
+We may allow you to purchase subscriptions or other things offered by other sellers on Discord.
+Depending on the offering you are purchasing, you may transact directly with the seller via an accepted payment method, or with Discord in its capacity as payment collection agent for the purpose of accepting payments from you on behalf of the seller.
+In all cases, these sellers are responsible for describing and providing these offerings, not Discord.
+We do not control the quality of these offerings, and we cannot guarantee the identity of the people providing them or the validity of any claims they make.
+If you identify subscriptions or other offerings on our services that violate our policies, please [report them to us](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord). Sellers may have their own terms that apply to the products or services powering the offering that you purchase, such as rules applicable to their Discord app or server.
+In order to maintain access to the offerings that you’ve purchased from another user on Discord, you are responsible for complying with these applicable terms.
+If you lose access for violating these terms, any active subscription will be canceled and you will not be entitled to a refund.
+
+## Promotions
+
+We may occasionally offer promotions on paid services.
+The specific terms of each promotion will be stated at the time the promotion is offered.If you receive a discount, use a coupon code, or subscribe during a free trial or other promotion, your subscription will automatically renew for the full price of the subscription at the end of the promotional period.
+You must cancel the subscription prior to the end of the promotional period in order to avoid incurring further charges.
+After renewal, you may cancel your subscription at any time as described in the “Cancellation” section above.
+
+## Gifts
+
+You may be able to purchase and “gift” various products to other users, including subscription trials.
+Gifts may only be redeemed through Discord by clicking the gift link shared with you or by entering the gift code in the “Gift Inventory” section of the Settings page.
+There are no fees to access or utilize a gift.
+To redeem a gifted subscription trial, you may be required to enter a payment method and the subscription will automatically renew for full price at the end of the gifted subscription period.
+Once redeemed and activated, the code is void and cannot be transferred or assigned to any other user.
+A gift subscription trial is good for the particular service and term set forth in the redemption flow when you enter the code.
+At the end of that term, your subscription will automatically be renewed using the payment method provided when you redeemed the gift.
+Recipients of gift subscriptions may cancel their subscription at any time following activation, but the recipient is not entitled to a refund or credit of any kind in the event of such cancellation.
+Gift subscriptions may not be redeemed for cash or combined with other promotional offers, free trial offers, or incentives, except as required by law.
+Gift subscription codes do not expire, so please keep your gift subscription code in a safe location.
+We are not responsible for lost or stolen redemption codes or the unauthorized redemption of gift subscriptions, except as required by law.
+
+## Taxes and fees
+
+You’re responsible for all applicable taxes, data plans, internet fees, and other fees associated with your use of the services, and we’ll charge tax as required by applicable law
+
+## Changes to services
+
+We may change our paid services, in whole or in part, without notice to you if such changes are necessary, minor in nature, or required for legal or regulatory reasons.
+Necessary changes may include changes required to ensure the ongoing operation of our paid services, to prevent fraud or abuse, or to enhance existing features or to add additional features to the paid services, or to maintain the security of the services.
+If we make changes that will have a material negative impact on your use of the paid services or will remove existing paid features (except as described in *Experimental Features* above), we will provide you with reasonable advance notice.
+
+Additionally, We may decide to stop offering paid services, including subscriptions at any time, including in response to unforeseen circumstances beyond our control, or to comply with a legal requirement.
+In this case, we’ll cancel your subscription and refund the prorated portion of any prepaid subscription fee equal to the remaining unused term of the subscription.
+
+## Statutory warranties & Updates
+
+If you reside in the European Union, we have a legal obligation to make sure that anything bought or sold from us through our services conforms to the contract of sale.
+This excludes content, goods and services sold by others (as mentioned under the paragraph ‘Stuff sold by others’ above). As part of this obligation, we will, from time to time, provide updates for security and/or technical reasons.
+It is your responsibility to install such updates without delay and to update the operating system of your end device if this is required for an update.
+You may lose the right to invoke certain rights if you do not install the latest available updates.
+
+If you reside in the European Union, our commercial warranty does not affect any consumer rights you might have under applicable law in case of non-conformity of content, goods and/or services.
+
+## Right of Withdrawal
+
+When you purchase paid services from Discord, you are provided with access to this content immediately after your purchase is completed.
+If you reside in the European Union and seek to purchase paid services on Discord, you will be presented with a waiver to your right to cancel your subscription or purchase.
+If you wish to complete the purchase, you must agree to this waiver.
+
+## Refunds
+
+You can review our refund policy [here](https://support.discord.com/hc/articles/360012668071-Refund-Policy).
+
+## Discord Orbs
+
+‍Thank you for using Discord Orbs! This Discord Orbs section applies to the Discord Orbs promotional reward program (“Discord Orbs”) and forms part of our [Paid Services Terms](https://discord.com/terms/paid-services-terms). Your acceptance or use of Discord Orbs constitutes your consent to these Discord Orbs terms.
+
+### **Receiving Discord Orbs**
+
+Discord Orbs can only be received through promotional activities and actions you take on Discord.
+They cannot be purchased with cash or any real-world currency.
+Actions to receive Discord Orbs include, for example:
+
+- Completing specified Discord Quests
+
+- Participating in Discord promotions
+
+- Other methods as determined by Discord in its sole discretion
+
+Discord may implement reasonable limitations relating to Discord Orbs, including on the amount of Discord Orbs that may be received within specific time periods or through specific activities.
+These limitations are designed to maintain platform balance, protect our users, and prevent exploitation.
+
+### **Redeeming Discord Orbs**
+
+Discord Orbs can only be redeemed for eligible digital content or services offered by Discord and made available on the platform - such as items from the Shop, Nitro credits, and other virtual goods we may make available for redemption.
+Any digital content or services obtained by redeeming Discord Orbs may be subject to the applicable terms contained in the Paid Services Terms, including but not limited to terms governing **Subscriptions**, **Virtual Goods,**and **Termination**.
+
+All Discord Orbs redemptions are final and non-refundable.
+
+### **License to use Discord Orbs**
+
+When you receive Discord Orbs, you’ll have a limited, personal, non-transferable and non-sublicensable license to use your Discord Orbs solely within our services and solely in conjunction with the Discord account through which you acquired them.
+
+Your license to use Discord Orbs cannot be sold, traded, transferred, exchanged, or used outside of your Discord account or the Discord platform.
+You do not own, or have any other right, title, or other proprietary interest in Discord Orbs, and no consideration has been paid to you.
+The license to Discord Orbs is a software license to access and use the software that enables your access to Discord Orbs.
+Discord Orbs are not your property.
+Discord Orbs have no cash or other stored value, do not constitute money, are not a general medium of exchange, and exist solely for limited uses within Discord.
+We reserve the right to control, regulate, change or remove any Discord Orbs at any time without any liability to you.
+
+### **Permitted and prohibited uses**
+
+You may use Discord Orbs only for:
+
+- Acquiring eligible digital content, virtual goods, or services within Discord, or
+
+- Other activities expressly authorized by Discord
+
+‍
+
+You may not:
+
+- Transfer, sell, gift, or trade Discord Orbs with or to other users or third parties
+
+- Exchange Discord Orbs for real-world currency, goods, or services
+
+- Use Discord Orbs for any illegal or unauthorized purpose
+
+- Use automated systems or bots to accumulate Discord Orbs
+
+- Use Discord Orbs outside of the Discord platform
+
+- Manipulate the Discord Orbs system or exploit bugs to gain unfair advantages
+
+- Create a system that allows Discord Orbs to be transferred between users
+
+- Attempt to convert Discord Orbs into any other form of currency, including but not limited to virtual currency
+
+- Engage in any other abusive behavior, fraud, misrepresentation, or any other violation of any applicable Discord Terms or policies
+
+### **Discord Orbs balance and termination**
+
+Discord maintains records of Discord Orbs balances associated with user accounts.
+You are responsible for maintaining the security of your account and password, as further described in our [Terms of Service](https://discord.com/terms).
+
+Access to Discord Orbs may be terminated or suspended if you violate the Discord Terms of Service or other published policies.
+If your Discord account is terminated, suspended, or you otherwise lose access to your account, you will not be entitled to compensation for the loss of any unused Discord Orbs.
+The license to use Discord Orbs shall terminate if your Discord account is deleted or terminated.
+
+### **Changes to Discord Orbs**
+
+We may change Discord Orbs at any time, including but not limited to adjusting award rates, redemption values, or available items, or changing the terms governing Discord Orbs.
+We may also decide to stop offering Discord Orbs entirely, including in response to unforeseen circumstances beyond our control, or to comply with legal requirements.
+
+In case of significant changes, we’ll provide notice where possible, but we are not obligated to issue refunds or credits for any unused Discord Orbs.
+
+== doc: pp ==
+title: Discord Privacy Policy
+--
+Archived Versions
+
+# Discord Privacy Policy
+
+#### Effective: September 29, 2025
+
+#### Last Updated: August 29, 2025
+
+Welcome!
+
+A little bit about Discord
+
+The information we collect
+
+Information you provide to us
+
+Information we collect automatically
+
+Information we receive from other sources
+
+How we use your information
+
+How we disclose your information
+
+Data retention
+
+How we protect your information
+
+How to control your privacy
+
+International data transfers
+
+Services offered by third parties
+
+Data Protection Officer
+
+Information about local privacy laws
+
+Changes to this Privacy Policy
+
+Contact us
+
+## Welcome!
+
+This Privacy Policy explains how we collect, use, store, protect, and share your personal information through our services.
+If you reside in the European Economic Area (“EEA”), Discord Netherlands BV is the “data controller” of your personal information collected through the services (as defined in our [Terms of Service](https://discord.com/terms)). For everyone else, Discord Inc. is the data controller.
+It’s important that you read this entire policy, but here’s a summary to get you started:
+
+- **We care a lot about privacy**. We are committed to enabling you to build meaningful connections around the joy of playing games through voice, video and text features. Respecting user privacy is a key part of [that mission](https://discord.com/safety-privacy).
+
+- **We don’t sell your personal information**. Our business is funded through subscriptions, paid products, and sponsored content, not based on selling your personal information to third parties.
+
+- **We limit what information is required**. We require the information that enables us to create your account, provide and maintain our services, meet our commitments to our users, and satisfy our legal requirements. The rest is optional.
+
+- **We care deeply about safety**. Our dedicated Trust and Safety team works hard to help keep our users safe. We also use certain information to help us identify violations of our terms and policies (such as our [Community Guidelines](https://discord.com/guidelines)) in order to prevent harmful content or conduct on the services.
+
+- **We give you control**. We give you the ability to control your privacy on Discord.
+
+## A little bit about Discord
+
+Discord enables you to build meaningful connections around the joy of playing games through voice, video, and text features.
+Whether you’re part of a club, gaming group, or just a handful of friends that want to spend time together, Discord makes it easy to connect with friends.
+
+Our “services” has the same meaning as defined in the [Terms of Service](https://discord.com/terms). They include the Discord app, which can be accessed on mobile, web, desktop, console, or even a connected home appliance—any device with a web browser and internet connection.
+We also have a website, blog, and support center, and we may collect your information through other means like surveys, emails, and social media.
+If we build another product, our services include that too.
+
+As explained in our [Terms of Service](https://discord.com/terms), we allow users to add content to the services in a number of different ways, including via direct messages and in smaller and larger spaces.
+If you share content within larger spaces, that content may be accessed by many people, including people you do not know.
+For example, some servers are available in the Server Discovery section of the app and do not require an invite link to join.
+Other server owners may publish their server invite link on public websites.
+Anyone can access these servers, and you should be aware that server owners or admins set these permissions, and like the size of a server, the permissions may change over time.
+
+We may also use content posted in larger spaces to help us develop, improve, and power our services, including features that help you catch up on conversations and safety features that identify harmful content on the services and support the enforcement of our [Terms of Service](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines). These things are important to us, and we believe they will make Discord even better for our users.
+We will always try to let you know the type of space you are in (although we don’t control where invite links are shared or the permissions for that server). You can limit the extent to which your content is used for these purposes as described in the “How to control your privacy” section below.
+You can learn more about our approach to safety and content moderation, including how we use your information for these purposes, in our [Safety Center](https://discord.com/safety/our-approach-to-content-moderation). You should take all of this into account when you are using our services, and choose the spaces, features, and settings that are most appropriate for your content.
+
+We don’t make money from selling your personal information to third parties.
+Our business is funded through subscriptions, paid products, and sponsored content (like Quests and other sponsored formats).
+
+## The information we collect
+
+We collect certain information when you use Discord.
+This includes information you provide to us, information we collect automatically, and information we receive from other sources.
+
+#### **Information you provide to us**
+
+- **Account information**. When you create a Discord account, you can come up with a username and password, and provide a way of contacting you (such as an email address and/or phone number). You’ll also need to provide your birthday. In some cases, we may require additional information to verify your age. You may be required to verify your account or provide additional information (like a verified phone number) to your account. You may also have the option to add your name or choose a display name.
+
+- **Content you create**. This includes any content that you upload to the service. For example, you may write messages or posts (including drafts), send voice messages, create custom emojis, or post other content that you create with features that we develop. You may also upload and share files through the services. This also includes your profile information and the information you provide when you create servers. We generally do not store the contents of video or voice calls or channels. If we were to change that in the future (for example, to facilitate content moderation), we would disclose that to you in advance. We also don’t store streaming content when you share your screen, but we do retain the thumbnail cover image for the stream for a short period of time. We may build features that help users engage with voice and video content, like create or send short recordings.
+
+- **Payment information**. If you buy any paid services through Discord, you may need to submit a valid payment method and associated billing information, including your full name and billing address. Our payment processors, like Stripe and PayPal, receive and process your payment information. Depending on the processor, we may also receive and store certain billing information, including the last four digits of the credit card number associated with the transaction. If you sell something through Discord, you may be required to provide additional information to Discord or to our payment processors, such as bank account information to facilitate payments, tax identification information, and copies of government issued identification required to identify users in accordance with regulatory obligations. If we decide to process our own payments in the future, we would receive and process this information ourselves.
+
+- **Information from actions you take**. We collect information about your use of Discord and your activities on the services. This includes information such as the friends you add, the users, bots, and apps you engage with, the servers or other communities you join and participate in, your roles in servers, content moderation decisions you make, information about purchases or sales you make on or through Discord including what you purchased or sold, and other related actions. We may also collect limited information from your device while Discord is running (such as the game you are playing). You can control the extent to which we collect, use, and display this information as described in the “[How to control your privacy](https://discord.com/privacy#8)” section below.
+
+- **Information from optional features**. Certain features, like contact syncing, may require that you provide additional information (or grant us access to such information) to make them work. This also includes if you choose to interact with sponsored content, enable integrations, or authorize third-party services to share data with us. For example, when you link a music streaming or game account, we may collect information about that account such as the song you are listening to or the game you are playing in order to display that information on your profile or as your status (if you have chosen to do so).
+
+- **Other information you provide directly to us**. You may have the option to submit additional information as you use Discord. For example, you may participate in surveys where you can provide feedback on the services, or submit information to our Discord Support teams.
+
+#### **Information we collect automatically**
+
+We also collect information automatically from you when you use Discord.
+This includes:
+
+- **Information about your device**. We collect information about the device you are using to access the services. For example, this includes information like your IP address, operating system information, browser information, and information about your device settings, such as your microphone and/or camera.
+
+- **Information about your use of the apps or websites**. For example, we collect log and event information related to how and when you use our services (such as the pages, servers, and channels you visit, the activities you engage in, the features you use, and the surfaces or embedded content you interact with).
+
+- **Other information that we collect automatically**. When you take certain actions on other sites, we may receive information about you. For example, when we advertise for Discord on third party platforms, if you click on the ad, we may receive information about which ad you saw and on which platform. Similarly, we may also receive certain information when you click on a referral link, such as which website you came from.
+
+We may receive information from cookies (small text files placed on your computer or device) and similar technologies.
+You can find out more about Discord’s cookie usage and how you can manage your cookie permissions in our [Cookie Policy](https://discord.com/terms/cookie-policy).
+
+#### **Information we receive from other sources**
+
+We may receive information about you from other sources, including from other users and third parties, and combine that information with the other information we have about you.
+For example, if you interact with our social media account on another platform, we may receive certain information about you like your username on that platform.
+Similarly, when we advertise on other services, we may receive information about your engagement with those ads.
+We may also receive information about you from advertisers and third-party data providers, such as demographic information and how you engage with other products and services outside of Discord.
+
+## How we use your information
+
+Under certain data protection laws like GDPR, companies must have a “legal basis”—a valid reason—to process personal information.
+Discord relies on different legal bases to process your information for the purposes described in this Privacy Policy.
+We use the Information We Collect—[Account information](https://discord.com/privacy#:~:text=Account%20information.), [Content you create](https://discord.com/privacy#:~:text=a%20display%20name.-,Content%20you%20create.,-This%20includes%20any), [Payment information](https://discord.com/privacy#:~:text=you%20create%20servers.-,Payment%20information.,-If%20you%20buy), [Information from actions you take](https://discord.com/privacy#:~:text=Information%20from%20actions%20you%20take.), [Information used to enable optional features](https://discord.com/privacy#:~:text=Information%20used%20to%20enable%20optional%20features.), [Other information you provide directly to us](https://discord.com/privacy#:~:text=Other%20information%20you%20provide%20directly%20to%20us.), [Information about your device](https://discord.com/privacy#:~:text=Information%20about%20your%20device.), [Information about your use of the apps or websites](https://discord.com/privacy#:~:text=Information%20about%20your%20use%20of%20the%20apps%20or%20websites.), [other information that we collect automatically](https://discord.com/privacy#:~:text=Other%20information%20that%20we%20collect%20automatically.), and [Information we receive from other sources](https://discord.com/privacy#:~:text=Cookie%20Policy.-,Information%20we%20receive%20from%20other%20sources,We%20may%20receive,-information%20about%20you)—for the following reasons and according to these legal bases (where applicable). For each reason, we describe how we process your information to achieve each purpose.
+This processing can include use of automated technologies such as machine learning systems that help us power and improve our services.
+In certain jurisdictions, we rely on consent (implied or express) to collect, use and disclose personal information, subject to limited exceptions.
+As a result, the legal bases below may not apply to you.
+Please see Information About Local Privacy Laws page located [here](https://discord.com/terms/local-laws).
+
+**To fulfill our contract with you**
+
+- **To provide you with the services**. We use your information to provide you with the Discord services. For example, when you start a video call, we process your images and audio to make that work. We similarly collect and store the messages you send and display them as you direct. We also use the information you provide to us to create and manage your account and to facilitate purchases. When you enable optional features (like connecting your Discord account to other platforms), we use information to power the feature (like displaying what song you are listening to or game you are playing on another service within the Discord app).
+
+- **To meet our commitments to the Discord community**. We work hard to try to make Discord a safe, positive, and inclusive place. To do so, we use your information to monitor for and take action against users and content that violate our [Terms of Service](https://discord.com/terms), [Community Guidelines](https://discord.com/guidelines), and [other policies](https://support.discord.com/hc/en-us/articles/4420312247575). This includes responding to user reports, generating transcriptions of content as part of our investigation, detecting fraud and malware, and proactively scanning attachments and other content for illegal or harmful activity. We also use certain information, which may include content reported to us, content that violates our [Terms of Service](https://discord.com/terms), and certain other content widely available on the service (such as public posts, usernames, avatars, banners, user profiles, server names, server icons, and server banners), [to create systems and models](https://discord.com/privacy#2) that can be automated to more swiftly detect, categorize, and take action against prohibited content or conduct.
+
+- **To contact you**. We use your information to contact you in connection with your account, such as to verify or secure it with two-factor authentication. We may also use your information to contact you about important product or policy changes and to send you information about products you have purchased.
+
+- **To provide customer service**. We use your information to respond to your questions about our products and services, and to investigate bugs or other issues.
+
+**For our legitimate business interests**
+
+- **To protect our services**. We use your information to keep our services secure, to prevent misuse, and to enforce our Terms of Service and other policies against users who violate them.
+
+- **To report on our company’s performance**. We use your information to track the fundamental metrics of our business, to perform financial reporting, to respond to regulatory obligations, and to debug billing issues.
+
+- **To personalize the product**. We use your information to personalize our services. This can include customizing your experience on Discord so that you see communities, activities, applications, features or promotions from us, or other content that may be of interest to you. As discussed in the “[How to control your privacy](https://discord.com/privacy#8)” section below, you can choose to what extent we will use your personal information to personalize your Discord experience.
+
+- **To deliver relevant sponsored content**. We use your information to help us surface sponsored content (like Quests and other sponsored formats) that may be of interest to you. As discussed in the “[How to control your privacy](https://discord.com/privacy#8)” section below, you can choose to what extent we will use your personal information to personalize your Discord experience.
+
+- **To improve our services**. We use your information to help us understand how users interact with our services, what features or products users may want, to develop features that make Discord safer and better to use, or to otherwise understand and improve our services. This includes information about how you use our services and how servers are structured. We may also use certain content that is widely available to better understand, for example, what topics servers cover and what content is most interesting within those servers. Similarly, you can limit to what extent we use your personal information for these purposes.
+
+- **To advertise our services on Discord and other platforms**. We are proud of the product we've built. We may tell you about our paid services and other features directly in the services and through our own channels, and we spend money advertising Discord on other platforms. As part of that, we use certain information to assist in the delivery of our advertising, to measure the effectiveness of advertisements for our own products, and to improve such advertisements in the future.
+
+- **To contact you**. We may use your information to let you know about new products or features we think you’ll like, to ask you for feedback about our services, or to tell you about experiments that might interest you. You may opt-out of receiving such marketing communications. Where local law requires, we will obtain your consent before sending such communications.
+
+**To comply with our legal obligations**
+
+We retain and use your information in connection with potential legal claims when necessary and for compliance, regulatory, and auditing purposes.
+For example, we retain information where we are required by law or if we are compelled to do so by a court order or regulatory body.
+Also, when you exercise any of your applicable legal rights to access, amend, or delete your personal information, we may request additional information from you for the purpose of confirming your identity.
+
+**With your consent**
+
+‍We may also collect and use personal information with your consent, such as to send you marketing communications and personalize sponsored content where legally required.
+You can revoke your consent at any time (mostly through our services directly), though note that you might not be able to use any service or feature that requires collection or use of that personal information.
+
+**To protect someone’s vital interests**
+
+We may collect or share personal data if we think someone’s life is in danger—for example, to help resolve an urgent medical situation.
+
+## How we disclose your information
+
+- **When you tell us to**.When you add your content to the services, you are telling us to make that content available to certain people or communities. Who can access that information is determined by who can access a particular space. For servers, those permissions are set by server owners or admins. They control whether a server requires an invite link or is open and accessible to anyone. And these permissions, like the size of the server, may change over time. Similarly, if you link your Discord account with a third-party service (like a music-streaming service or gaming platform), embed content, interact with third-party content posted on Discord, interact with users on other services who have linked their account, or participate in a server that has third-party features like bots enabled, we may provide certain information to that service or to other Discord users to operate that content, service, or feature. Additionally, if you purchase goods or services from other users on Discord, we may disclose certain information to these users in order to facilitate the delivery of the goods or services purchased or help them understand and improve their business. We may also disclose your information as you otherwise instruct us or provide us your consent to do so.
+
+- **With our vendors**. We may provide information to vendors we hire to carry out specific work for us. This includes payment processors like Stripe and PayPal that process transactions on our behalf and cloud providers like Google that host our data and our services. We may also provide limited information to advertising platforms to help us reach people that we think will like our products and to measure the performance of our ads shown on those platforms. We do this to help bring more users to Discord and make our business successful, and provide only the information required to facilitate these services. This may include information like the fact that you installed our app or registered to use Discord. We may also provide information to analytics and measurement partners to measure the effectiveness of sponsored content if you engage with it (for example, by starting a Quest or clicking on other sponsored content).
+
+- **To comply with the law**. We may disclose information in response to a request for information if we believe disclosure is required by law, including meeting national security or law enforcement requirements. Where allowed and feasible, we may attempt to provide you with prior notice before disclosing your information in response to such a request. Our [Transparency Report](https://discord.com/safety-transparency) has additional information about how we respond to requests from governments and law enforcement entities.
+
+- **To prevent serious harm.** We may disclose information if we believe in good faith that it's necessary to prevent death or other serious harm to a person.
+
+- **To enforce our policies and rights**. We may disclose information if needed to enforce our [Terms of Service](https://discord.com/terms), [Community Guidelines](https://discord.com/guidelines), any of our other policies, or to protect the rights, property, and safety of ourselves and others.
+
+- **With our related companies**. We may provide information to [our related companies](https://support.discord.com/hc/articles/4410339409047), including parents, affiliates, subsidiaries, and other companies under common control and ownership.
+
+- **Sale, Acquisition, or Transfer of Assets**. We may disclose information if Discord is evaluating and/or engaging in a merger, acquisition, reorganization, bankruptcy, or sale, transfer, or change in ownership of Discord or any of its assets.**‍**
+
+- **Aggregated or de-identified information**. We may disclose information that has been aggregated or anonymized such that it cannot reasonably be used to identify you. For example, we may share aggregated user statistics in order to describe our business, features, or promotions to partners or the public.
+
+## Data retention
+
+We retain personal information until we determine it is no longer needed for the processing purposes for which we collected or retain it or for legal compliance.
+You can learn more about data retention periods in [our data retention policy](https://support.discord.com/hc/en-us/articles/5431812448791).
+
+## How we protect your information
+
+We take a number of steps to help protect your information.
+All information sent within our services is encrypted both in transit and at rest.
+For example, we use Transport Layer Security (“TLS”) to encrypt text and images in transit.
+We also enforce technical and administrative access controls to limit which of our employees and contractors have access to nonpublic personal information.
+Voice and video communications on Discord are designed to be end-to-end encrypted.
+You can verify that your calls are encrypted in the service.
+Learn more about [Discord’s end-to-end encryption](https://support.discord.com/hc/en-us/articles/25968222946071-End-to-End-Encryption-for-Audio-and-Video). You can help maintain the security of your account by [configuring two-factor authentication](https://support.discord.com/hc/en-us/articles/219576828-Setting-up-Two-Factor-Authentication).
+
+## How to control your privacy
+
+We believe that users should be able to tailor their Discord experience to their preferences, including privacy.
+And while local laws may require different things, we believe that our users should have at least the same basic ability to shape their experience no matter where they are in the world.
+Here’s how you can control how we process your information, how to delete or correct certain information, and how to request access to your information.
+Users in certain places may have specific rights under their local laws.
+You can learn more about these in the [Information About Local Privacy Laws page](https://discord.com/terms/local-laws).
+
+**Be aware of the Discord spaces you choose to participate in**
+
+You can choose what spaces to participate in and what information you add to our services.
+You can choose what messages to send or post, who to engage with (e.g., one or more particular users or a potentially unlimited group of users), what information to include in your profile, whether to connect any third party services to your Discord account, and more.
+For example, if you share content in certain spaces, such as servers listed in Server Discovery or with public invite links, your content may be accessed by anyone.
+
+**Customize your personal Discord settings**
+
+We offer a number of settings that allow you to tailor your experience within Discord.
+Some of these relate to specific features: for example, you can choose whether to display your current activity (like the game you are playing or the music you are listening to) in your status in your User Settings page (this is the gear icon next to your username).
+
+You can also access other privacy-related settings in your User Settings.
+For example, you can decide whether to filter potentially explicit content, who can add you as a friend, and more.
+This is also where you can limit certain types of processing of your information:
+
+- **Limit our ability to use your data to improve our services**. We offer certain settings that allow you to limit the information we collect to help us understand how users use our services, what features or products they may want, or to otherwise help us improve our business. If you turn off these settings, we will stop collecting and using new information about how you use and/or navigate Discord in order to understand and improve our services as described in these settings.
+
+- **Limit our ability to personalize Discord for you**. We offer certain settings that control whether and how we may personalize Discord for you, such as offering you relevant recommendations for in-app content and features or delivering relevant sponsored content. If these settings are disabled, we will no longer use information specific to your account to power features that personalize Discord for you as described in these settings.
+
+You can learn more about these and other privacy-related settings [in our Help Center](https://support.discord.com/hc/en-us/articles/360004109911-Data-Privacy-Controls) or in the User Settings menu within Discord.
+The default and availability of some of these settings may be different depending on factors like your [age](https://support.discord.com/hc/en-us/articles/18210995019671-Discord-Sensitive-Content-Filters).%22) or location.
+
+**Disable or delete your account**
+
+You can disable or delete your account via the User Settings menu.
+Disabling your account stops the processing of new data, but allows you to reactivate your account without interruption to you.
+Deleting your account permanently deletes identifying information and anonymizes other data as described in [our data retention policy](https://support.discord.com/hc/en-us/articles/5431812448791). You can learn more about how to delete your account in [this Help Center article](https://support.discord.com/hc/en-us/articles/212500837-How-do-I-permanently-delete-my-account-) and how to disable your account in [this Help Center article](https://support.discord.com/hc/en-us/articles/360004066391-How-Do-I-Disable-My-Account-).
+
+**Manage your content and servers**
+
+You may edit or delete specific pieces of information within the services:
+
+- You can edit or delete any message you have sent or content you have posted if you still have access to the space where you posted it.
+
+- You can edit or delete a Discord server if you have the permissions needed to do so.
+
+- You can edit or delete a channel from a Discord server if you have the permissions needed to do so.
+
+Content may be retained by Discord for use as described elsewhere in this policy and in [our data retention policy](https://support.discord.com/hc/en-us/articles/5431812448791). Also, in limited circumstances, we may have a legal obligation to retain certain information, even if you delete the information or your account.
+
+**Access your information**
+
+If you want to see what information we have collected about you, you can request a copy of your data in the Data & Privacy section of your User Settings.
+You should receive your data packet within 30 days.
+Data is delivered in common digital formats, including JSON and any other file format you used when uploading attachments to the services.
+You can learn more about how to access your information in our[Help Center](https://support.discord.com/hc/en-us/articles/360004027692-Requesting-a-Copy-of-your-Data).
+
+## International data transfers
+
+We are based in the United States, and we process and store information on servers located in the United States.
+We may also store information on servers and equipment in other countries depending on a variety of factors, including the locations of our users and service providers.
+These data transfers allow us to provide our services to you.
+By accessing or using our services or otherwise providing information to us, you understand that your information will be processed, transferred, and stored in the U.S. and other countries, where different data protection standards may apply and/or you may not have the same rights as you do under local law.
+
+When transferring data outside the EEA, we use [standard contract clauses](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32021D0914&from=EN) (Module 1 and Module 2), and we rely on the European Commission's [adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) about certain countries, as applicable, or other legally compliant mechanisms or conditions for such data transfer.
+
+Discord and its U.S. entities/subsidiaries (Backgammon Merger Sub II, LLC, Brazos Games, LLC, Discord International, Inc, Flames Sub LLC, and Sentropy Technologies Inc.) also comply with the EU-U.S. and Swiss-U.S. Data Privacy Frameworks, as well as the UK Extension to the EU-U.S. Data Privacy Framework.
+If you have questions or complaints regarding our compliance with the Data Privacy Framework principles, please reach out to us at privacy@discord.com.
+If we do not resolve your complaint, you may submit your complaint in accordance with the section titled “[Settling Disputes Between You and Discord](https://discord.com/terms#16)” in our [Terms of Service](https://discord.com/terms). Under certain conditions specified by the Data Privacy Framework principles, you may also be able to invoke binding arbitration to resolve your complaint.
+We are subject to the investigatory and enforcement powers of the U.S. Federal Trade Commission.
+In certain circumstances, we may be liable for the transfer of personal data from the EU, Switzerland, or the UK to a third party outside those countries.
+
+In compliance with the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF and the Swiss-U.S. DPF, Discord commits to cooperate and comply respectively with the advice of the panel established by the EU data protection authorities (DPAs) and the UK Information Commissioner’s Office (ICO) and the Swiss Federal Data Protection and Information Commissioner (FDPIC) with regard to unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF and the Swiss-U.S. DPF.
+
+For more information about the Data Privacy Framework principles and to view our certification, please visit the U.S. Department of Commerce’s [Data Privacy Framework site](https://www.dataprivacyframework.gov/s/).
+
+In order to learn about the specific rights you may have regarding the international transfer of your personal data, please consult the relevant [standard contract clauses](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32021D0914&from=EN) or [adequacy decisions](https://ec.europa.eu/info/law/law-topic/data-protection/data-transfers-outside-eu/adequacy-protection-personal-data-non-eu-countries_en) or reach out to us at privacy@discord.com.
+The rights listed under 'Exercise your rights' will always apply, regardless of whether your data is transferred or not.
+
+## Services offered by third parties
+
+We allow third-party developers to build certain features or other services and offer them within the Discord services, or to incorporate certain Discord-powered features or functions into their services.
+For example, server administrators can add “bots” created by third-party developers that provide features like content moderation and interactive games.
+Similarly, you may have access to your Discord friends list or messaging capabilities in third-party games, or games or Activities built by third parties offered within the Discord services.
+
+These third-party services need to follow all policies that apply to them (including often our [Developer Terms of Service](https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service) and [Developer Policy](https://support-dev.discord.com/hc/en-us/articles/8563934450327-Discord-Developer-Policy)). As part of these policies, we require developers to have a privacy policy that makes clear what they do with your information.
+Please review these privacy policies, as they describe what the third-party services may do with your information.
+We also require that certain popular apps apply for access to certain data.
+But because these services are operated by third parties, we don’t control them or what information they collect.
+It’s up to you whether to participate in a server or other space that uses apps, and whether to engage with third-party services in general.
+
+## Data Protection Officer
+
+You can contact Discord Netherlands BV’s Data Protection Officer at dpo@discord.com.
+
+We’ve appointed VeraSafe as Discord’s representative in the United Kingdom for data protection matters, pursuant to Article 27 of the UK General Data Protection Regulation.
+See the section “Contact Us” below.
+You can contact VeraSafe only on matters related to the processing of personal data.
+
+## Information about local privacy laws
+
+Certain local laws, such as the European Union’s General Data Protection Regulation (GDPR), Brazil’s Lei Geral de Proteção de Dados (LGPD), and California’s Consumer Privacy Act (CCPA), require services to provide information about the information they collect, how they use it, and the lawful basis for processing it.
+We’ve described most of that already in the earlier portions of this Policy, but you can find state and region specific information and disclosures [here](https://discord.com/terms/local-laws).
+
+**‍Exercising your rights:** As described in the “[How to control your privacy”](https://discord.com/privacy#8) section above, all our users have control over their information and can directly edit or delete information from their account and limit what data we process. If you are located in certain regions, including the European Union, you may have additional rights such as those listed below, and as outlined in the [state and region specific information](https://discord.com/terms/local-laws) and disclosures that you can exercise through the Discord app directly or by contacting us:
+
+- Right of access to your personal data
+
+- Right to rectify your personal data if it is incorrect
+
+- Right to erase your personal data
+
+- Right to limit the processing of your personal data
+
+- Right to the portability of your personal data
+
+- Right to object to the processing of your personal data
+
+- Right to withdraw consent. Withdrawing consent does not affect the lawfulness of processing based on consent before withdrawal.
+
+If you have any questions about these rights or wish to exercise control over your information, please reach out to privacy@discord.com.
+
+## Changes to this Privacy Policy
+
+We will update this Privacy Policy from time to time.
+We always indicate the date the last changes were published, and if changes are significant, we’ll provide a more prominent notice as required by law, such as by emailing you or highlighting the changes within the services.
+
+## Contact us
+
+Email us at privacy@discord.com with any questions about this Privacy Policy or how we process your information.
+We’ll be happy to help.
+
+To contact Discord’s Data Protection Officer, please email dpo@discord.com.
+
+You can also reach us by mail if you want.
+If you reside in the EEA, you can contact us at:
+
+Discord Netherlands BV
+
+ATTN: Privacy Policy
+
+Schiphol Boulevard 195
+1118 BG Schiphol,
+Netherlands
+
+If you reside anywhere else, you can contact us at:
+
+Discord Inc.
+
+ATTN: Privacy Policy
+
+444 De Haro Street #200
+
+San Francisco, CA 94107, USA.
+
+If you reside in the United Kingdom, you can also contact VeraSafe, Discord’s appointed representative for data protection matters related to the processing of personal data, using this contact form: [https://verasafe.com/public-resources/contact-data-protection-representative](https://verasafe.com/public-resources/contact-data-protection-representative) or via telephone at +420 228 881 031. VeraSafe’s mailing address is:
+
+VeraSafe United Kingdom Ltd.
+
+37 Albert Embankment
+
+London SE1 7TL United Kingdom
+
+== doc: pp-local-laws ==
+title: Information About Local Privacy Laws
+--
+Archived Versions
+
+# Information About Local Privacy Laws
+
+#### Last Updated: August 29, 2025
+
+Information for users in Brazil
+
+Information for users in Canada
+
+Information for Users in the Republic of Korea
+
+Information for Users in Certain U.S. States
+
+Information for Users in the EEA, United Kingdom, and Switzerland
+
+## Information for users in Brazil
+
+**Overview:** As described in the “[How to control your privacy](https://discord.com/privacy#8)" section of Discord’s Privacy Policy, all our users have control over their information and can directly edit or delete information from their account and limit what data we process. In addition to these rights, users residing in Brazil are afforded the right to certain additional information with respect to their personal information under the Lei Geral de Proteção de Dados (LGPD). If you are a Brazilian resident, this section applies to you.
+
+**Data Controller:** As described in the “[Welcome](https://discord.com/privacy#1)”section of Discord’s Privacy Policy, Discord Inc. is the controller for user data outside of the EEA and United Kingdom, including users in Brazil.
+
+**Exercising your rights:** All our users have control over their information and can directly edit or delete information from their account and limit what data we process. Users in Brazil have additional rights that you can exercise through the Discord app directly or by contacting us. Those rights include:
+
+- Right of access to your personal data
+
+- Right to rectify your personal data if it is incorrect
+
+- Right to erase your personal data
+
+- Right to limit the processing of your personal data
+
+- Right to the portability of your personal data
+
+- Right to object to the processing of your personal data
+
+- Right to withdraw consent. Withdrawing consent does not affect the lawfulness of processing based on consent before withdrawal
+
+- Right to the review of decisions based on the processing of personal data carried out exclusively by automated means
+
+Questions or concerns about your privacy? You can email us at privacy@discord.com.
+
+## Information for users in Canada
+
+**Overview:** As described in the “[How to control your privacy](https://discord.com/privacy#8)" section of Discord’s Privacy Policy, all our users have control over their information and can directly edit or delete information from their account and limit what data we process. In addition to these rights, users residing in Canada are afforded the right to certain additional information with respect to their personal information under the Personal Information and Electronic Documents Act (PIPEDA). If you are a Canadian resident, this section applies to you.
+
+**Data Controller:** As described in the “[Welcome](https://discord.com/privacy#1)”section of Discord’s Privacy Policy, Discord Inc. is the controller for user data outside of the EEA and United Kingdom, including users in Canada.
+
+**Exercising your rights:** All our users have control over their information and can directly edit or delete information from their account and limit what data we process. Users in Canada have additional rights that you can exercise through the Discord app directly or by contacting us. Those rights include:
+
+- Right of access to your personal data
+
+- Right to rectify your personal data if they are incorrect
+
+- Right to withdraw consent. Withdrawing consent does not affect the lawfulness of processing based on consent before withdrawal
+
+- Right to file a complaint regarding the processing of your personal data with the [Office of the Privacy Commissioner of Canada](http://priv.gc.ca/en)
+
+Additionally, you may contact Discord’s Privacy Officer by emailing dpo@discord.com.
+
+## Information for Users in the Republic of Korea
+
+**Overview:** As described in the “[How to control your privacy](https://discord.com/privacy#8)" section of Discord’s Privacy Policy, all our users have control over their information and can directly edit or delete information from their account and limit what data we process. In addition to these rights, users residing in the Republic of Korea are afforded the right to certain additional information with respect to their personal information under the Personal Information Protection Act. If you are a Republic of Korea resident, this section applies to you.
+
+**Data Controller:** As described in the “[Welcome](https://discord.com/privacy#1)”section of Discord’s Privacy Policy, Discord Inc. is the controller for user data outside of the EEA and United Kingdom, including users in the Republic of Korea.
+
+**Data retention and destruction:** We retain personal information until we determine it is no longer needed for the processing purposes for which we collected or retain it or for legal compliance. You can learn more about data retention periods and the deletion process in [our data retention policy](https://support.discord.com/hc/en-us/articles/5431812448791).
+
+**Exercising your rights:**All our users have control over their information and can directly edit or delete information from their account and limit what data we process. Users in the Republic of Korea have additional rights that you can exercise through the Discord app directly or by contacting us. Those rights include:
+
+- Right of access to your personal data
+
+- Right to rectify your personal data if they are incorrect
+
+- Right to erase your personal data
+
+- Right to limit the processing of your personal data
+
+- Right to the portability of your personal data
+
+- Right to object to the processing of your personal data
+
+- Right to withdraw consent. Withdrawing consent does not affect the lawfulness of processing based on consent before withdrawal.
+
+‍**Contact Us**
+
+If you reside in the Republic of Korea, you can contact Yulchon LLC, Discord's appointed representative for data protection matters related to the processing of personal data, using the email address: Yulchon_Discord_PA@yulchon.com or via telephone at 02-528-5200. Yulchon LLC is also a designated local agent under Article 32-5 of the Network Act.
+Yulchon LLC's mailing address is:
+
+Yulchon LLC
+Representative: Kang Seok Hoon
+38th Floor, Parnas Tower
+521 Teheran-ro, Gangnam-gu
+Seoul, South Korea
+
+**‍**Additionally, you may contact Discord’s Privacy Officer by emailing dpo@discord.com.
+
+## Information for Users in Certain U.S. States
+
+Exercising your rights: As described in the “[How to control your privacy](https://discord.com/privacy#8)" section of Discord’s Privacy Policy, all our users have control over their information and can directly edit or delete information from their account and limit what data we process.
+Depending on where you live, you may have certain additional rights in relation to your personal information.
+Please note that a number of these rights only apply in certain circumstances and all of these rights may be limited by law.
+You (or, in certain states as set forth below, an authorized agent acting on your behalf) can exercise these rights through the Discord app directly or by contacting us, including the right to:
+
+- Access and/or receive a copy of certain personal information we hold about you and obtain information about how we use such information and with whom we share or have shared it in the past
+
+- Correct your personal information
+
+- Delete certain personal information we hold about you
+
+- Receive information about the financial incentives that we offer to you, if any
+
+- Opt out of the processing your personal information for purposes of profiling in furtherance of decisions that produce legal or similarly significant effects, if applicable
+
+You also have the right to not be discriminated against for exercising your rights.
+The laws of the state above also provide residents the right to opt out of “sales” of your information and “sharing/processing of information for targeted advertising.” However, we do not sell the personal data of our users or share personal data for targeted advertising purposes.
+
+We also need to take reasonable steps to verify your identity before responding to a request.
+If you are an authorized agent submitting a request on a user’s behalf (where permitted), we may require proof of your written authorization before processing the request.
+Depending on where you live, you may have the right to appeal our decision to deny your request.
+
+You may also have the right to opt out of the “sale” of “personal data” or “sharing” of “personal data” for “cross-context behavioral advertising” or “targeted advertising,” as such terms are defined in applicable law.
+Discord does not sell the personal information of our users as those terms are defined in the CCPA.
+We may combine the data we collect with information from other businesses to deliver more relevant sponsored content to you on our Services.
+This activity is considered processing your personal information for targeted advertising under certain state laws.
+If you (or in applicable states, your authorized agent) would like to opt out of our use of your information for such purposes, you can opt out of sponsored content personalization by using the in-app toggles described [here](https://support.discord.com/hc/en-us/articles/360004109911-Data-Privacy-Controls).
+
+If you have any questions about these rights, wish to exercise them, or request an appeal, please reach out to us at privacy@discord.com.
+
+#### **Additional Information for Users in California**
+
+In addition to the rights described above, consumers residing in California are afforded the right to certain additional information with respect to their personal information under the California Consumer Privacy Act or (“CCPA”). If you are a California resident, this section applies to you.
+
+**‍Our collection and use of personal information:** We collect, and have in the past 12 months collected, the following categories of personal information and sensitive personal information (denoted by *): identifiers (such as your username, the email address you used to sign up, and your phone number if you’ve chosen to provide it); personal information categories listed in the California Consumer Records Statute (such as name and your phone number if you’ve chosen to provide it); characteristics of protected classifications under California or federal law (such as age); commercial information (a record of what you’ve bought from Discord, if anything); financial data (payment information, which we collect using a third party payment processor, and your history of purchases from Discord); internet or other network information (how you interact with the application); location information (because your IP address may indicate your general location); audio, electronic, visual, thermal, olfactory, or similar information (such as photographs, video recordings and voice recordings); account access credentials* (such as account log-in); contents of messages sent on the platform*; inference data about you (for example, what content you may be interested in); and other information that identifies or can be reasonably associated with you. For more information about what we collect and the sources of such collection, please see the [“The information we collect”](https://discord.com/privacy#3) section of Discord’s Privacy Policy. We collect and use sensitive personal information as defined by law (such as the CCPA), in accordance with applicable legal requirements, and we do not use or disclose it other than for purposes for which there is not a right to limit under the CCPA.
+
+We collect personal information for the business and commercial purposes described in the [“How we use your information”](https://discord.com/privacy#4) section of Discord’s Privacy Policy.**‍**
+
+**Disclosure of personal information:** We may disclose your personal information to third parties as described in the [“How we disclose your information”](https://discord.com/privacy#5) section of Discord’s Privacy Policy. We disclose the categories of personal information mentioned in that section for business or commercial purposes.
+
+‍**No sale of personal information**: The CCPA sets forth certain obligations for businesses that “sell” or “share” personal information.
+Discord does not sell the personal information of our users as those terms are defined in the CCPA.
+We may combine the data we collect with information from other businesses to deliver more relevant sponsored content to you on our services.
+This activity is considered processing your personal information for targeted advertising under certain state laws.
+If you (or in applicable states, your authorized agent) would like to opt out of our use of your information for such purposes, you can opt out of sponsored content personalization by using the in-app toggles described [here](https://support.discord.com/hc/en-us/articles/360004109911-Data-Privacy-Controls).
+
+We retain personal information as described in the “Data retention” section of Discord’s Privacy Policy and in [our data retention policy](https://support.discord.com/hc/en-us/articles/5431812448791).
+
+‍**Requests received**: please see [this page](https://support.discord.com/hc/articles/4410339387671) for information on the number of data requests we have received.
+
+California’s “Shine the Light” law gives residents of California the right under certain circumstances to request information from us regarding the manner in which we share certain categories of personal information (as defined in the Shine the Light law) with third parties, as defined under applicable law, for their direct marketing purposes.
+We do not share your personal information with third-parties for their own direct marketing purposes.
+
+Any residents under the age of 18 who have registered to use the services and who have posted content or information on the services can request that such information be removed from the services by contacting us at [privacy@discord.com](mailto:privacy@discord.com). Such request must state that they personally posted such content or information and detail where the content or information is posted.
+We will make reasonable good faith efforts to remove the post from prospective public view or anonymize it so the resident cannot be individually identified.
+This removal process cannot ensure complete or comprehensive removal.
+For instance, third parties may have republished the post.
+
+## Information for Users in the EEA, United Kingdom, and Switzerland
+
+**Overview:**As described in the “[How to control your privacy](https://discord.com/privacy#8)" section of Discord’s Privacy Policy, all our users have control over their information and can directly edit or delete information from their account and limit what data we process. In addition to these rights, users residing in the European Economic Area (EEA), United Kingdom (UK), and Switzerland are afforded additional rights under applicable EU, UK or Swiss data protection laws. For example, you can [request a copy of your data](https://discord.com/privacy#:~:text=or%20your%20account.-,Access%20your%20information,-If%20you%20want), ask to [have it deleted](https://discord.com/privacy#:~:text=Manage%20your%20content%20and%20servers), and [adjust your privacy settings](https://discord.com/privacy#:~:text=Manage%20your%20content%20and%20servers) right in the app. If you are a resident of these regions, this section applies to you.
+
+**Data Controller:**As described in the “[Welcome](https://discord.com/privacy#1)” section of Discord’s Privacy Policy, if you reside in the European Economic Area (“EEA”), Discord Netherlands BV is the “data controller” of your personal information collected through the services (as defined in our Terms of Service). For everyone else, Discord Inc. is the data controller. Details of our UK representative can be found at the end of this policy.
+
+**‍Exercising your rights:**All our users have control over their information and can directly edit or delete information from their account and limit what data we process. Users in the EEA, UK, or Switzerland may have additional rights that you can exercise through the Discord app directly or by contacting us. Those rights include:
+
+- Right of access to your personal data
+
+- Right to rectify your personal data if they are incorrect
+
+- Right to erase your personal data
+
+- Right to limit the processing of your personal data
+
+- Right to the portability of your personal data
+
+- Right to object to the processing of your personal data
+
+- Right to withdraw consent. Withdrawing consent does not affect the lawfulness of processing based on consent before withdrawal.
+
+We do not conduct any automated decision-making.
+
+If you have any questions about these rights or wish to exercise control over your information, please reach out to [privacy@discord.com](mailto:privacy@discord.com). Please note that a number of these rights only apply in certain circumstances, and all of those rights may be limited by law.
+For example, where fulfilling your request would adversely affect other individuals or our trade secrets or intellectual property, where there are overriding public interests or where we are required by law to retain your personal data.
+
+If you think we have infringed data protection laws, you can file a claim with the data protection supervisory authority in the EEA country in which you live or work or where you think we have infringed data protection laws, or with the UK Information Commissioner’s Office, as applicable to you.
+
+**EU-U.S./UK/Swiss Data Privacy Framework**
+
+Discord Inc complies with the EU-U.S. Data Privacy Framework (EU-U.S. DPF) and the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by the U.S. Department of Commerce.
+
+Discord Inc has certified to the U.S. Department of Commerce that it adheres to the EU-U.S. Data Privacy Framework Principles (EU-U.S. DPF Principles) with regard to the processing of personal data received from the European Union and the United Kingdom in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF.
+
+Discord Inc. has certified to the U.S. Department of Commerce that it adheres to the Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF Principles) with regard to the processing of personal data received from Switzerland in reliance on the Swiss-U.S. DPF.
+
+If there is any conflict between the terms in our privacy policy and the EU-U.S. DPF Principles and/or the Swiss-U.S. DPF Principles, the Principles shall govern.
+
+To learn more about the Data Privacy Framework (DPF) Program, and to view our certification, please visit [https://www.dataprivacyframework.gov/](https://www.dataprivacyframework.gov/).
+
+**Contact Us**
+
+Email us at privacy@discord.com with any questions about our Privacy Policy or how we process your information.
+
+To contact Discord’s Data Protection Officer, please email dpo@discord.com.
+
+You can also reach us by mail if you want.
+If you reside in the EEA, you can contact us at:
+
+Discord Netherlands BV 
+ATTN: Privacy Policy 
+Schiphol Boulevard 195 1118BG 
+Schiphol, Amsterdam, the Netherlands
+
+If you reside anywhere else, you can contact us at:
+
+Discord Inc. 
+ATTN: Privacy Policy 
+444 De Haro Street #200 
+San Francisco, CA 94107, USA
+
+If you reside in the United Kingdom, you can also contact VeraSafe, Discord’s representative, who has been appointed pursuant to Article 27 of the UK General Data Protection Regulation, by using this contact form: [https://verasafe.com/public-resources/contact-data-protection-representative](https://verasafe.com/public-resources/contact-data-protection-representative) or via telephone at +420 228 881 031. VeraSafe’s mailing address is:
+
+VeraSafe United Kingdom Ltd. 
+37 Albert Embankment 
+London SE1 7TL United Kingdom
+

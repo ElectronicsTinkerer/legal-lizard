@@ -10,6 +10,18 @@
 has_legaltxt = false
 tos = "https://www.avigilon.com/terms-of-service"
 
+[com.discord]
+# Note: the developer guidelines are currently missing from here!
+has_legaltxt = false
+robots_override = true
+community-guidelines = "https://discord.com/terms/guidelines-april-2024"
+cp = "https://discord.com/terms/cookie-policy-april-2024"
+tos = "https://discord.com/terms/terms-of-service-september-2025"
+tos-paid-services = "https://discord.com/terms/paid-services-terms-may-2025"
+pp = "https://discord.com/terms/privacy-policy-september-2025"
+pp-local-laws = "https://discord.com/terms/local-laws-august-2025"
+
+
 [com.duckduckgo]
 has_legaltxt = false
 tos = "https://duckduckgo.com/terms"
