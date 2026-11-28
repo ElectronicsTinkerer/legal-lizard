@@ -47,6 +47,8 @@ Sites without any override get the generic extraction; if that yields too little
 
 This task would be so much easier and consumer-friendly if terms of service, privacy policies, and other documents were placed in a easy to find location. Here I propose a `legal.txt` file, similar to `robots.txt` and `security.txt`. `legal.txt` is a file that is placed at common location (e.g. `example.com/legal.txt`). It includes ALL legal agreements that pertain to users and systems interacting with the services provided by the website or company. See [zrcn.org's](https://zrcn.org/legal.txt) for a live example.
 
+Besides, wouldn't it be nice if all the agents scraping your website knew where to look, rather than using up the web server's bandwidth as they search around to figure out what they're allowed to do? ;)
+
 ### legal.txt format
 
 Below is the v1.0.0 (20261127) specification for `legal.txt`.
