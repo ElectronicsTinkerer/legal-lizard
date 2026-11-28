@@ -1,6 +1,10 @@
 # Note: keep domains in alhpabetical order within each
 # dictionary nesting to make maintaining this a little
-# easier. Thanks!
+# easier. Thanks! Additionally, the ordering of these
+# keys matters (see commits fc9135a7 to 879c0ef) since
+# it determines the ordering of the sections in the
+# generated legal.txt file for websites that do not
+# have a legal.txt already available online.
 #
 # If a website has a text, markdown, or similar version
 # of their docs, I'd recommend using a link to these
