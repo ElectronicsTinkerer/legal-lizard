@@ -95,14 +95,17 @@ def strip_boilerplate(soup: BeautifulSoup) -> BeautifulSoup:
 
 
 # ---------------------------------------------------------------------------
-# Per-org Python overrides: org key -> callable(soup) -> soup/Tag/str
+# Per-org Python overrides: org key -> callable(raw_text) -> soup/Tag/str
 # ---------------------------------------------------------------------------
-Extractor = Callable[[BeautifulSoup], object]
+# Extractors receive the RAW response text (not a parsed soup) because some
+# bodies (e.g. JSON API responses) are mangled by HTML parsing before a soup
+# could be built. Returning a str means "render this as HTML/markdown".
+Extractor = Callable[[str], object]
 _REGISTRY: dict[str, Extractor] = {}
 
 
 def register_extractor(org_key: str) -> Callable[[Extractor], Extractor]:
-    """Decorator: @register_extractor('com.avigilon') on a function taking a soup."""
+    """Decorator: @register_extractor('com.avigilon') on a function taking raw text."""
     def deco(fn: Extractor) -> Extractor:
         _REGISTRY[org_key] = fn
         return fn
@@ -111,6 +114,14 @@ def register_extractor(org_key: str) -> Callable[[Extractor], Extractor]:
 
 def get_extractor(org_key: str) -> Extractor | None:
     return _REGISTRY.get(org_key)
+
+
+def _apply_extractor(fn: Extractor, raw: str) -> object:
+    """Run an extractor; soup results are returned as-is, strings re-parsed."""
+    result = fn(raw)
+    if isinstance(result, str):
+        return BeautifulSoup(result, "html.parser")
+    return result
 
 
 # ---------------------------------------------------------------------------
@@ -124,15 +135,13 @@ def extract_main_soup(
 ) -> BeautifulSoup:
     """Like extract_main_content, but returns the cleaned soup (or a soup of
     the selected element) so callers can convert the DOM to markdown."""
-    soup = BeautifulSoup(html, "html.parser")
     if org_key:
         fn = get_extractor(org_key)
         if fn is not None:
-            result = fn(soup)
+            result = _apply_extractor(fn, html)
             if isinstance(result, (Tag, BeautifulSoup)):
                 return result if isinstance(result, BeautifulSoup) else BeautifulSoup(str(result), "html.parser")
-            if isinstance(result, str):
-                return BeautifulSoup(result, "html.parser")
+    soup = BeautifulSoup(html, "html.parser")
     if drop:
         for el in soup.select(drop):
             el.decompose()

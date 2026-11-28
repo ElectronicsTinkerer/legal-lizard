@@ -6,7 +6,7 @@ from pathlib import Path
 
 from . import extractors  # noqa: F401  (loads per-org extractor overrides)
 from .config import OrgConfig, load_config
-from .extract import extract_main_soup
+from .extract import extract_main_soup, get_extractor
 from .fetch import FetchError, PoliteFetcher
 from .format import sentence_per_line
 from .legaltxt_build import build_legaltxt
@@ -36,8 +36,12 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def render_document(raw: str, org: OrgConfig | None) -> str:
-    """Turn a fetched document into markdown (HTML pages) or cleaned plain text."""
-    if looks_like_html(raw):
+    """Turn a fetched document into markdown (HTML pages) or cleaned plain text.
+
+    Non-HTML bodies (e.g. JSON API responses) still go through the org's
+    registered extractor, if any, so it can unwrap them.
+    """
+    if looks_like_html(raw) or (org is not None and get_extractor(org.key) is not None):
         keep = drop = None
         if org is not None and org.extract:
             keep = org.extract.get("keep")

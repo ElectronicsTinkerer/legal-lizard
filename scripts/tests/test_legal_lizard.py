@@ -211,8 +211,9 @@ def test_extract_main_content_drop_selector():
 
 def test_extract_main_content_registry_override():
     @register_extractor("com.test")
-    def _extract(soup):
-        return soup.select_one("article")
+    def _extract(raw):
+        from bs4 import BeautifulSoup
+        return BeautifulSoup(raw, "html.parser").select_one("article")
     try:
         text = extract_main_content(NAV_PAGE, org_key="com.test")
         assert "These Terms govern your use" in text
@@ -220,6 +221,16 @@ def test_extract_main_content_registry_override():
     finally:
         from legal_lizard import extract as _ex
         _ex._REGISTRY.pop("com.test", None)
+
+
+def test_mastodon_extractor_unwraps_api_json():
+    import legal_lizard.extractors  # noqa: F401  (loads mastodon.py)
+    api = '{"updated_at": "2022-10-07", "content": "<p>Policy text.</p>"}'
+    text = extract_main_content(api, org_key="social.mastodon")
+    assert "Policy text." in text
+    # Plain HTML still flows through the generic path.
+    html = "<html><body><article><p>Regular page.</p></article></body></html>"
+    assert "Regular page." in extract_main_content(html, org_key="social.mastodon")
 
 
 def test_extract_main_content_falls_back_when_empty():
