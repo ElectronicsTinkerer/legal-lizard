@@ -51,9 +51,20 @@ PYTHON=${PYTHON:-$(command -v python3)}
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 
+# The repo is owned by the service account but this installer runs as root, so git
+# refuses it with "detected dubious ownership". Register it as safe for root...
+git config --global --add safe.directory "$REPO"
+# ...and run repo-local git commands AS the service account, so files git writes
+# (e.g. .git/config) stay owned by the account the service runs as.
+if [[ $USER_UNITS -eq 1 ]]; then
+    GIT_AS=(git)
+else
+    GIT_AS=(runuser -u "$USER_NAME" -- git)
+fi
+
 # Repo-local git identity: the service account has no global git config.
-git -C "$REPO" config user.name "$GIT_NAME"
-git -C "$REPO" config user.email "$GIT_EMAIL"
+"${GIT_AS[@]}" -C "$REPO" config user.name "$GIT_NAME"
+"${GIT_AS[@]}" -C "$REPO" config user.email "$GIT_EMAIL"
 
 if [[ $USER_UNITS -eq 1 ]]; then
     UNIT_DIR="$HOME/.config/systemd/user"
