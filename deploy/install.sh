@@ -5,7 +5,11 @@
 #   sudo ./install.sh --user legal-lizard --repo /opt/legal-lizard \
 #       [--python /usr/bin/python3] [--git-name "Legal Lizard"] \
 #       [--git-email "legal-lizard@localhost"] [--branch nightly-runner] \
-#       [--user-units]
+#       [--user-units] [--no-venv]
+#
+# By default a virtualenv is created at <repo>/.venv (as the service account) with
+# scripts/requirements.txt installed into it, and the service uses that venv's
+# python. Pass --no-venv to use --python directly instead.
 #
 # --user must be an EXISTING account; this script fails if it does not exist.
 # The account needs an SSH key authorized for git@github.com (push access);
@@ -19,6 +23,7 @@ GIT_NAME="Legal Lizard"
 GIT_EMAIL="legal-lizard@localhost"
 BRANCH="nightly-runner"
 USER_UNITS=0
+NO_VENV=0
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -29,6 +34,7 @@ while [[ $# -gt 0 ]]; do
         --git-email) GIT_EMAIL="${2:?}"; shift 2 ;;
         --branch) BRANCH="${2:?--branch needs a value}"; shift 2 ;;
         --user-units) USER_UNITS=1; shift ;;
+        --no-venv) NO_VENV=1; shift ;;
         -h|--help) sed -n '2,12p' "$0"; exit 0 ;;
         *) echo "unknown argument: $1" >&2; exit 2 ;;
     esac
@@ -64,6 +70,24 @@ fi
 # Repo-local git identity: the service account has no global git config.
 "${GIT_AS[@]}" -C "$REPO" config user.name "$GIT_NAME"
 "${GIT_AS[@]}" -C "$REPO" config user.email "$GIT_EMAIL"
+
+# Everything below that touches the repo runs as the service account.
+if [[ $USER_UNITS -eq 1 ]]; then
+    RUN_AS=()
+else
+    RUN_AS=(runuser -u "$USER_NAME" --)
+fi
+
+# Virtualenv with the scraper's dependencies, created and owned by the service
+# account so the timer can use it without root.
+if [[ $NO_VENV -eq 0 ]]; then
+    VENV="$REPO/.venv"
+    "${RUN_AS[@]}" "$PYTHON" -m venv "$VENV"
+    "${RUN_AS[@]}" "$VENV/bin/python" -m pip install --quiet --upgrade pip
+    "${RUN_AS[@]}" "$VENV/bin/python" -m pip install --quiet -r "$REPO/scripts/requirements.txt"
+    PYTHON="$VENV/bin/python"
+    echo "created venv at $VENV and installed scripts/requirements.txt"
+fi
 
 if [[ $USER_UNITS -eq 1 ]]; then
     UNIT_DIR="$HOME/.config/systemd/user"

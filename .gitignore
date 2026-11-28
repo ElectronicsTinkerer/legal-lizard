@@ -3,3 +3,6 @@
 
 # Python Cache
 __pycache__
+
+# Installer-created virtualenv (deploy/install.sh)
+.venv/
