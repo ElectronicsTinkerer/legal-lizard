@@ -87,10 +87,15 @@ if command -v ssh >/dev/null 2>&1; then
     else
         SSH_AS=(sudo -u "$USER_NAME" -s /bin/sh -c 'exec ssh "$@"' ssh)
     fi
-    if "${SSH_AS[@]}" -o BatchMode=yes -o ConnectTimeout=10 -T git@github.com >/dev/null 2>&1; then
+    # GitHub answers `ssh -T git@github.com` with "successfully authenticated, but
+    # GitHub does not provide shell access" and exit code 1 even on SUCCESS, so
+    # match the message instead of relying on the exit status.
+    SSH_OUT=$("${SSH_AS[@]}" -o BatchMode=yes -o ConnectTimeout=10 -T git@github.com 2>&1 || true)
+    if grep -qi "successfully authenticated" <<<"$SSH_OUT"; then
         echo "SSH auth to git@github.com OK for $USER_NAME"
     else
         echo "WARNING: $USER_NAME cannot SSH to git@github.com (BatchMode)." >&2
+        echo "         Output was: $SSH_OUT" >&2
         echo "         Push will fail until an authorized key is in ~$USER_NAME/.ssh" >&2
         echo "         (ssh finds it via the account's home directory, not \$HOME)." >&2
     fi
