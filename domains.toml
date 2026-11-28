@@ -23,7 +23,30 @@ tos-corporate = "https://docs.github.com/api/article/body?pathname=/en/site-poli
 tos-additional-products-and-features = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
 tos-partner-success-offering = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-partner-success-offering-terms"
 # tos-community-guidelines = 
-# tos-community-coc = 
+# tos-community-coc =
+
+[com.x]
+# This is too complicated. Someone tell the X people that this needs to be simplified...
+# These are only some of the links. The rules and policies link tree is a lot and
+# I am genuinely not sure what is legally binding and what is just "here's our vibe."
+#
+# x.com's robots.txt disallows all crawling (User-agent: * -> Disallow: /),
+has_legaltxt = false
+robots_override = true
+# ads = "https://ads.x.com/terms" # Gives 403
+# cp = "https://help.x.com/en/rules-and-policies/x-cookies" # Gives 403
+tos = "https://x.com/en/tos"
+# tos-authencity = "https://help.x.com/en/rules-and-policies/authenticity"
+tos-developer-ads-api = "https://docs.x.com/developer-terms/ads-api-agreement"
+tos-developer-agreement = "https://docs.x.com/developer-terms/agreement"
+# tos-developer-automation-rules = "https://help.x.com/en/rules-and-policies/x-automation"
+tos-developer-policy = "https://docs.x.com/developer-terms/policy"
+tos-developer-ppu = "https://docs.x.com/developer-terms/ppu-agreement"
+tos-developer-restricted-use-cases = "https://docs.x.com/developer-terms/restricted-use-cases"
+# tos-x-rules = "https://help.x.com/en/rules-and-policies/x-cookies" # Gives 403
+pp = "https://www.x.com/privacy"
+# purchaser-terms = "https://legal.x.com/purchaser-terms" # Gives 403
+# rules-and-policies = "https://help.x.com/rules-and-policies"
 
 [org.zrcn]
 has_legaltxt = true

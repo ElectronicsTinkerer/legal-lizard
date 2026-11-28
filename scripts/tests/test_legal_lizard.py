@@ -238,6 +238,48 @@ def test_load_config_extract_table(tmp_path):
     (org,) = load_config(cfg)
     assert org.extract == {"keep": "article", "drop": "header, footer"}
     assert org.docs == {"tos": "https://example.com/terms"}
+    assert org.robots_override is False
+
+
+def test_load_config_robots_override(tmp_path):
+    cfg = tmp_path / "domains.toml"
+    cfg.write_text(
+        '[com.example]\n'
+        'has_legaltxt = false\n'
+        'robots_override = true\n'
+        'tos = "https://example.com/terms"\n'
+    )
+    (org,) = load_config(cfg)
+    assert org.robots_override is True
+    assert org.docs == {"tos": "https://example.com/terms"}  # not treated as a doc URL
+
+
+def test_fetch_respects_and_ignores_robots():
+    class FakeResp:
+        content = b"ok"
+        text = "ok"
+        headers = {"Content-Type": "text/plain"}
+        def raise_for_status(self):
+            pass
+
+    class FakeSession:
+        headers = {}
+        def get(self, url, timeout=None):
+            return FakeResp()
+
+    import urllib.robotparser
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse(["User-agent: *", "Disallow: /"])
+
+    fetcher = PoliteFetcher(delay=0, session=FakeSession())
+    fetcher._robots["example.com"] = rp
+    from legal_lizard.fetch import FetchError
+    try:
+        fetcher.fetch("https://example.com/terms")
+        assert False, "should have raised"
+    except FetchError:
+        pass
+    assert fetcher.fetch("https://example.com/terms", ignore_robots=True) == "ok"
 
 
 def test_sentence_per_line_leaves_markdown_structure_alone():

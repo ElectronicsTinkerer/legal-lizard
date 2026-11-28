@@ -13,6 +13,7 @@ class OrgConfig:
     has_legaltxt: bool
     docs: dict[str, str]  # doc key (tos, pp, ...) -> URL
     extract: dict[str, str] | None = None  # optional {keep = "...", drop = "..."} CSS selectors
+    robots_override: bool = False  # ignore robots.txt for this org's URLs
 
     @property
     def legaltxt_url(self) -> str:
@@ -58,7 +59,7 @@ def load_config(path: str | Path) -> list[OrgConfig]:
     for key, table in _flatten(data).items():
         docs = {
             k: v for k, v in table.items()
-            if k not in ("has_legaltxt", "extract") and isinstance(v, str)
+            if k not in ("has_legaltxt", "extract", "robots_override") and isinstance(v, str)
         }
         extract = table.get("extract")
         if not isinstance(extract, dict):
@@ -71,5 +72,6 @@ def load_config(path: str | Path) -> list[OrgConfig]:
             has_legaltxt=bool(table.get("has_legaltxt", False)),
             docs=docs,
             extract=extract,
+            robots_override=bool(table.get("robots_override", False)),
         ))
     return orgs

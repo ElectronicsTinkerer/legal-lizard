@@ -71,8 +71,8 @@ class PoliteFetcher:
             return True
         return rp.can_fetch(USER_AGENT, url)
 
-    def fetch(self, url: str) -> str:
-        if not self.allowed(url):
+    def fetch(self, url: str, ignore_robots: bool = False) -> str:
+        if not ignore_robots and not self.allowed(url):
             raise FetchError(f"robots.txt disallows fetching {url}")
         wait = self.delay - (time.monotonic() - self._last_request)
         if wait > 0:

@@ -51,6 +51,18 @@ HTML pages are not stored raw. The `scripts/legal_lizard/extract.py` script firs
   `keep` restricts output to the first matching element; `drop` removes matching elements before the generic extraction runs.
 * Programmatic, for complex cases. A function in `scripts/legal_lizard/extractors/` is registered with `@register_extractor("com.example")` that takes a `BeautifulSoup` and returns the element or text to keep.
 
+### robots.txt overrides
+
+The scraper normally refuses to fetch any URL disallowed by the site's `robots.txt`. Some sites (e.g. x.com, which sets `User-agent: *` → `Disallow: /`) block all crawlers even though their legal documents are public. For those orgs, set `robots_override = true` in `domains.toml`:
+
+```toml
+[com.x]
+robots_override = true
+tos = "https://x.com/en/tos"
+```
+
+Be respectful with this flag and only use this for public legal documents. You can keep the request rate low with `--delay`.
+
 Sites without any override get the generic extraction; if that yields too little text, the scraper falls back to the previous whole-page behavior. Plain-text and legal.txt documents are never run through the HTML extractor.
 
 ## A plea for legal.txt

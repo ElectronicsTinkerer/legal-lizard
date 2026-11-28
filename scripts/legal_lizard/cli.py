@@ -54,7 +54,7 @@ def scrape_url(fetcher: PoliteFetcher, url: str, dest: Path, dry_run: bool,
 
     Returns (result, raw_text, rendered_text) where result is 'written' or 'unchanged'.
     """
-    raw = fetcher.fetch(url)
+    raw = fetcher.fetch(url, ignore_robots=bool(org and org.robots_override))
     rendered = sentence_per_line(render_document(raw, org))
     if dry_run:
         print(f"[dry-run] would write {dest} ({len(rendered)} chars)")
