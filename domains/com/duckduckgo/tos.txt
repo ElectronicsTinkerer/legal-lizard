@@ -1,7 +1,4 @@
 DuckDuckGo Terms of Service
-Main navigation menu closed
-Menu
-DuckDuckGo Terms of Service
 DuckDuckGo (officially, Duck Duck Go, Inc.) has been an independent company since its founding in 2008.
 We offer an
 all-in-one privacy product
@@ -22,8 +19,6 @@ If you have any questions, please see our
 
 Contact Us page
 .
-We don't track you.
-
 For details about our privacy practices, please read our
 
 Privacy Policy
@@ -123,49 +118,3 @@ Continuing to access or use our Services after any changes constitutes your cons
 
 Last updated:
 January 7, 2025
-Learn More
-About DuckDuckGo
-About Our Browser
-What’s New
-Compare Privacy
-Blog
-Newsletter
-Podcast
-Other Resources
-Help
-Community
-Careers
-Privacy Policy
-Terms of Service
-Press Kit
-Advertise on Search
-Collaborations
-About DuckDuckGo
-At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all.
-That's why millions of people
-choose DuckDuckGo over Chrome and other browsers
-to search and browse online.
-Our built-in search engine is like Google but never tracks your searches, and our browser blocks ads, trackers, and cookies that collect your data.
-It also offers private, useful, and optional AI, including
-Duck.ai
-, which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place.
-Oh, and our browser is free.
-We make money from
-privacy-respecting search ads
-, not by exploiting your data.
-Available to download on
-Mac
-,
-Windows
-,
-iOS
-, and
-Android
-.
-©
-2026
-
-DuckDuckGo
-Protection.
-Privacy.
-Peace of mind.

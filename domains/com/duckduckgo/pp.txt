@@ -1,12 +1,8 @@
-DuckDuckGo Privacy Policy
-Main navigation menu closed
-Menu
 Privacy Policy
 We don’t track you.
 
 That’s our Privacy Policy in a nutshell.
 
-About Us
 DuckDuckGo (officially, Duck Duck Go, Inc.) has been an independent company since our founding in 2008. While we started as a search engine,
 
 our apps and extensions
@@ -31,7 +27,6 @@ That’s why we offer an
 all-in-one privacy product
 as a privacy preserving alternative to products like Google Search, Google Gemini, and Google Chrome, to help protect your everyday online activities.
 
-Privacy Policy
 We don’t track you.
 That’s our Privacy Policy in a nutshell.
 
@@ -201,49 +196,3 @@ We will indicate the date it was last modified below with an update message on t
 Last updated:
 June 3, 2026
 Pre-2023 version
-Learn More
-About DuckDuckGo
-About Our Browser
-What’s New
-Compare Privacy
-Blog
-Newsletter
-Podcast
-Other Resources
-Help
-Community
-Careers
-Privacy Policy
-Terms of Service
-Press Kit
-Advertise on Search
-Collaborations
-About DuckDuckGo
-At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all.
-That's why millions of people
-choose DuckDuckGo over Chrome and other browsers
-to search and browse online.
-Our built-in search engine is like Google but never tracks your searches, and our browser blocks ads, trackers, and cookies that collect your data.
-It also offers private, useful, and optional AI, including
-Duck.ai
-, which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place.
-Oh, and our browser is free.
-We make money from
-privacy-respecting search ads
-, not by exploiting your data.
-Available to download on
-Mac
-,
-Windows
-,
-iOS
-, and
-Android
-.
-©
-2026
-
-DuckDuckGo
-Protection.
-Privacy.
-Peace of mind.
