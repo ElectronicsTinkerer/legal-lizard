@@ -11,15 +11,19 @@ has_legaltxt = false
 tos = "https://www.avigilon.com/terms-of-service"
 
 [com.discord]
-# Note: the developer guidelines are currently missing from here!
+# Note: the following developer guidelines are currently missing from here!
+# - Discord Social SDK Terms
+# - App Directory Inclusion Guidelines
 has_legaltxt = false
 robots_override = true
-community-guidelines = "https://discord.com/terms/guidelines-april-2024"
-cp = "https://discord.com/terms/cookie-policy-april-2024"
-tos = "https://discord.com/terms/terms-of-service-september-2025"
-tos-paid-services = "https://discord.com/terms/paid-services-terms-may-2025"
-pp = "https://discord.com/terms/privacy-policy-september-2025"
-pp-local-laws = "https://discord.com/terms/local-laws-august-2025"
+community-guidelines = "https://discord.com/guidelines"
+cp = "https://discord.com/terms/cookie-policy"
+tos = "https://discord.com/terms"
+tos-paid-services = "https://discord.com/terms/paid-services-terms"
+#tos-developer = "https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service" # Gives 403
+#tos-developer-policy = "https://discord.com/developers/docs/policies-and-agreements/developer-policy" # Gives 403
+pp = "https://discord.com/privacy"
+pp-local-laws = "https://discord.com/terms/local-laws"
 
 
 [com.duckduckgo]

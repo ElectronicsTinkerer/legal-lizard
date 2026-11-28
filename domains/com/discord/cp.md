@@ -2,9 +2,9 @@ Archived Versions
 
 # Cookie Policy
 
-#### Effective: April 15, 2024
+#### Effective: December 15, 2026
 
-#### Last Updated: March 15, 2024
+#### Last Updated: November 23, 2026
 
 We may receive information from cookies (small text files placed on your computer or device) and similar technologies.
 First-party cookies are placed by us (and our third-party service providers) and allow you to use the services and help us analyze and improve your experience and the services.
@@ -31,7 +31,9 @@ To control how information is collected and used from cookies on the services, y
 
 - Depending on where you are accessing our services, you may be able to adjust your cookie preferences at any time through a cookies banner or by selecting “Cookie Settings” from the footer or menu on our website.
 
+- If you choose to receive marketing emails, we may track clicks or opens to help us understand campaign performance or reach. You can control your email preferences in your account settings.
+
 If you disable or remove cookies, some parts of the services may not function properly.
 Information may be collected to remember your opt-out preferences.
 
-Questions or concerns about your privacy? You can email us at [privacy@discord.com](mailto:privacy@discord.com).
+Questions or concerns about your privacy? You can email us at privacy@discord.com.
