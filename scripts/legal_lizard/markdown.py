@@ -7,15 +7,24 @@ from __future__ import annotations
 
 import re
 
-from bs4 import BeautifulSoup, NavigableString, Tag
+from bs4 import (
+    BeautifulSoup, CData, Comment, Declaration, Doctype, NavigableString,
+    ProcessingInstruction, Tag,
+)
 
 _HEADINGS = {"h1": "#", "h2": "##", "h3": "###", "h4": "####", "h5": "#####", "h6": "######"}
+
+# Comment/CData/etc. are NavigableString subclasses — without this check their
+# text would be emitted as if it were real content (e.g. <!--/* Button text-->).
+_NON_TEXT_STRINGS = (CData, Comment, Declaration, Doctype, ProcessingInstruction)
 
 
 def _inline(node) -> str:
     """Render the inline content of a node as markdown."""
     parts: list[str] = []
     for child in node.children:
+        if isinstance(child, _NON_TEXT_STRINGS):
+            continue
         if isinstance(child, NavigableString):
             parts.append(re.sub(r"\s+", " ", str(child)))
         elif isinstance(child, Tag):
@@ -66,6 +75,8 @@ def _walk(node, out: list[str], stack: list[list]) -> None:
     are numbered and <ul> items get dashes, nested with two-space indents.
     """
     for child in node.children:
+        if isinstance(child, _NON_TEXT_STRINGS):
+            continue
         if isinstance(child, NavigableString):
             t = re.sub(r"\s+", " ", str(child)).strip()
             if t:

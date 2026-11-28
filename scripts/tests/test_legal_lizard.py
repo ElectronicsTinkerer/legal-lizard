@@ -307,6 +307,13 @@ def test_html_to_markdown_headings_lists_links_table():
     assert "| A | B |\n| --- | --- |\n| 1 | 2 |" in md
 
 
+def test_html_to_markdown_ignores_html_comments():
+    html = "<p>Visible text.</p><!--/* Button text-->\n<p>More.</p>"
+    md = html_to_markdown(html)
+    assert "Visible text." in md and "More." in md
+    assert "Button text" not in md
+
+
 def test_extract_main_soup_returns_soup():
     soup = extract_main_soup(NAV_PAGE)
     assert soup.find("article") is not None
