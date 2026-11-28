@@ -98,3 +98,7 @@ updated: <YYYY-MM-DD, optional>
 
 All content within this repository is governed by the license in the `LICENSE` file, with the exception of any and all content within the `domains` directory, which is under copyright of its respective owners.
 
+## AI Attribution
+
+This project follows the [AI-Assisted Development Attribution convention v1.0.0](https://zrcn.org/conventions/ai-coding-attribution.html).
+
