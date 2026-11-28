@@ -28,7 +28,13 @@ whose files under `domains/` changed (message: `Detected updates to <org>` plus 
 python3 scripts/auto_update.py                  # scrape, commit per org, push
 python3 scripts/auto_update.py --dry-run        # report only, no commits/push
 python3 scripts/auto_update.py --no-push        # commit locally, skip the push
+python3 scripts/auto_update.py --branch weekly  # use a different runner branch
 ```
+
+Scheduled runs work on a dedicated runner branch — `nightly-runner` by default,
+created from `origin/main` on first use — so automated commits never land directly
+on the branch you work on interactively. Pass `--branch` (or `--branch` to
+`install.sh`) to use a different one.
 
 If the push fails, the commits are left in the local repository and the exit code is
 non-zero, so the failed run is visible (e.g. via `systemctl status legal-lizard`).
@@ -39,7 +45,7 @@ account (the account must already exist, and needs an SSH key authorized for
 
 ```sh
 sudo useradd --system --home-dir /opt/legal-lizard --shell /usr/sbin/nologin legal-lizard
-sudo deploy/install.sh --user legal-lizard --repo /opt/legal-lizard
+sudo deploy/install.sh --user legal-lizard --repo /opt/legal-lizard [--branch nightly-runner]
 # daily at 06:00 local time (Persistent=true); remove with: sudo deploy/uninstall.sh
 ```
 

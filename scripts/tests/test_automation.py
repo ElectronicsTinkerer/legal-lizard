@@ -103,47 +103,77 @@ def remote(repo, tmp_path):
     return bare
 
 
-def remote_log(remote: Path) -> str:
+def remote_log(remote: Path, branch: str = "main") -> str:
     return subprocess.run(
-        ["git", "--git-dir", str(remote), "log", "--format=%s", "main"],
+        ["git", "--git-dir", str(remote), "log", "--format=%s", branch],
         capture_output=True, text=True).stdout
 
 
-def test_main_commits_per_org_and_pushes(repo, remote, monkeypatch):
+def local_log(repo: Path, branch: str) -> str:
+    return subprocess.run(["git", "-C", str(repo), "log", "--format=%s", branch],
+                          capture_output=True, text=True).stdout
+
+
+def test_ensure_branch_creates_runner_from_origin_main(repo, remote):
+    automation.ensure_branch(repo, automation.DEFAULT_RUNNER_BRANCH)
+    assert automation.current_branch(repo) == "nightly-runner"
+    tip = subprocess.run(
+        ["git", "-C", str(repo), "rev-parse", "nightly-runner"],
+        capture_output=True, text=True).stdout.strip()
+    origin_main = subprocess.run(
+        ["git", "-C", str(repo), "rev-parse", "origin/main"],
+        capture_output=True, text=True).stdout.strip()
+    assert tip == origin_main  # runner branch starts at origin/main
+    # Idempotent: a second call is a no-op.
+    automation.ensure_branch(repo, automation.DEFAULT_RUNNER_BRANCH)
+    assert automation.current_branch(repo) == "nightly-runner"
+
+
+def test_main_commits_per_org_and_pushes_runner_branch(repo, remote, monkeypatch):
     (repo / "domains/com/example/tos.md").write_text("new terms\n")
     monkeypatch.setattr(auto_update, "run_scraper", lambda argv: 0)
     rc = auto_update.main(["--repo", str(repo)])
     assert rc == 0
-    local = subprocess.run(["git", "-C", str(repo), "log", "--format=%s", "main"],
-                           capture_output=True, text=True).stdout
-    assert "Detected updates to com.example" in local
-    assert local == remote_log(remote)  # push happened
+    # Default runner branch: commits land on nightly-runner, not main.
+    assert automation.current_branch(repo) == "nightly-runner"
+    assert "Detected updates to com.example" in local_log(repo, "nightly-runner")
+    assert "Detected updates" not in local_log(repo, "main")
+    assert local_log(repo, "nightly-runner") == remote_log(remote, "nightly-runner")
+
+
+def test_main_custom_branch(repo, remote, monkeypatch):
+    (repo / "domains/com/example/tos.md").write_text("new terms\n")
+    monkeypatch.setattr(auto_update, "run_scraper", lambda argv: 0)
+    rc = auto_update.main(["--repo", str(repo), "--branch", "weekly-runner"])
+    assert rc == 0
+    assert automation.current_branch(repo) == "weekly-runner"
+    assert "Detected updates" in remote_log(remote, "weekly-runner")
 
 
 def test_main_push_failure_leaves_commits_local(repo, remote, monkeypatch, tmp_path):
-    # Diverge the remote so the push is rejected (non-fast-forward).
+    # Diverge the remote's runner branch so the push is rejected (non-fast-forward).
     clone = tmp_path / "clone"
     subprocess.run(["git", "clone", str(remote), str(clone)], check=True,
                    capture_output=True)
     git(clone, "config", "user.name", "Other")
     git(clone, "config", "user.email", "other@localhost")
+    git(clone, "checkout", "-b", "nightly-runner", "origin/main")
     (clone / "domains/com/example/tos.md").write_text("conflicting\n")
     git(clone, "commit", "-am", "conflict")
-    git(clone, "push", "origin", "main")
+    git(clone, "push", "origin", "nightly-runner")
 
     (repo / "domains/com/example/tos.md").write_text("new terms\n")
     monkeypatch.setattr(auto_update, "run_scraper", lambda argv: 0)
     rc = auto_update.main(["--repo", str(repo)])
     assert rc == 1  # non-zero so systemd marks the run failed
-    local = subprocess.run(["git", "-C", str(repo), "log", "--format=%s", "main"],
-                           capture_output=True, text=True).stdout
-    assert "Detected updates to com.example" in local  # commit left local
-    assert "Detected updates" not in remote_log(remote)
+    assert "Detected updates to com.example" in local_log(repo, "nightly-runner")
+    assert "Detected updates" not in remote_log(remote, "nightly-runner")
 
 
 def test_main_no_changes_skips_push(repo, monkeypatch):
     monkeypatch.setattr(auto_update, "run_scraper", lambda argv: 0)
     monkeypatch.setattr(automation, "push",
                         lambda *a: (_ for _ in ()).throw(AssertionError("pushed")))
-    rc = auto_update.main(["--repo", str(repo)])
+    # --branch main == current branch, so no remote is needed for ensure_branch.
+    rc = auto_update.main(["--repo", str(repo), "--branch", "main"])
     assert rc == 0

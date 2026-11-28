@@ -13,10 +13,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from legal_lizard.automation import (
+    DEFAULT_RUNNER_BRANCH,
     GitError,
     changed_paths,
     commit_org,
-    current_branch,
+    ensure_branch,
     group_by_org,
     push,
     run_scraper,
@@ -34,8 +35,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--repo", default=REPO_ROOT, type=Path,
                    help="path to the git repository (default: repo root)")
     p.add_argument("--remote", default="origin", help="git remote to push to")
-    p.add_argument("--branch", default=None,
-                   help="branch to push (default: current branch)")
+    p.add_argument("--branch", default=DEFAULT_RUNNER_BRANCH,
+                   help=f"runner branch to commit to and push "
+                        f"(default: {DEFAULT_RUNNER_BRANCH})")
     p.add_argument("--scraper-args", default="",
                    help="extra args forwarded to scrape.py (e.g. '--delay 2 --org com.x')")
     p.add_argument("--dry-run", action="store_true",
@@ -48,7 +50,12 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     repo = args.repo.resolve()
-    branch = args.branch or current_branch(repo)
+    branch = args.branch
+
+    # The runner works on its own branch, based on the remote's main branch.
+    if not args.dry_run:
+        ensure_branch(repo, branch, remote=args.remote)
+        print(f"on runner branch {branch}")
 
     scraper_argv = ["--output-dir", str(repo / "domains")]
     if args.dry_run and "--dry-run" not in args.scraper_args:

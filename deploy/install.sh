@@ -4,7 +4,8 @@
 # Usage:
 #   sudo ./install.sh --user legal-lizard --repo /opt/legal-lizard \
 #       [--python /usr/bin/python3] [--git-name "Legal Lizard"] \
-#       [--git-email "legal-lizard@localhost"] [--user-units]
+#       [--git-email "legal-lizard@localhost"] [--branch nightly-runner] \
+#       [--user-units]
 #
 # --user must be an EXISTING account; this script fails if it does not exist.
 # The account needs an SSH key authorized for git@github.com (push access);
@@ -16,6 +17,7 @@ REPO=""
 PYTHON=""
 GIT_NAME="Legal Lizard"
 GIT_EMAIL="legal-lizard@localhost"
+BRANCH="nightly-runner"
 USER_UNITS=0
 
 while [[ $# -gt 0 ]]; do
@@ -25,6 +27,7 @@ while [[ $# -gt 0 ]]; do
         --python) PYTHON="${2:?--python needs a value}"; shift 2 ;;
         --git-name) GIT_NAME="${2:?}"; shift 2 ;;
         --git-email) GIT_EMAIL="${2:?}"; shift 2 ;;
+        --branch) BRANCH="${2:?--branch needs a value}"; shift 2 ;;
         --user-units) USER_UNITS=1; shift ;;
         -h|--help) sed -n '2,12p' "$0"; exit 0 ;;
         *) echo "unknown argument: $1" >&2; exit 2 ;;
@@ -66,6 +69,7 @@ for unit in legal-lizard.service legal-lizard.timer; do
     sed -e "s|@SERVICE_USER@|$USER_NAME|g" \
         -e "s|@REPO@|$REPO|g" \
         -e "s|@PYTHON@|$PYTHON|g" \
+        -e "s|@BRANCH@|$BRANCH|g" \
         "$SCRIPT_DIR/$unit" > "$UNIT_DIR/$unit"
 done
 echo "installed units to $UNIT_DIR"

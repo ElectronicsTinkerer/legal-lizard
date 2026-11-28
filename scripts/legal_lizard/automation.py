@@ -15,6 +15,28 @@ class GitError(RuntimeError):
     """A git subprocess failed."""
 
 
+DEFAULT_RUNNER_BRANCH = "nightly-runner"
+
+
+def ensure_branch(repo: Path, branch: str, remote: str = "origin",
+                  base: str = "main") -> None:
+    """Check out the runner branch, creating it from remote/<base> if missing.
+
+    The scheduled runner works on a dedicated branch (default: nightly-runner)
+    so its commits never land directly on the interactive main branch.
+    """
+    if current_branch(repo) == branch:
+        return
+    proc = _git(repo, "rev-parse", "--verify", "--quiet", f"refs/heads/{branch}",
+                check=False)
+    if proc.returncode != 0:
+        # Best-effort fetch so a freshly installed runner knows origin/main.
+        _git(repo, "fetch", remote, base, check=False)
+        _git(repo, "checkout", "-b", branch, f"{remote}/{base}")
+    else:
+        _git(repo, "checkout", branch)
+
+
 def _git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess:
     proc = subprocess.run(
         ["git", "-C", str(repo), *args],

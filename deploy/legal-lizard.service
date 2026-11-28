@@ -10,7 +10,7 @@ Type=oneshot
 User=@SERVICE_USER@
 Group=@SERVICE_USER@
 WorkingDirectory=@REPO@
-ExecStart=@PYTHON@ @REPO@/scripts/auto_update.py --repo @REPO@
+ExecStart=@PYTHON@ @REPO@/scripts/auto_update.py --repo @REPO@ --branch @BRANCH@
 Environment=PYTHONUNBUFFERED=1
 # Needs write access to the repo (.git, domains/) and read access to the
 # account's SSH key in ~/.ssh for the push.
