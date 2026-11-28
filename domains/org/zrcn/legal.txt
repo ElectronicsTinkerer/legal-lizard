@@ -1,7 +1,6 @@
 == doc: legal-txt ==
 title: legal.txt
 standard: 1.0.0/20261127
-foo: test param
 --
 
 == doc: tos ==
