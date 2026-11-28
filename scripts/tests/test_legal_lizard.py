@@ -99,6 +99,25 @@ def test_html_to_text_strips_scripts_and_styles():
     assert "You agree to them." in text
 
 
+# This sample (C) DuckDuckGo. Pulled from "https://duckduckgo.com/privacy" on 2026-11-27.
+INLINE_LINKS_HTML = """
+<html><body><p>DuckDuckGo has been independent since 2008. While we started as a search engine,<!-- -->
+<a href="https://example.com/app">our apps and extensions</a> now offer protection, including when<!-- -->
+<a href="https://example.com/web">browsing the web</a>,<!-- -->
+<a href="https://example.com/email">reading email</a>, and even<!-- -->
+<a href="https://example.com/apps">using other apps</a>.</p>
+<p>Second paragraph. It stays separate.</p></body></html>
+"""
+
+
+def test_html_to_text_keeps_inline_links_on_one_line():
+    text = html_to_text(INLINE_LINKS_HTML)
+    assert ("since 2008. While we started as a search engine, our apps and extensions "
+            "now offer protection, including when browsing the web, reading email, "
+            "and even using other apps.\n") in text
+    assert "Second paragraph. It stays separate.\n" in text
+
+
 def test_looks_like_html():
     assert looks_like_html("<html><body>x</body></html>")
     assert not looks_like_html("plain text, no markup")

@@ -4,13 +4,64 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, CData, Comment, Declaration, Doctype, NavigableString, ProcessingInstruction, Tag
+
+# Only these elements start a new line; inline tags (<a>, <b>, <span>, ...) must
+# NOT break the line, or a single paragraph gets shredded at every link.
+BLOCK_TAGS = {
+    "address", "article", "aside", "blockquote", "br", "dd", "div", "dl", "dt",
+    "fieldset", "figcaption", "figure", "footer", "form", "h1", "h2", "h3", "h4",
+    "h5", "h6", "header", "hr", "li", "main", "nav", "ol", "p", "pre", "section",
+    "table", "td", "th", "tr", "ul",
+}
+
+_NON_TEXT_STRINGS = (CData, Comment, Declaration, Doctype, ProcessingInstruction)
+
 
 def html_to_text(html: str) -> str:
+    """Convert HTML to plain text, breaking lines only at block-level elements.
+
+    Inline elements (links, emphasis, HTML comments like <!-- -->) stay on the
+    same line so a paragraph remains a single line.
+    """
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript"]):
         tag.decompose()
-    text = soup.get_text(separator="\n")
+    parts: list[str] = []
+
+    in_pre = False
+
+    def walk(node) -> None:
+        """Recursively collect text from `node` into `parts`.
+
+        Emits "\n" only around block-level elements so inline markup (links,
+        emphasis, <!-- --> comments) never breaks a paragraph into pieces;
+        NavigableStrings are whitespace-collapsed like a browser would render
+        them, except inside <pre> where whitespace is significant.
+        """
+        nonlocal in_pre
+        if isinstance(node, _NON_TEXT_STRINGS):
+            return
+        if isinstance(node, NavigableString):
+            s = str(node)
+            # HTML collapses whitespace runs (incl. source newlines) to one space.
+            parts.append(s if in_pre else re.sub(r"\s+", " ", s))
+            return
+        if isinstance(node, Tag):
+            block = node.name in BLOCK_TAGS
+            if node.name == "pre":
+                in_pre = True
+            if block:
+                parts.append("\n")
+            for child in node.children:
+                walk(child)
+            if node.name == "pre":
+                in_pre = False
+            if block:
+                parts.append("\n")
+
+    walk(soup)
+    text = "".join(parts)
     lines = [re.sub(r"[ \t]+", " ", line).strip() for line in text.splitlines()]
     text = "\n".join(lines)
     return re.sub(r"\n{3,}", "\n\n", text).strip() + "\n"
