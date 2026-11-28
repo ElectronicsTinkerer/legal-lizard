@@ -6,6 +6,13 @@
 # of their docs, I'd recommend using a link to these
 # over using a link to a pretty HTML page.
 
+[com.amazon]
+has_legaltxt = false
+# NOTE: I'm not sure how to handle Amazon since they have a unique "nodeId"
+# hash for every page and if the page is updated, I'm not sure that the
+# nodeId will stay constant.
+# tos = "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM"
+
 [com.avigilon]
 has_legaltxt = false
 tos = "https://www.avigilon.com/terms-of-service"
@@ -100,6 +107,22 @@ has_tegaltxt = false
 pp = "https://policies.google.com/privacy"
 tos = "https://policies.google.com/terms"
 tos-gai = "https://policies.google.com/terms/generative-ai/use-policy?"
+
+[com.netflix]
+has_legaltxt = false
+community-guidelines-games = "https://help.netflix.com/legal/gamescommunityguidelines"
+pp = "https://help.netflix.com/legal/privacy"
+personal-information-international-transfers = "https://help.netflix.com/legal/personal-information-international-transfers"
+tos = "https://help.netflix.com/en/legal/termsofuse"
+
+[com.spotify]
+has_legaltxt = false
+cp = "https://www.spotify.com/us/legal/cookies-policy/"
+cp-vendor-list = "https://www.spotify.com/us/legal/cookies-vendor-list/"
+pp = "https://www.spotify.com/us/legal/privacy-policy/"
+privacy-california-notice = "https://www.spotify.com/us/legal/notice-at-collection/"
+tos = "https://www.spotify.com/us/legal/end-user-agreement/"
+user-guidelines = "https://www.spotify.com/us/legal/user-guidelines/"
 
 [com.x]
 # This is too complicated. Someone tell the X people that this needs to be simplified...

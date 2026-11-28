@@ -1,0 +1,1405 @@
+== doc: legal-txt ==
+title: legal.txt
+standard: 1.0.0/20261127
+--
+
+== doc: cp ==
+title: **Spotify Cookie Policy**
+--
+# **Spotify Cookie Policy**
+
+Effective as of 29 May 2023
+
+1. [What are cookies?](#1-what-are-cookies)
+
+2. [How do we use cookies?](#2-how-do-we-use-cookies)
+
+3. [Options for managing cookies and interest-based ads](#3-options-for-managing-cookies-and-interest-based-ads)
+
+4. [Updates to this Policy](#4-updates-to-this-policy)
+
+5. [How to contact us](#5-how-to-contact-us)
+
+This policy describes how Spotify uses cookies.
+From now on, we'll call it the 'Policy'. The purpose of this Policy is to provide you, a user of Spotify's services and/or websites (we'll collectively call these the 'Services'), with clear information about the purposes for which Spotify uses cookies and the choices you have when it comes to managing your cookie settings.
+
+## **1. What are cookies?**
+
+Cookies are small pieces of text which are downloaded to your device, for example, when you visit a website.
+Cookies are useful because they allow Spotify and our partners to uniquely recognise your device and support the continuity of your experience, for example by helping us to understand your preferences or past actions.
+You can find more general information about cookies at: [www.allaboutcookies.org](http://www.allaboutcookies.org/).
+
+## **2. How do we use cookies?**
+
+Cookies do lots of different jobs, like letting you navigate between pages efficiently, remembering your preferences, and generally improving your user experience.
+They can also help to ensure that ads you see online are more relevant to you and your interests.
+
+Spotify uses two main categories of cookie: (1) strictly necessary cookies; and (2) optional cookies:
+
+#### 
+
+These cookies are set by Spotify or a third party on our behalf, and are essential to enable you to use the features of our Services, such as technically delivering content, setting your privacy preferences, logging in, making payments or filling in forms.
+Without these cookies, our Services cannot be provided so you cannot decline them.
+
+#### 
+
+Optional cookies may be 'first party cookies' or 'third party cookies'. First party cookies set directly by Spotify or by a third party at our request.
+Third party cookies are set directly by a third party or set by Spotify at the request of a third party, such as our analytics or advertising service providers.
+You can see a list of these partners at this [link](https://www.spotify.com/legal/cookies-vendor-list/). Spotify, or our partners, use optional cookies in the following ways:
+
+| Cookie Type | Purpose |
+| --- | --- |
+| Strictly Necessary Cookies | These cookies are essential in order to enable you to use the features of our Services, such as technically delivering content, setting your privacy preferences, logging in, making payments or filling in forms. Without these cookies, our Services cannot be provided so you cannot decline them. |
+| Performance Cookies | These cookies collect information about how visitors use our Services. For example, these cookies allow us to count visits to our website and to understand how visitors found the website. Web analytics that use cookies to gather data to enhance the performance of a website fall into this category. For example, they may be used for testing designs and ensuring a consistent look and feel is maintained for the user. We may also obtain information from our email newsletters or other communications we send to you, including whether you opened or forwarded a newsletter or clicked on any of its content. This information tells us about our newsletters' effectiveness and helps us ensure that we're delivering information that you find interesting. This category does not include cookies used for behavioural/interest-based targeted advertising networks. |
+| Functional | These cookies allow our Services to remember choices you make such as your user name, language or the region you are in and provide enhanced, more personal features and content. For example, these cookies can be used to remember changes you have made to parts of web pages that you can customise. These cookies remember choices you make to improve your experience. If you do not allow these cookies then some of the choices you have made on previous visits to our Services will not be saved. |
+| Targeting or advertising Cookies | These cookies collect information about your browsing habits in order to deliver advertisements more relevant to you and to understand your interests. They are also used to limit the number of times you see an advertisement as well as help measure the effectiveness of the advertisements Spotify shares. These cookies log that you have visited a website and this information may be shared with other organisations such as advertisers. Additionally, Spotify may share limited data with other platforms to market Spotify promotions, features, or new releases on those other platforms. If you do not allow these cookies you will still experience advertising but it will be less tailored to you. |
+
+## **3. Options for managing cookies and interest-based ads**
+
+### [#web-browser-settings](#web-browser-settings)**Web Browser Settings**
+
+You can use your web browser settings to accept, refuse and delete cookies.
+To do this, follow the instructions provided by your browser (usually located within the 'Help', 'Tools' or 'Edit' settings).
+
+Please note that if you set your browser to refuse cookies, you may not be able to use all the features of the Spotify website.
+To find out more information, you can visit [www.allaboutcookies.org](http://www.allaboutcookies.org/).
+
+### [#mobile-identifiers](#mobile-identifiers)**Mobile Identifiers**
+
+On your mobile device, your operating system may provide you with additional options to opt out of interest based advertising or to otherwise reset your mobile identifiers.
+For example, you may use the 'Allow Apps to Request to Track' setting (on iOS devices) or the 'Opt out of Interest-Based Ads' setting (on Android devices). These settings allow you to limit the use of information about your use of apps for purposes of serving ads tailored to your interests.
+
+### **Interest-Based Advertising**
+
+You may opt-out of receiving interest-based advertisements by turning off the 'Tailored ads' toggle, located in the Privacy Settings page of your Spotify Account.
+If you opt-out of receiving interest-based ads using the Tailored ads toggle, Spotify will not share your information with third party advertising partners or use information received by them to show you interest-based ads.
+You may still receive ads when using the Services based on your Spotify registration information and your real-time usage of Spotify, but the ads may be less relevant to you.
+
+Certain tailored advertisements that we, or a service provider acting on our behalf, display to you may include the 'Ad Choices' icon or another mechanism to opt out of receiving interest-based advertisements.
+You may click on the AdChoices icon or visit [www.aboutads.info](https://aboutads.info/) to:
+
+- learn more about the collection and use of information about your online activities for interest based advertising; or
+
+- opt out of having your data used for interest based advertising by Digital Advertising Alliance (DAA) participating companies.
+
+## [#4-updates-to-this-policy](#4-updates-to-this-policy)**4. Updates to this Policy**
+
+We may occasionally make changes to this Policy.
+
+When we make material changes to this Policy, we'll provide you with prominent notice as appropriate under the circumstances.
+For example, we may display a prominent notice within the Spotify Services or send you an email or device notification.
+
+## [#5-how-to-contact-us](#5-how-to-contact-us)**5. How to contact us**
+
+Thank you for reading this Policy.
+If you have any questions about this Cookie Policy, please contact our Data Protection Officer by using the Customer Support contact form details on the [Privacy Center](https://www.spotify.com/privacy/) or by writing to us at the following address:
+
+Spotify USA Inc.
+
+4 World Trade Center, 150 Greenwich Street, 62nd Floor, New York, NY, 10007
+
+USA
+
+© Spotify USA Inc.
+
+== doc: cp-vendor-list ==
+title: Cp Vendor List
+--
+Below is a list of the companies that use cookies and similar technologies on the Spotify Service in order to provide services to Spotify and our advertising partners.
+These companies may change, and we will update this list from time to time, but it may not always be a fully updated list.
+Because these companies may share the information they collect on the Spotify Service with other third parties, those third parties may also set cookies on the Spotify Service.
+
+- A Million Ads - [https://www.amillionads.com/privacy-policy](https://www.amillionads.com/privacy-policy)
+
+- Aarki, Inc. - [https://corp.aarki.com/privacy](https://corp.aarki.com/privacy)
+
+- Active Agent (Virtual Minds GmbH) - [https://www.adition.com/en/privacy-platform](https://www.adition.com/en/privacy-platform)
+
+- AcuityAds Inc. - [https://privacy.acuityads.com/corporate-privacy-policy.html](https://privacy.acuityads.com/corporate-privacy-policy.html)
+
+- Adform A/S - [https://site.adform.com/privacy-center/platform-privacy/pro](https://site.adform.com/privacy-center/platform-privacy/pro)
+
+- AdGear Technologies, Inc. - [https://samsungads.ca/en/privacy/](https://samsungads.ca/en/privacy/)
+
+- Adjust Digital A/S - [https://adjust-digital.com/privacy/](https://adjust-digital.com/privacy/)
+
+- Adobe Advertising Cloud - [https://www.adobe.com/privacy/experience-cloud.html](https://www.adobe.com/privacy/experience-cloud.html)
+
+- Adobe Audience Manager, Adobe Experience Platform - [https://www.adobe.com/privacy/policy.html](https://www.adobe.com/privacy/policy.html)
+
+- adsquare GmbH - [https://adsquare.com/privacy/](https://adsquare.com/privacy/)
+
+- AdsWizz Inc. - [https://www.adswizz.com/privacy-policy/](https://www.adswizz.com/privacy-policy/)
+
+- AdTheorent, Inc - [https://adtheorent.com/privacy-policy](https://adtheorent.com/privacy-policy)
+
+- Affle Iberia SL - [https://mediasmart.io/privacy/](https://mediasmart.io/privacy/)
+
+- AllMediaDesk GmbH - [https://www.audio-cc.com/audiocc_privacy_policy.pdf](https://www.audio-cc.com/audiocc_privacy_policy.pdf)
+
+- Amazon Ad Server - [https://www.sizmek.com/privacy-policy](https://www.sizmek.com/privacy-policy)
+
+- Amazon Advertising - [https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=201909010](https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=201909010)
+
+- Appier PTE Ltd - [https://www.appier.com/en/about/privacy-policy/](https://www.appier.com/en/about/privacy-policy/)
+
+- AUDIOMOB LTD - [https://www.audiomob.com/privacy](https://www.audiomob.com/privacy)
+
+- Audion - [https://www.audion.fm/en/privacy/](https://www.audion.fm/en/privacy/)
+
+- Automattic Ads - [https://automattic.com/privacy/](https://automattic.com/privacy/)
+
+- Baidu (Hong Kong) Limited - [https://www.mediago.io/policy/](https://www.mediago.io/policy/)
+
+- Basis Global Technologies, Inc. - [https://privacy.basis.net/](https://privacy.basis.net/)
+
+- BeeswaxIO Corporation - [https://www.beeswax.com/privacy/](https://www.beeswax.com/privacy/)
+
+- BIDSWITCH GmbH - [https://www.iponweb.com/policies-legal/bidswitch-privacy-policy/](https://www.iponweb.com/policies-legal/bidswitch-privacy-policy/)
+
+- BidTheatre AB - [https://www.bidtheatre.com/privacy-policy](https://www.bidtheatre.com/privacy-policy)
+
+- Blis Global Limited - [https://blis.com/blis-privacy-policy-for-online-advertising-and-related-uses/](https://blis.com/blis-privacy-policy-for-online-advertising-and-related-uses/)
+
+- Celtra Inc. - [https://www.celtra.com/privacy](https://www.celtra.com/privacy)
+
+- Claritas LLC - [https://claritas.com/privacy-legal/](https://claritas.com/privacy-legal/)
+
+- Comscore B.V. - [https://www.scorecardresearch.com/privacy.aspx](https://www.scorecardresearch.com/privacy.aspx)
+
+- Converge-Digital - [https://converge-digital.com/privacy-policy/](https://converge-digital.com/privacy-policy/)
+
+- Criteo SA - [https://www.criteo.com/privacy/](https://www.criteo.com/privacy/)
+
+- DeepIntent, Inc. - [https://www.deepintent.com/platform-privacy-policy/](https://www.deepintent.com/platform-privacy-policy/)
+
+- Dentsu A/S - [https://www.dentsu.com/dk/dk/privatlivspolitik](https://www.dentsu.com/dk/dk/privatlivspolitik)
+
+- Dentsu Italia SpA - [https://www.dentsu.com/it/it/policies/info-cookie](https://www.dentsu.com/it/it/policies/info-cookie)
+
+- Dentsu UK Limited - [https://privacy.metadsp.co.uk/privacy-policy.html](https://privacy.metadsp.co.uk/privacy-policy.html)
+
+- DoubleVerify Inc. - [https://doubleverify.com/privacy-notice/solutions-privacy-notice](https://doubleverify.com/privacy-notice/solutions-privacy-notice)
+
+- Dynata LLC - [https://www.dynataprivacy.com/](https://www.dynataprivacy.com/)
+
+- eBay Inc - [https://www.ebayinc.com/company/privacy-center/gdpr/](https://www.ebayinc.com/company/privacy-center/gdpr/)
+
+- Epsilon - [https://www.epsilon.com/emea/privacy-policy](https://www.epsilon.com/emea/privacy-policy)
+
+- Experian LTD - [https://www.experian.co.uk/privacy/consumer-information-portal/](https://www.experian.co.uk/privacy/consumer-information-portal/)
+
+- Extreme Reach, Inc - [https://extremereach.com/privacy-policies/](https://extremereach.com/privacy-policies/)
+
+- Flashtalking - [https://www.flashtalking.com/privacypolicy/](https://www.flashtalking.com/privacypolicy/)
+
+- Gemius SA - [https://www.gemius.com/privacy-policy.html](https://www.gemius.com/privacy-policy.html)
+
+- GlobalWebIndex - [https://legal.trendstream.net/non-panellist_privacy_policy](https://legal.trendstream.net/non-panellist_privacy_policy)
+
+- Google Advertising Products - [https://business.safety.google/privacy/](https://business.safety.google/privacy/)
+
+- GroupM UK Limited - [https://www.groupm.com/privacy-notice](https://www.groupm.com/privacy-notice)
+
+- GumGum, Inc. - [https://www.gumgum.com/terms-and-policies/privacy-policy](https://www.gumgum.com/terms-and-policies/privacy-policy)
+
+- Havas Media (Artemis Alliance S.L.U.) - [https://havasmedianetwork.com/cookie-policy/](https://havasmedianetwork.com/cookie-policy/)
+
+- Hearts and Science München GmbH - [https://www.nonstoppartner.net](https://www.nonstoppartner.net/)
+
+- Index Exchange Inc. - [https://www.indexexchange.com/privacy](https://www.indexexchange.com/privacy)
+
+- Innovid LLC - [https://www.innovid.com/privacy-policy](https://www.innovid.com/privacy-policy)
+
+- Integral Ad Science (incorporating ADmantX) - [https://integralads.com/ias-privacy-data-management/policies/](https://integralads.com/ias-privacy-data-management/policies/)
+
+- Jaduda GmbH - [https://www.splicky.com/en/web/privacy-delivery](https://www.splicky.com/en/web/privacy-delivery)
+
+- LiveIntent Inc. - [https://liveintent.com/services-privacy-policy/](https://liveintent.com/services-privacy-policy/)
+
+- LiveRamp - [https://liveramp.uk/privacy/service-privacy-policy/](https://liveramp.uk/privacy/service-privacy-policy/)
+
+- LoopMe Limited - [https://legal.loopme.com/privacy-center#contract-hyartvn1o](https://legal.loopme.com/privacy-center#contract-hyartvn1o)
+
+- Lucid Holdings, LLC - [https://luc.id/privacy-policy/](https://luc.id/privacy-policy/)
+
+- Lumen Research Limited - [https://lumen-research.com/privacy/](https://lumen-research.com/privacy/)
+
+- Magnite CTV, Inc. - [https://www.magnite.com/legal/advertising-technology-privacy-policy/](https://www.magnite.com/legal/advertising-technology-privacy-policy/)
+
+- Magnite, Inc. - [https://www.magnite.com/legal/advertising-technology-privacy-policy/](https://www.magnite.com/legal/advertising-technology-privacy-policy/)
+
+- Magnite, Inc. (Carbon AI Limited) - [https://www.magnite.com/legal/advertising-technology-privacy-policy/](https://www.magnite.com/legal/advertising-technology-privacy-policy/)
+
+- Media-Micro-Census GmbH - [https://www.agma-mmc.de/datenschutz](https://www.agma-mmc.de/datenschutz)
+
+- MetrixLab Nederland B.V. - [https://www.metrixlab.com/privacy-notice/](https://www.metrixlab.com/privacy-notice/)
+
+- Microsoft Advertising - [https://privacy.microsoft.com/privacystatement](https://privacy.microsoft.com/privacystatement)
+
+- MiQ Digital Ltd - [https://www.wearemiq.com/privacy-and-compliance/privacy-policy/](https://www.wearemiq.com/privacy-and-compliance/privacy-policy/)
+
+- Neustar, Inc., a TransUnion company - [https://www.home.neustar/privacy](https://www.home.neustar/privacy)
+
+- Nexxen Group LLC - [https://unruly.co/legal/privacy/](https://unruly.co/legal/privacy/)
+
+- Nexxen Inc. - [https://www.amobee.com/trust/gdpr/](https://www.amobee.com/trust/gdpr/)
+
+- Nielsen International SA - [https://www.nielsen.com/eu/en/legal/privacy-statement/digital-measurement/](https://www.nielsen.com/eu/en/legal/privacy-statement/digital-measurement/)
+
+- Nielsen Media Research Ltd. - [https://www.nielsen.com/us/en/legal/privacy-statement/nielsen-marketing-cloud-privacy-notice/](https://www.nielsen.com/us/en/legal/privacy-statement/nielsen-marketing-cloud-privacy-notice/)
+
+- On Device Research Limited - [https://s.on-device.com/privacyPolicy](https://s.on-device.com/privacyPolicy)
+
+- OpenX - [https://www.openx.com/legal/privacy-policy/](https://www.openx.com/legal/privacy-policy/)
+
+- Publicis Media GmbH - [https://www.publicismedia.de/datenschutz/](https://www.publicismedia.de/datenschutz/)
+
+- Quantcast - [https://www.quantcast.com/privacy](https://www.quantcast.com/privacy)
+
+- Rakuten Marketing LLC - [https://rakutenadvertising.com/legal-notices/services-privacy-policy/](https://rakutenadvertising.com/legal-notices/services-privacy-policy/)
+
+- RevJet - [https://www.innervate.com/privacy](https://www.innervate.com/privacy)
+
+- Roku Advertising Services - [https://docs.roku.com/published/userprivacypolicy/en/us](https://docs.roku.com/published/userprivacypolicy/en/us)
+
+- RTB House S.A. - [https://www.rtbhouse.com/privacy-center](https://www.rtbhouse.com/privacy-center)
+
+- Samba TV UK Limited - [https://samba.tv/users/privacy-policy?lang=en](https://samba.tv/users/privacy-policy?lang=en)
+
+- Samba TV, Inc. - [https://samba.tv/users/privacy-policy?lang=en](https://samba.tv/users/privacy-policy?lang=en)
+
+- Samsung Ads - [https://adspolicy.stg-samsungrs.com/consent/eu/nsc/privacy_policy_en.html](https://adspolicy.stg-samsungrs.com/consent/eu/nsc/privacy_policy_en.html)
+
+- Simplifi Holdings LLC - [https://simpli.fi/site-privacy-policy/](https://simpli.fi/site-privacy-policy/)
+
+- Smart Analytics SL - [https://www.smartmeanalytics.com/_next/static/e18aa096eb299626.pdf](https://www.smartmeanalytics.com/_next/static/e18aa096eb299626.pdf)
+
+- SoundCast - [https://soundcast.fm/en/data-privacy](https://soundcast.fm/en/data-privacy)
+
+- SpringServe, LLC - [https://springserve.com/privacy-policy/](https://springserve.com/privacy-policy/)
+
+- StackAdapt Inc. - [https://www.stackadapt.com/privacy-policy](https://www.stackadapt.com/privacy-policy)
+
+- TabMo SAS - [https://hawk-tech.io/privacy-policy/](https://hawk-tech.io/privacy-policy/)
+
+- TAPTAP Digital SL - [https://www.taptapdigital.com/privacy-policy](https://www.taptapdigital.com/privacy-policy)
+
+- The Kantar Group Limited - [https://www.kantar.com/cookies-policies](https://www.kantar.com/cookies-policies)
+
+- The UK Trade Desk Ltd - [https://www.thetradedesk.com/us/privacy](https://www.thetradedesk.com/us/privacy)
+
+- travel audience GmbH - [https://www.amadeus-hospitality.com/ta-product-privacy-notice/](https://www.amadeus-hospitality.com/ta-product-privacy-notice/)
+
+- Triton Digital Canada Inc. - [https://www.tritondigital.com/privacy-policies](https://www.tritondigital.com/privacy-policies)
+
+- Voxnest Inc - [https://www.voxnest.com/privacy/](https://www.voxnest.com/privacy/)
+
+- Xandr, Inc. - [https://www.xandr.com/privacy/platform-privacy-policy/](https://www.xandr.com/privacy/platform-privacy-policy/)
+
+- Yahoo EMEA Limited - [https://legal.yahoo.com/ie/en/yahoo/privacy/index.html](https://legal.yahoo.com/ie/en/yahoo/privacy/index.html)
+
+Last updated: 2025-02-11
+
+== doc: pp ==
+title: **Spotify Privacy Policy**
+--
+# **Spotify Privacy Policy**
+
+Effective as of July 1, 2026
+
+[1. About this Policy](#_kfosu7ttf89l)
+
+[2. Your personal data rights and controls](#_f3cluvljekbi)
+
+[3. Personal data we collect about you](#_djeb6mmnhu1p)
+
+[4. Our purpose for using your personal data](#_2wz20l23mfdx)
+
+[5. Disclosing your personal data](#_bs3fn98oiec)
+
+[6. Data retention](#_wit6k4asqxis)
+
+[7. Transfer to other countries](#_u8mgvq163czr)
+
+[8. Keeping your personal data safe](#_8w2vykbin4hl)
+
+[9. Children](#_grbkfu8kkcf1)
+
+[10. Third-Party Links](#_chg7thgbpmx)
+
+[11. Privacy Request Metrics](#_g4nsb4aragtx)
+
+[12. Changes to this Policy](#_5haozun1luyk)
+
+[13. How to contact us](#_l8q1yc21jzme)
+
+## 1. About this Policy
+
+This Privacy Policy describes how we at Spotify USA Inc. process personal data of U.S. residents.
+From now on, we’ll call it the ‘Policy’.
+
+It applies to your use of:
+
+- all Spotify streaming services as a user. For example this includes:
+
+  - your use of Spotify on any device
+
+  - the personalization of your user experience. Watch [our personalization explainer video](https://www.spotify.com/us/safetyandprivacy/learn-more-about-privacy) to learn more about this.
+
+  - the infrastructure required to provide our services
+
+  - connection of your Spotify account with another application
+
+  - our free or paid streaming options (each a ‘**Service Option**’)
+
+- other Spotify services which include a link to this Policy. These include Spotify websites, Customer Service, and the Community Site.
+
+From now on, we’ll collectively call these the ‘**Spotify Service**’.
+
+From time to time, we may develop new or offer additional services.
+They’ll also be subject to this Policy, unless stated otherwise when we introduce them.
+Our [California Notice at Collection](https://www.spotify.com/us/legal/notice-at-collection/) as required by the California Consumer Privacy Act applies to residents of California.
+If you are a resident of California, you should read this notice together with this Policy.
+
+**This Policy is *not*...**
+
+- the Spotify [Terms of Use](https://www.spotify.com/legal/end-user-agreement/), which is a separate document. The Terms of Use outline the legal contract between you and Spotify for using the Spotify Service. It also describes the rules of Spotify and your rights under your agreement.
+
+- about your use of other Spotify services which have their own privacy policy, such as Megaphone.
+
+**Other resources and settings**
+
+Key information about your personal data is right here in this Policy.
+However, you might want to take a look at our other privacy resources and controls:
+
+- [Safety & Privacy Center](https://www.spotify.com/us/safetyandprivacy): A user-friendly hub with summaries of key topics and helpful videos. It includes the ‘Your Privacy Controls’ video which shows you how to exercise your user rights and make choices about the way we process your data. See [Section 2 ‘Your personal data rights and controls’](#_f3cluvljekbi) for more on user rights.
+
+- [Account Privacy](https://www.spotify.com/account/privacy/): Control the processing of certain personal data.
+
+- [Notification Settings](https://www.spotify.com/account/notifications/): Set which marketing communications you get from Spotify.
+
+- Settings (found in the Desktop and Mobile versions of Spotify): Control certain aspects of the Spotify Service such as ‘Social’ or ‘Explicit Content’. On the ‘Social’ setting, you can:
+
+  - start a Private session
+
+  - choose whether to share what you listen to on Spotify with your followers
+
+  - choose whether to show your recently played artists on your public profile
+
+  - turn off messaging with other users (if messaging is available in your market)
+
+On the ‘Explicit Content’ setting you can control whether explicit-rated content can be played on your Spotify account.
+
+- [Cookies Policy](https://www.spotify.com/legal/cookies-policy/): Information on how we use cookies and how to manage your cookie preferences. Cookies are files saved on your phone, tablet or computer when you visit a website.
+
+## 2. Your personal data rights and controls
+
+Certain U.S. states have adopted privacy laws that give certain rights to individuals over their personal data.
+We provide these rights to all residents of the U.S., regardless of where they live.
+
+The table below explains:
+
+- your rights
+
+- how to exercise them
+
+You can also watch our video about [Your Privacy Controls](https://www.spotify.com/us/safetyandprivacy/learn-more-about-privacy). You will not receive discriminatory treatment for exercising any of your privacy rights.
+
+| **It’s your right to...** | **How?** |  |
+| --- | --- | --- |
+| **Be informed** | **Be informed of the personal data we process about you and how we process it.** | We inform you: through this Policy through information provided to you as you use the Spotify Service by answering your specific questions and requests when you [contact us](#_l8q1yc21jzme) |
+| **Know/Access** | **Request to know and access the personal data we process about you.** | To request a copy of your personal data from Spotify, either: use the ‘Download your data’ tool on your [Account Privacy](https://www.spotify.com/account/privacy/) page, or [contact us](#_l8q1yc21jzme) When you download your data you will receive the information about your data that Spotify has to provide under applicable laws. If you would like more details about how we process your personal data, you can [contact us](#_l8q1yc21jzme). |
+| **Correction** | **Request that we amend or update your personal data where it’s inaccurate.** | You can edit your User Data under ‘Edit profile’ in your account or by [contacting us](#_l8q1yc21jzme). |
+| **Deletion** | **Request that we delete certain of your personal data.** Please note there are situations where Spotify is unable to delete your data, for example when: it’s still necessary to process the data for the purpose we collected it for we have an overriding interest in continuing to process the data, for example where we need the data to protect our services from fraud Spotify has a legal obligation to keep the data, or Spotify needs the data to establish, exercise or defend legal claims. For example, if there’s an unresolved issue relating to your account | There are several ways you can delete personal data from Spotify: to remove audio content you have saved, select the relevant content and choose to remove it. For example you can remove a track from your playlist or remove an artist you’ve saved to your library to request deletion of your account data from Spotify and close your account, follow the steps on our [support page](https://support.spotify.com/article/close-account/). This data includes your User Data, Usage Data and other data listed in [Section 3 ‘Personal data we collect about you](#_djeb6mmnhu1p)’ for any other deletion requests, you can [contact us](#_l8q1yc21jzme) |
+| **Opt-out of tailored advertising** | **Request to opt out of the processing of your personal data for tailored advertising.** For more information about our processing for these purposes, see the section ‘[Tailored advertising controls](#5zquyasu4whw)’ below. | You can exercise your right to opt out through the ‘[Tailored Ads](https://www.spotify.com/account/privacy/)’ setting. If you do not have an account or are not logged in, you can also opt-out by clicking the ['Your Privacy Choices'](https://www.spotify.com/us/legal/privacy-policy/#optanon-toggle-info-display)link at the footer of our website. |
+| **Data portability** | **Request a copy of your personal data in electronic format and the right to transmit that personal data for use in another party’s service.** | For information about how to exercise the right to portability, see ‘Know/Access’ above. |
+| **Not be subject to automated decision making** | **Not be subject to a decision based solely on automated decision making (decisions without human involvement), including profiling, where the decision would have a legal effect on you or produce a similarly significant effect.** | Spotify does not carry out this type of automated decision making in the Spotify Service. |
+| **Withdrawal of consent** | **Withdraw your consent to us collecting or using your personal data.** You can do this if Spotify is processing your personal data solely based on your consent. | To withdraw your consent, you can: • adjust the relevant control on Spotify • [contact us](#_l8q1yc21jzme) |
+
+**Verifying requests, generally**
+
+To verify a request to know, request to delete, and request to correct, we ask you to provide certain details related to your Spotify account.
+Please note, if you do not have a Spotify account we will not have enough information about you to verify your identity and respond to your requests, as we do not keep sufficient information necessary to re-identify and link you to a prior visit to the Spotify Service where data may have been collected.
+As such, we will be unable to verify and honor your requests.
+
+**Household requests**
+
+If all the members of a household make an access, correction or deletion request, we will respond as if the requests are individual requests.
+
+**Requests made through agents**
+
+You may designate, in writing or through a power of attorney (in accordance with local law), an authorized agent to make requests on your behalf to exercise your rights.
+Before accepting such a request, we will require the agent to provide proof you have authorized it to act on your behalf, and we may need you to verify your identity directly with us.
+
+**Appeals process**
+
+If your request is denied you may have the right to appeal the denial in accordance with the instructions provided to you when the denial was made.
+
+**Tailored advertising controls**
+
+What is tailored advertising?
+
+- This is when we use information about you to personalize ads to be more relevant. This is also known as interest based advertising, targeted advertising, or what some states may define as, ‘sharing or selling’ for purposes of cross-context behavioural advertising.
+
+- An example of tailored advertising is when an advertising partner provides us with information about topics you may be interested in, such as suggesting you might enjoy cooking. This could enable us to show you ads about blenders.
+
+How to control tailored advertising:
+
+- You can control tailored advertising through the ‘[Tailored Ads](https://www.spotify.com/account/privacy/)’ setting.
+
+- If you do not have an account or are not logged in, you can also opt-out by clicking the ['Your Privacy Choices'](https://www.spotify.com/us/legal/privacy-policy/#optanon-toggle-info-display) link at the footer of our website.
+
+- You can also control tailored advertising for some podcasts using the link in the episode’s show description. This applies where the content provider inserts advertising into the podcast to fund it. The hosting provider, which might not be Spotify, manages these controls for the podcast.
+
+- You can also visit our services via a browser with a recognized opt-out preference signal enabled, such as the Global Privacy Control (GPC). If you use a preference signal you may need to renew your preferences if you visit the Spotify Service with another device or browser, or if you clear your cookies.
+
+If you are ‘opted out’ of tailored advertising, you will receive less relevant advertising, including on our free Service Option, as well as our paid Service Option, as applicable (for example, advertising in podcasts). This type of advertising is based on your registration information and information about your real-time usage of Spotify, such as what you are currently listening to on our services.
+For example, if you are listening to a cooking podcast, you may hear an ad for a food processor.
+
+Appropriate age for tailored advertising:
+
+- Younger users may have tailored advertising turned off by default. When you reach the appropriate age, you will start to receive tailored advertising. When this happens, you will receive a message within the Spotify Service to let you know. This message will contain a link to the [Tailored Ads](https://www.spotify.com/account/privacy/) setting where you can change your preferences or ‘opt-out’ of tailored advertising at any time.
+
+## 3. Personal data we collect about you
+
+These tables set out the categories of personal data we collect from you.
+You can also watch our video about [Personal Data at Spotify](https://www.spotify.com/us/safetyandprivacy/learn-more-about-privacy).
+
+| **Collected when you sign up for the Spotify Service or when you update your account** |  |
+| --- | --- |
+| **Categories** | **Description** |
+| User Data | Personal data that we need to create your Spotify account and that enables you to use the Spotify Service. The type of data collected and used depends on the type of Service Option you have. It also depends on how you create your account, the country you are in, and if you use third party services to sign in. This may include your: display name email address password phone number date of birth gender street address (see further details below) country university/college (for Spotify Premium Student) estimated or confirmed age from an Age Check by a third party provider We receive some of this data from you e.g. from the sign up form or account page. We also collect some of this data from your device e.g. country or region. For more information about how we collect and use this data, see ‘[Your general (non-precise) location](#s18mup79oxiq)’ in the Usage Data category. |
+| Street Address Data | We may ask for and process your street address for the following reasons: to check eligibility for a Service Option to deliver notices which are required by law to deliver support options for billing and tax administration to deliver physical goods or gifts which you have purchased or requested In some cases, we may use a third party application to help you verify your address, such as Google Maps. |
+
+| **Collected through your use of the Spotify Service** |  |
+| --- | --- |
+| **Categories** | **Description** |
+| Usage Data | Personal data collected and processed about you when you’re accessing or using the Spotify Service. This includes information such as: **Information about how you use Spotify** Examples: information about your Spotify Service Option your actions with the Spotify Service (including date and time), such as: search queries streaming history playlists you create your library browsing history account settings interactions with other Spotify users prompts in AI powered features transcripts engagement with ads your use of third party services, devices and applications in connection with the Spotify Service inferences (i.e., our understanding) of your age, interests and preferences based on your usage of the Spotify Service content you provide when participating in Spotify promotions, such as contests or sweepstakes content you post to any part of the Spotify Service. For example: images, audio, text, titles, descriptions, communications, and other types of content **Your technical data** Examples include: URL information online identifiers such as [cookie data](https://www.spotify.com/legal/cookies-policy/) and IP addresses information about the devices you use such as: device IDs network connection type (e.g. wifi, 4G, LTE, Bluetooth) provider network and device performance browser type language information enabling digital rights management operating system Spotify application version information which enables us to discover and connect with third party devices and applications. Examples of this information are the device name, device identifiers, brand and version. Examples of third party devices and applications are: devices on your wifi network (such as speakers) which can connect to the Spotify Service devices your operating system makes available when connecting via Bluetooth, plugin, and installation Spotify partner applications to determine whether the application is installed on your device **Your general (non-precise) location** Your general location includes country, region, state or city. We may learn this from technical data (e.g. your IP address, language setting of your device) or payment currency. We need this to: meet geographic requirements in our agreements with the owners of content on the Spotify Service deliver content, advertising and recommendations that are relevant to you **Your device sensor data** Motion-generated or orientation-generated device sensor data if needed to provide features of the Spotify Service that require this data. This is data which your device collects about the way you move or hold your device. |
+
+| **Additional data you may choose to give us** |  |
+| --- | --- |
+| **Categories** | **Description** |
+| Voice Data | If voice features are available in your market and you’ve chosen to use a voice feature, we collect and process voice data. Voice data means audio recordings of your voice. |
+| Message Data | If messaging is available in your market and where you’ve chosen to use messaging, we collect and process message data. Message data means text or other content you send directly to another user. |
+| Age Check Data | Age Check Data is the data you provide if you (i) choose to use a feature that is subject to an Age Check or (ii) are a parent or legal guardian providing parental consent for a Managed Account (“Age Check”). Examples of Age Check methods we use, which are powered by a third party provider, are: identity document verification: a photo of your identity document is used to confirm your age. In some cases, we may also use a photo of your face to verify that your ID belongs to you facial age estimation: a photo of your face which is used to estimate your age All Age Check Data is deleted immediately after the Age Check. |
+| Payment and Purchase Data | If you make any purchases from Spotify or sign up for certain Service Options or a trial, we will need to process your payment data. The exact personal data collected and used will vary depending on the payment method. It will include information such as: name date of birth payment method type (e.g. credit or debit card) if using a debit or credit card, the card type, expiry date and certain digits of your card number. Note: For security, Spotify never stores your full card number ZIP/postal code mobile phone number details of your purchase and payment history |
+| Precise Location Data | Spotify will only use your precise location data with your permission. You can grant this access through the in-app pop-up and in your device settings. This information allows Spotify to offer a number of features such as better recommendations for nearby concerts and events. |
+| Survey and Research Data | When you respond to a survey or take part in user research, we collect and use the personal data you provide as described in the survey or research. |
+| Customer Service Data | Information about your contacts with our Customer Service, such as chat conversations and email correspondence. |
+
+We receive some of the data mentioned above from third parties.
+The below table describes the categories of those third parties.
+
+| **Third party sources that we receive your data from** |  |  |
+| --- | --- | --- |
+| **Categories of third parties** | **Description** | **Data categories** |
+| Authentication partners | If you register for or log into the Spotify Service using another service, that service will send your information to us. This information helps create your account with us. | User Data |
+| Third party applications, services and devices you connect to your Spotify account | If you connect your Spotify account to a third party application, service or device, we may collect and use information from them. This collection is to make the integration possible. These third party apps, services or devices may include: social media devices including: audio (e.g. speakers and headphones) wearables (e.g., smart watches) televisions mobile phones and tablets automotive (e.g. cars) games consoles services or platforms such as voice assistants or content platforms We’ll ask your permission before we collect your information from certain third parties. | User Data Usage Data |
+| Technical service partners | We work with technical service partners that give us certain data. This includes mapping IP addresses to non-precise location data (e.g., country or region, city, state). This makes it possible for Spotify to provide the Spotify Service, content, and features. We also work with technical service partners who help us protect user accounts. | User Data Usage Data |
+| Payment partners and Merchants | If you choose to pay through third parties or by invoice, we may get data from our payment partners. This allows us to: send you invoices process your payment give you what you’ve purchased If we direct you to a merchant, we receive data from the merchant that is related to your purchase. For example, we might direct you to an artist’s merchandise store on a third party platform or to a third party ticketing website. Receiving this data allows us to: calculate any commissions owed to us analyze the effectiveness of our partnership with these merchant partners understand your interests | Payment and Purchase Data |
+| Advertising and marketing partners | We receive data about you from certain advertising or marketing partners, including device identifiers such as hashed contact information. They also provide us with inferences, which are the partners’ understanding of your interests and preferences. This allows us to deliver more relevant ads and marketing and measure their performance. | Usage Data |
+| Acquired companies | We may receive data about you from companies we acquire. This is to enhance our services, products, and offerings. | User Data Usage Data |
+
+If you download the Spotify mobile app and try Spotify using a logged out user experience, we will collect limited information about your usage of the Spotify Service, including Usage Data.
+We do this to understand how you are accessing and using the Service.
+We also do this to ensure we provide the right experience for you, for example based on your country or region.
+If you decide to create a Spotify account to experience our service in full, then we will combine this data with your Spotify account data.
+
+## 4. Our purpose for using your personal data
+
+The table below sets out:
+
+- our purpose for processing your personal data
+
+- categories of personal data which we use for each purpose. See more about these categories in [Section 3 ‘Personal data we collect about you’](#_djeb6mmnhu1p)
+
+You can also watch our video about [Personal Data at Spotify](https://www.spotify.com/us/safetyandprivacy/learn-more-about-privacy).
+
+| **Purpose for processing your data** | **Categories of personal data used for the purpose** |
+| --- | --- |
+| To provide the Spotify Service. For example, when we use your personal data to: set up an account for you personalize your account including your content recommendations, or provide the Spotify app when you download it onto your device, enable you to share a link to Spotify content with someone else, or provide an age-appropriate experience, or provide various optional features of the Spotify Service | User Data Street Address Data Usage Data Voice Data Message Data Payment and Purchase Data Survey and Research Data Age Check Data |
+| To improve our personalized recommendations and to improve the Spotify experience for all users, based on precise location data (where available and explicitly permitted by you). For example, we can provide better personalized concert and event recommendations or let you know what is trending at your specific location. What we learn from your streaming at one location, could be used to suggest similar content to other users close to that location. | Precise Location Data |
+| To diagnose, troubleshoot, and fix issues with the Spotify Service. | User Data Usage Data Voice Data Message Data Customer Service Data |
+| To evaluate and develop new features, technologies, and improvements to the Spotify Service. This includes development and training of algorithmic and machine learning models, which help us to keep our service safe and enhance our users’ experience. For example: For example: to help us develop and improve our personalized recommendations to help analyze how our users react to a particular new feature and see whether we should make any changes so we can build AI features such as AI DJ and AI playlist to help us enforce our [User Guidelines](https://www.spotify.com/legal/user-guidelines/), [Platform Rules](https://www.spotify.com/safetyandprivacy/platform-rules) and [Spotify for Creators Community Guidelines](https://support.spotify.com/creators/article/spotify-for-creators-community-guidelines/). | User Data Usage Data Voice Data Survey and Research Data Customer Service Data |
+| For marketing or advertising purposes. For example: when we use your personal data to tailor advertising to your interests, or when we send you email marketing | User Data Usage Data Survey and Research Data |
+| To comply with a legal obligation that we are subject to. This might be: an obligation under the law of the country/region you are in Swedish law (because of our headquarters in Sweden), or EU law that applies to us For example, when we use your date of birth when required for age assurance purposes. | User Data Street Address Data Usage Data Voice Data Message Data Payment and Purchase Data Survey and Research Data Precise Location Data Customer Service Data |
+| To fulfill contractual obligations with third parties. For example, when we provide pseudonymized data about our users’ listening because we have an agreement with a Spotify rightsholder to do so. Pseudonymized data means that your data is identified by a code rather than your name or other directly identifying information. | User Data Usage Data Voice Data Payment and Purchase Data |
+| To detect, investigate and take appropriate action on reports of possible inappropriate content or violation of our Terms of Use or other Spotify terms, policies, rules or guidelines. | User Data Usage Data Voice Data Message Data Payment and Purchase Data Customer Service Data |
+| To establish, exercise, or defend legal claims. For example, if we are involved in litigation, we need to provide information to our lawyers in relation to that legal case. | User Data Street Address Data Usage Data Voice Data Message Data Payment and Purchase Data Survey and Research Data Customer Service Data |
+| To conduct business planning, reporting, and forecasting. For example, when we look at aggregated user data like the number of new sign ups in a country in order to plan new locations to launch our products and features in. | User Data Usage Data Payment and Purchase Data |
+| To process your payment. For example, when we use your personal data to let you purchase a Spotify subscription. | User Data Payment and Purchase Data Street Address Data |
+| To keep the Spotify Service secure and to detect and prevent fraud. For example, when we analyze Usage Data to check for fraudulent use of the Spotify Service. | User Data Street Address Data Message Data Usage Data Payment and Purchase Data Customer Service Data |
+| To conduct research and surveys. For example, when we contact our users to ask for your feedback. | User Data Usage Data Voice Data Survey and Research Data |
+
+## 5. Disclosing your personal data
+
+This section sets out who receives personal data which is collected or generated through your use of the Spotify Service.
+
+**Information available to other Spotify users**
+
+The following personal data is available to other Spotify users:
+
+- your profile name
+
+- your profile photo, if you choose to upload one
+
+- your public playlists, and any associated titles, descriptions and images
+
+- other content you post on the Spotify Service, and any associated titles, descriptions and images
+
+- the number of people who you follow and the number of people who follow you on the Spotify Service (the profiles of those people may be visible depending on your settings)
+
+You or another user can share certain information on third party services, like social media or messaging platforms.
+This includes:
+
+- your profile
+
+- any content you post on Spotify and details about that content
+
+- your playlists and any associated titles, descriptions and images
+
+When this sharing occurs, the third party service may store a copy of it to support their features.
+
+**Personal data you may choose to disclose**
+
+We will only disclose the following personal data with those outlined in the table below
+
+- where you have chosen to use a Spotify Service feature, or a third party application, service or device, and we need to disclose personal data to enable this, or
+
+- if you otherwise grant us your permission to disclose the personal data. For example, you can do it by selecting the appropriate setting in the Spotify Service or by giving your consent.
+
+| **Categories of recipients** | **Categories of data you can choose to share** | **Reason for choosing to share** |
+| --- | --- | --- |
+| Third party applications, services and devices you connect to your Spotify account | User Data Usage Data | To connect your Spotify account, or so that you can use the Spotify Service in connection with third party applications, services or devices. Examples of such third party applications, services and devices include: social media applications speaker devices televisions automotive platforms voice assistants You can see and remove many third party connections under ‘[Apps](https://www.spotify.com/account/apps/)’ in your account. |
+| Support community | User Data | To enable you to use the [Spotify Support Community service](https://community.spotify.com/). When you register for an account on the Spotify Support Community, we’ll ask you to create a profile name. This will be publicly displayed to anyone who uses the Spotify Support Community. We’ll also display any questions or comments you post. |
+| Other Spotify users | User Data Usage Data Message Data | To share information about your use of the Spotify Service with other Spotify users. These could include your followers on Spotify. For example, under ‘Social’ settings you can choose to share your recently played artists and your playlists on your profile. You can also choose to create or join a shared playlist with other users. Shared playlists give you social recommendations based on your listening activity. |
+| Artists and record labels | User Data | To receive news or promotional offers from artists, record labels or other partners. You may choose to share your User Data for this purpose when you sign up to the Spotify Service. You’ll always have the option to change your mind and [withdraw your consent at any time](https://www.spotify.com/account/profile/). |
+
+**Information we may disclose**
+
+See this table for details of who we disclose to and why.
+
+| **Categories of recipients** | **Categories of data** | **Reason for disclosing** |
+| --- | --- | --- |
+| Service providers | User Data Street Address Data Usage Data Voice Data Message Data Payment and Purchase Data Survey and Research Data Age Check Data | So they can provide their services to Spotify. Examples of such service providers include those we hire to: give customer support operate the technical infrastructure we need to provide the Spotify Service assist in protecting and securing our systems and services (e.g. Google’s reCAPTCHA) help market Spotify’s (and our partners’) products, services, events and promotions verify your eligibility for certain types of Service Options (e.g., Spotify Premium Student) |
+| Payment partners | User Data Payment and Purchase Data | So they can process your payments, and for anti-fraud purposes. |
+| Advertising partners | User Data Usage Data | So Spotify and our advertising partners can deliver more relevant advertising to you on the Spotify Service and online, and help measure the effectiveness of ads. We do not disclose personal data to advertising partners for users under the age of 18. |
+| Marketing Partners | User Data Usage Data | To promote Spotify with our partners. We disclose certain User Data and Usage Data to these partners where necessary to: enable you to participate in Spotify promotions, including trials or other bundled offers to promote Spotify in media and advertising published on other online services help us and our partners to measure the effectiveness of Spotify promotions Examples of partners include: marketing or sponsorship partners websites and mobile apps who sell us advertising space on their services device, app and mobile partners who also offer Spotify promotions Our partners may also combine the personal data we disclose to them with other data they collect about you, e.g. your use of their services. We and our partners may use this information to present you with offers, promotions, or other marketing that we think you’ll find relevant. With respect to Spotify Service users under the age of 18, we do not disclose personal data to marketing partners by default. |
+| Ticketing and event partners | User Data | For every event for which we sell tickets, we will need to disclose your name, email or other order details to our event partners such as ticketing agent or venue box office where the event is taking place so that you can check-in as a verifiable guest who purchased tickets through Spotify’s ticketing platform. |
+| Podcast Hosting Platforms | Usage Data | Hosting platforms host podcasts so that they can deliver them to you. We disclose certain data, such as your IP address, to the podcast hosting platforms when you play a podcast. We also allow you to stream podcasts available from other hosting platforms not owned by Spotify. Podcast providers should explain in the show or episode description which platform is hosting the podcast. See the hosting platform’s own privacy policy for how they use data disclosed to them. |
+| Academic researchers | User Data Usage Data | For activities such as statistical analysis and academic study, but only in a pseudonymized format. |
+| Other Spotify group companies, including companies that Spotify acquires | User Data Street Address Data Usage Data Voice Data Message Data Payment and Purchase Data Survey and Research Data | To carry out our daily business operations and so we can maintain, improve and provide the Spotify Service and acquired companies’ services to you. For example: enabling our employees who work for different group companies to develop and improve features for the Spotify Service disclosing data to our measurement companies to measure the effectiveness of ad campaigns that run on the Spotify Service disclosing data to our podcast companies to better understand user listening trends |
+| Purchasers of our business | User Data Street Address Data Usage Data Voice Data Message Data Message Data Payment and Purchase Data Survey and Research Data | If we were to sell or negotiate to sell any part of our business to a buyer or possible buyer. In this case, we may transfer your personal data to a successor or affiliate as part of that transaction. |
+
+**Courts and Authorities:**We may process and share your personal data to comply with a request from courts, authorities, parties to litigation, or other authorized third parties. We will do so when we believe in good faith it is necessary, including:
+
+- to comply with a legal obligation
+
+- to respond to a valid legal process (such as a search warrant, court order, or subpoena)
+
+- for our own or a third party's justifiable interest such as criminal investigations, litigation, protecting someone’s safety, or preventing death or imminent bodily harm
+
+The categories of personal data processed or shared will depend on the nature of the specific request.
+
+## 6. Data retention
+
+We keep your personal data only as long as necessary to provide you with the Spotify Service and for Spotify’s legitimate and essential business purposes, such as:
+
+- maintaining the performance of the Spotify Service
+
+- making data-driven business decisions about new features and offerings
+
+- complying with our legal obligations
+
+- resolving disputes
+
+Here are some of the categories of our retention periods, and the criteria we use to determine them:
+
+- **Data retained until you remove it**
+
+It’s your right to request that we delete certain of your personal data.
+See the section on ‘[Deletion](#7qeb9d3i9suy)’ in [Section 2 ‘Your personal data rights and controls’](#_f3cluvljekbi) for more information, and the circumstances in which we can act on your request.
+
+You can also delete certain personal data directly from the Spotify Service: for example, you can edit or delete your profile picture.
+Where users are able to see and update the personal data themselves, we keep the information for as long as the user chooses unless one of the limited purposes described below applies.
+
+- **Data that expires after a specific period of time**
+
+Subject to other applicable retention rules listed in this Section 6, we have set certain retention periods so that data expires after a specific period of time.
+For example, personal data you may input as part of search queries is deleted after 90 days.
+
+- **Data retained until your Spotify account is deleted**
+
+We keep some data until your Spotify account is deleted.
+Examples of this include your Spotify username and profile information.
+We also keep streaming history for the life of an account, for example, to provide retrospective playlists that users enjoy and personalized recommendations that take listening habits into account (for example, Your Time Capsule or Your Summer Rewind). When your Spotify account is deleted, this category of data is deleted or de-identified.
+
+- **Data retained for extended time periods for limited purposes**
+
+After your account is deleted, we keep some data for a longer time period but for very limited purposes.
+For example, we may be subject to legal or contractual obligations that require this.
+These may include mandatory data retention laws, government orders to preserve data relevant to an investigation, or data kept for the purposes of litigation.
+We may also keep data that has been removed from the Spotify Service for a limited period of time.
+This could be:
+
+- to help ensure user safety, or
+
+- to protect against harmful content on our platform.
+
+- **Age Check Data**is deleted immediately after your Age Check is complete.
+
+## 7. Transfer to other countries
+
+Because of the global nature of our business, Spotify transfers personal data internationally with Spotify group companies, subcontractors and partners when carrying out the activities described in this Policy.
+
+Whenever we transfer personal data internationally, we use tools to make sure the data transfer complies with applicable law.
+
+We also identify and use additional protections as appropriate for each data transfer.
+For example, we use:
+
+- technical protections, such as encryption and pseudonymization
+
+- policies and processes to challenge disproportionate or unlawful government authority requests
+
+## 8. Keeping your personal data safe
+
+We’re committed to protecting our users’ personal data.
+We put in place appropriate technical and organizational measures to help protect the security of your personal data.
+However, be aware that no system is ever completely secure.
+
+We have put various safeguards in place to guard against unauthorized access and unnecessary retention of personal data in our systems.
+These include pseudonymization, encryption, access, and retention policies.
+
+To protect your user account, we encourage you to:
+
+- use a strong password which you only use for your Spotify account
+
+- never share your password with anyone
+
+- limit access to your computer and browser
+
+- log out once you have finished using the Spotify Service on a shared device
+
+- read more detail on [protecting your account](https://support.spotify.com/article/protect-your-account/)
+
+You can log out of Spotify in multiple places at once by using the ‘Sign out everywhere’ function on [your account page](http://www.spotify.com/account).
+
+If other individuals have access to your Spotify account, then they can access personal data, controls and the Spotify Service available in your account.
+For example, someone might use your account on a shared device.
+
+It’s your responsibility to only allow this to happen if you’re comfortable sharing your personal data with them.
+Anyone else’s use of your Spotify account may impact your personalized recommendations.
+
+## 9. Children
+
+Note: This Policy doesn't apply to [Managed Accounts](https://www.spotify.com/legal/managed-account-plan-manager-privacy-policy/) or [Spotify Kids](https://www.spotify.com/legal/kids-privacy-policy/) except where those respective privacy notices say so.
+
+The Spotify Service (outside of Managed Accounts or Spotify Kids) that is tied to this privacy policy has a minimum age limit in each country or region (the “Age Limit”).
+
+If you’re under the Age Limit, do not create or use the standard Spotify Service.
+Instead, we recommend asking a parent or guardian to create a Managed Account for you, where available.
+If you are above the Age Limit but under the age of majority in your country (a “Minor”), you may use the Spotify Service only with the consent of your parent or legal guardian.
+
+We do not knowingly collect or use personal data from children under the applicable Age Limit outside of Managed Accounts or Spotify Kids.
+If you are a parent or guardian and become aware that your child, who is under the application Age Limit, has provided personal data to Spotify in any other context, [contact us](#_l8q1yc21jzme). If we learn that we’ve collected the personal data of a child under the applicable Age Limit, we’ll take reasonable steps to delete the personal data.
+This may require us to delete the Spotify account for that child.
+
+When using a shared device on the Spotify Service, be cautious about playing or recommending any inappropriate content to individuals to Minors.
+
+## 10. Third-Party Links
+
+The Spotify Service may include links to third-party websites, plug-ins and applications.
+Clicking on such links may allow third parties to collect or share data about you.
+Spotify does not control these third-party websites and is not responsible for their privacy practices.
+
+## 11. Privacy Request Metrics
+
+The following chart contains statistics about global requests we received from users between 1 January and 31 December 2025:
+
+| **Type of request** | **Received** | **Complied** | **Denied** | **Average response rate** |
+| --- | --- | --- | --- | --- |
+| Right to Know / Access | 1,498,726 | 1,498,724 | 2 | 3.89 days |
+| Request to Delete | 8,260,593 | 8,260,593 | 0 | 15.47 days |
+| Request to Correct* | 512 | 428 | 84 | 23.4 days |
+| Request to Opt-Out of Data Sharing for Tailored Ads | 3,379,178 | 3,379,178 | 0 | 1 day |
+
+*Adjustments in the user account within the Service made either by the user themselves or aided by customer services are not counted as correction requests (e.g., user updated their display name)
+
+## 12. Changes to this Policy
+
+We may occasionally make changes to this Policy.
+
+When we make material changes to this Policy, we’ll provide you with prominent notice as appropriate under the circumstances.
+For example, we may display a prominent notice within the Spotify Service or send you an email or device notification.
+
+## 13. How to contact us
+
+For any questions or concerns about this Policy, contact our Data Protection Officer any one of these ways:
+
+- Email us at privacy@spotify.com
+
+- write to us at: Spotify USA Inc., 150 Greenwich Street, Floor 62, New York, NY 10007, USA, Attn: Data Protection Officer
+
+Spotify USA Inc. is the data controller of personal data processed under this Policy.
+
+© Spotify USA Inc.
+
+== doc: privacy-california-notice ==
+title: **California Notice at Collection**
+--
+# **California Notice at Collection**
+
+Effective as of June 12, 2026
+
+This Notice at Collection ('**Notice**') is required by the California Consumer Privacy Act of 2018, as amended by the California Privacy Rights Act of 2020, and any implementing regulations adopted thereunder (collectively, the “CCPA”) and should be read together with our [Privacy Policy](https://www.spotify.com/legal/privacy-policy-update/).
+
+## **Contents**
+
+- [Categories of personal data collected](#_cvc8stf7cdye)
+
+- [Purpose for which the categories are collected and used](#_784953f7hcpc)
+
+- [Personal data that we process for tailored advertising](#_q4q56n9nuo6d)
+
+- [Data retention](#_6t2mnzmqddfs)
+
+- [Changes to this Notice](#_ssykd5ahhtcm)
+
+- [Contact us](#_q5zx2hjfh6b3)
+
+## **Categories of personal data collected**
+
+The CCPA requires that we use certain category names to describe the data types we process and describe in our [Privacy Policy](https://www.spotify.com/legal/privacy-policy-update/). The table below shows the categories of personal data we collect using the CCPA’s required category names as well as the corresponding data type described in our Privacy Policy.
+Please refer to [Section 3 of our Privacy Policy](https://www.spotify.com/legal/privacy-policy-update/#3-personal-data-we-collect-about-you) for additional details on what data type is collected and the manner in which they are collected.
+
+| **Categories names under CCPA** | **Data type described in our Privacy Policy** |
+| --- | --- |
+| Identifiers (such as your profile name, email address, device identifier or IP address) | User Data Usage Data Survey and Research Data |
+| Characteristics of protected classifications under California or federal law (such as your age and gender) | User Data |
+| Internet or other electronic network activity information (such as information from cookies and your interactions with the Spotify Service) | Usage Data |
+| Geolocation data (such as the street address you provide to us in your account settings and/or your non-precise location as derived from your IP address; as well as precise location information from your device if you have opted into sharing that information with Spotify) | Usage Data Street Address Data Precise Location Data |
+| Commercial information (such as your payment and purchase information) | Payment and Purchase Data |
+| Inferences (meaning your interest and preferences based on your usage of the Spotify Service and data obtained from our advertising partners) | Usage Data |
+| Other information you share | Survey and Research Data |
+
+Please note that Spotify processes limited sensitive personal data only for purposes permitted under the CCPA, and therefore does not offer a Right to Limit.
+
+# 
+
+## **Purpose for which personal data is collected and used**
+
+We use the personal data we collect from you:
+
+- To provide the Spotify Service;
+
+- To diagnose, troubleshoot, and fix issues with the Spotify Service;
+
+- To evaluate and develop new features, technologies, and improvements to the Spotify Service;
+
+- For marketing or advertising;
+
+- To comply with a legal obligation that we are subject to;
+
+- To comply with a request from law enforcement, courts, or other competent authorities.
+
+- To fulfill contractual obligations with third parties;
+
+- To take appropriate action with reports of intellectual property infringement and inappropriate content;
+
+- To establish, exercise, or defend legal claims;
+
+- To conduct business planning, reporting, and forecasting;
+
+- To process your payment;
+
+- To keep the Spotify Service secure and to detect and prevent fraud;
+
+- To conduct research and surveys;
+
+Please see [Section 4 of our Privacy Policy](https://www.spotify.com/legal/privacy-policy-update/#4-our-purpose-for-using-your-personal-data) for a breakdown of the purpose for which each data type is used.
+
+## **Personal data that we process for tailored advertising**
+
+Tailored advertising (also known as cross-context behavioral advertising) is when we use information about your use of the Spotify Service and other websites and mobile apps to tailor ads to be more relevant to you.
+This may be considered a “sell or share” under the CCPA.
+
+The below categories of personal data are disclosed to advertising and marketing partners for tailored advertising purposes:
+
+- Identifiers (such as your name, profile name, email address, device identifier or IP address)
+
+- Commercial information (such as your payment currency)
+
+- Internet and electronic network activity information (such as information from cookies and your interactions with Spotify)
+
+- Characteristics of protected classifications under California or U.S. law (i.e., your age and gender)
+
+- Geolocation data (i.e.,your non-precise location as derived from your IP address). We don’t disclose precise location information with advertising or marketing partners.
+
+You have the right to opt out of tailored advertising:
+
+- You can control tailored advertising in your account [Privacy Settings](https://www.spotify.com/account/privacy/) under ‘Tailored Ads’.
+
+- If you do not have an account or are not logged in, you can also opt-out by clicking the '[Your Privacy Choices](https://www.spotify.com/us/legal/privacy-policy/#optanon-toggle-info-display)' link at the footer of our website.
+
+- You can also control tailored advertising for some podcasts using the link in the episode’s show description. This applies where the content provider inserts advertising into the podcast to fund it. The hosting provider, which might not be Spotify, manages these controls for the podcast.
+
+- You can also visit our services via a browser with a recognized opt-out preference signal enabled, such as the Global Privacy Control (GPC). If you use a preference signal you may need to renew your preferences if you visit the Spotify Service with another device or browser, or if you clear your cookies.
+
+Note that we do not serve tailored advertising to consumers under the age of 18 and therefore do not ‘sell or share’ their personal data.
+
+## **Data retention**
+
+We retain personal information only as long as necessary to provide you with the Spotify Service and for Spotify’s legitimate and essential business purposes.
+Please see [Section 6 of our Privacy Policy](https://www.spotify.com/legal/privacy-policy-update/#6-data-retention), which describes categories of our retention periods and the criteria we use to determine them.
+
+## **Changes to this notice**
+
+We may occasionally make changes to this Notice.
+
+When we make material changes to this Notice, we’ll provide you with prominent notice as appropriate under the circumstances.
+For example, we may display a prominent notice within the Spotify Service or send you an email or device notification.
+
+## **How to contact us**
+
+For any questions or concerns about this Notice, contact our Data Protection Officer any one of these ways:
+
+- email [privacy@spotify.com](mailto:privacy@spotify.com)
+
+- write to us at: Spotify USA Inc., 150 Greenwich Street, Floor 62, New York, NY 10007, USA
+
+Spotify USA Inc. is the data controller of personal data processed under this Notice.
+
+© Spotify USA Inc.
+
+== doc: tos ==
+title: [Spotify Terms of Use](#spotify-terms-of-use)
+--
+# [Spotify Terms of Use](#spotify-terms-of-use)
+
+Last Updated: September 4, 2026
+
+1. [Introduction](#1-introduction)
+
+2. [The Spotify Service](#2-the-spotify-service-provided-by-us)
+
+3. [Your Use of the Spotify Service](#3-your-use-of-the-spotify-service)
+
+4. [Content and Intellectual Property Rights](#4-content-and-intellectual-property-rights)
+
+5. [Customer Support, Information, Questions, and Complaints](#5-customer-support-information-questions-and-complaints)
+
+6. [Problems and Disputes](#6-problems-and-disputes)
+
+7. [About These Terms](#7-about-these-terms)
+
+## [#1-introduction](#1-introduction)**1. Introduction**
+
+Please read these Terms of Use ("**Terms**") carefully as they govern your use of (which includes access to) Spotify's personalized services for streaming music and other content, including all of our websites and software applications that incorporate or link to these Terms (collectively, the "**Spotify Service**") and any music, videos, podcasts, audiobooks, or other material that is made available through the Spotify Service ("**Content**").
+
+Use of the Spotify Service is subject to additional terms and conditions presented by Spotify, all of which are made part of these Terms by this reference (collectively, the "**Agreements**"). Please refer to Section 7 below for information about those additional terms and how we may change these Terms or the additional terms incorporated by reference.
+To learn more about how Spotify collects, uses, shares and protects your personal data, please see the [Spotify Privacy Policy](https://www.spotify.com/legal/privacy-policy/).
+
+By signing up for, or otherwise using, the Spotify Service, you agree to these Terms.
+If you do not agree to these Terms, then you must not use the Spotify Service or access any Content.
+
+THESE TERMS CONTAIN A MANDATORY ARBITRATION PROVISION THAT, AS FURTHER SET FORTH IN SECTION 6 BELOW, REQUIRES THE USE OF ARBITRATION ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR ANY OTHER COURT PROCEEDINGS, OR CLASS ACTIONS OF ANY KIND.
+IN ARBITRATION THERE IS LESS DISCOVERY AND APPELLATE REVIEW THAN IN COURT.
+
+### [#service-provider](#service-provider)**Service provider**
+
+These Terms are between you and Spotify USA Inc., 4 World Trade Center, 150 Greenwich Street, 62nd Floor, New York, NY, 10007.
+
+### [#age-and-eligibility-requirements](#age-and-eligibility-requirements)**Age and eligibility requirements**
+
+BY USING THE SPOTIFY SERVICE, YOU AFFIRM THAT YOU ARE 18 YEARS OR OLDER TO ENTER INTO THESE TERMS, OR, IF YOU ARE NOT, THAT YOU ARE 13 YEARS OR OLDER AND HAVE OBTAINED PARENTAL OR GUARDIAN CONSENT TO ENTER INTO THESE TERMS.
+Additionally, in order to use the Spotify Service and access any Content, you represent that: you reside in the United States, and any registration and account information that you submit to Spotify is true, accurate, and complete, and you agree to keep it that way at all times.
+If you do not meet the minimum age requirements then you must not register as a user.
+In certain markets, Spotify may offer primary account holders the opportunity to allow access to a kids experience as part of a family subscription.
+By enabling such access, the primary account holder confirms they are the legal guardian of any user accessing the experience and that they give permission for the younger user to use Spotify.
+
+## [#2-the-spotify-service-provided-by-us](#2-the-spotify-service-provided-by-us)**2. The Spotify Service Provided by Us**
+
+### [#spotify-service-options](#spotify-service-options)**Spotify Service options**
+
+We provide numerous Spotify Service options.
+Certain Spotify Service options are provided free of charge, while other options require payment before they can be accessed ("**Paid Subscriptions**"). We may also offer special promotional plans, memberships, or services, including offerings of third-party products and services.
+We are not responsible for the products and services provided by such third parties.
+
+### [#trials](#trials)**Trials**
+
+From time to time, we or others on our behalf may offer trials of Paid Subscriptions for a specified period without payment or at a reduced rate ("**Trial**"). By using a Spotify Service via a Trial, you agree to the [Spotify Paid Subscription Terms](https://www.spotify.com/us/legal/paid-subscription-terms/).
+
+### [#third-party-applications-devices-and-open-source-software](#third-party-applications-devices-and-open-source-software)**Third-party applications, devices and open source software**
+
+The Spotify Service may be integrated with, or may otherwise interact with, third-party applications, websites, and services ("**Third-Party Applications**") and third-party personal computers, mobile handsets, tablets, wearable devices, speakers, and other devices ("**Devices**"). Your use of such Third-Party Applications and Devices may be subject to additional terms, conditions, and policies provided to you by the applicable third party.
+Spotify does not guarantee that Third-Party Applications and Devices will be compatible with the Spotify Service.
+
+### [#service-limitations-and-modifications](#service-limitations-and-modifications)**Service limitations and modifications**
+
+We use reasonable efforts to keep the Spotify Service operational and to provide you with a personalized, immersive audio experience.
+However, Spotify reserves the right to change our Spotify Service offerings and their availability from time to time, without notice or liability to you.
+For example:
+
+- The Spotify Service may experience temporary interruptions due to technical difficulties, maintenance or testing, or updates, including those required to reflect changes in relevant laws and regulatory requirements.
+
+- We aim to evolve and improve the Spotify Service constantly, and we may modify, suspend, or stop (permanently or temporarily) providing all or part of the Spotify Service (including particular functions, features, subscription plans, and promotional offerings).
+
+- Our dynamic content offering is constantly evolving and adapting to the needs of the Spotify community. Spotify has no obligation to provide any specific content through the Spotify Service, and Spotify or the applicable owners may remove access to particular songs, videos, podcasts, audiobooks and other Content without notice.
+
+Your right to terminate these Terms if you no longer want to use the Spotify Service is set forth in Section 6 below.
+
+If you have prepaid fees directly to Spotify for a Paid Subscription that Spotify permanently discontinues prior to the end of your Prepaid Period (as that term is defined in the "Payments and cancellations" section below), Spotify will refund you the prorated portion of the prepaid fees for the Pre-Paid Period after such discontinuation.
+Your account and billing information must be up to date in order for us to refund you.
+
+Spotify has no liability to you, nor any obligation to provide a refund to you, in connection with internet or other Spotify Service outages or failures that are caused by the actions of government authorities, other third parties, or events beyond our control.
+
+## [#3-your-use-of-the-spotify-service](#3-your-use-of-the-spotify-service)**3. Your Use of the Spotify Service**
+
+### [#creating-a-spotify-account](#creating-a-spotify-account)**Creating a Spotify account**
+
+You may need to create a Spotify account to use all or part of the Spotify Service, and this account must be in your country of residence.
+Your username and password are for your personal use only and should be kept confidential.
+You understand that you are responsible for all use (including any unauthorized use) of your username and password.
+Notify our [Customer Service](https://support.spotify.com/us/contact-spotify-support/?_ga=2.242801345.2113527512.1615794512-1876599584.1615794512) team immediately if your username or password is lost or stolen, or if you believe there has been unauthorized access to your account.
+
+Spotify may reclaim, or require you to change, your username for any reason.
+
+### [#your-rights-to-use-the-spotify-service](#your-rights-to-use-the-spotify-service)**Your rights to use the Spotify Service**
+
+**Access to the Spotify Service**
+
+Subject to your compliance with these Terms (including any other applicable terms and conditions), we grant to you limited, non-exclusive, revocable permission to make personal, non-commercial use of the Spotify Service and the Content (collectively, "**Access**"). You must only Access the version of the Spotify Service offered in your country of residence.
+This Access shall remain in effect unless and until terminated by you or Spotify.
+You agree that you will not redistribute, sell or transfer the Spotify Service or the Content.
+
+The Spotify software applications and the Content are licensed, not sold or transferred to you, and Spotify and its licensors retain ownership of all copies of the Spotify software applications and Content even after installation on your Devices.
+
+**Spotify's proprietary rights**
+
+The Spotify Service and the Content are the property of Spotify or Spotify's licensors.
+All Spotify trademarks, service marks, trade names, logos, domain names, and any other features of the Spotify brand ("**Spotify Brand Features**") are the sole property of Spotify or its licensors.
+These Terms do not grant you any rights to use any Spotify Brand Features whether for commercial or non-commercial use.
+
+You agree to abide by the [Spotify User Guidelines](https://www.spotify.com/legal/user-guidelines/) and the [Platform Rules](https://www.spotify.com/us/safetyandprivacy/platform-rules) and not to use the Spotify Service, the Content, or any part thereof in any manner not expressly permitted by the Agreements.
+
+### [#payments-and-cancellation](#payments-and-cancellation)**Payments and cancellation**
+
+**Paid Subscriptions**
+
+You may purchase a Paid Subscription directly from Spotify or through a third party either by:
+
+- paying a subscription fee plus applicable taxes in advance on a monthly basis or some other recurring interval disclosed to you prior to your purchase; or
+
+- prepayment giving you access to the Spotify Service for a specific time period ("**Prepaid Period**").
+
+Tax rates are calculated based on the information you provide and the applicable rate at the time of your monthly charge.
+
+If you purchase access to a Paid Subscription through a third party, separate terms and conditions with such third party may apply to your use of the Spotify Service in addition to these Terms.
+Please contact the third party regarding any refunds or to manage your subscription.
+If you purchase a Paid Subscription using a code, gift card, pre-paid offer, or other offer provided or sold by or on behalf of Spotify for access to a Paid Subscription ("**Codes**"), you must agree to the Spotify [Card Terms](https://www.spotify.com/legal/gift-card/).
+
+If you purchase Audiobook Content outside of your Paid Subscription, your purchase will be governed by the [Audiobook Purchase Terms and Conditions](https://www.spotify.com/us/legal/audiobook-purchase-terms/).
+
+**Price and tax changes**
+
+Spotify may from time to time make changes to Paid Subscriptions, including recurring subscription fees, the Prepaid Period (for periods not yet paid), or Codes, and will communicate any price changes to you in advance.
+Price changes will take effect at the start of the next subscription period following the date of the price change and, by continuing to use the Spotify Service after the price change takes effect, you will have accepted the new price.
+If you do not agree to a price change, you can reject the change by unsubscribing from the applicable Paid Subscription prior to the price change going into effect.
+
+Tax rates are based on the rates applicable at the time of your monthly charge.
+These amounts can change over time with local tax requirements in your country, state, territory, county, or city.
+Any change in tax rate will be automatically applied based on the account information you provide.
+
+The price of a Paid Subscription or Trial is specific to the version of the Spotify Service offered in your country of residence and you agree not to engage in any means to Access the Paid Subscription or Trial without paying the applicable price or to frustrate Spotify's legitimate attempts to collect payment for such Access.
+
+**Billing and cancellation**
+
+Unless otherwise indicated (for example, if you have signed up for a Prepaid Period), Paid Subscriptions continue indefinitely until cancelled.
+You will be billed on a recurring basis on the first day of each billing period and you will pay and you authorise us (or the applicable third party, if you sign up through a third party) to charge your payment method the then-current subscription fee.
+
+You may cancel your Paid Subscription at any time by logging into your Spotify account and following the prompts on the Account page or by clicking [here](https://support.spotify.com/article/cancel-premium/?_gl=1*2y9g6z*_gcl_au*MTkyNDM5MjI3My4xNzAxNzEwMzMz) and following the instructions.
+Unless otherwise indicated, cancellation will take effect from the end of the billing period in which you cancel and you will be downgraded to the free version of the Spotify Service.
+Unless otherwise required by law, we do not provide refunds or credits for any partial subscription periods, except as expressly stated in these Terms.
+
+If you have purchased a Paid Subscription using a Code, your subscription will automatically terminate at the end of the period stated with your Code, or when there is an insufficient prepaid balance to pay for the Spotify Service.
+
+In addition to, and notwithstanding, any other rights we may have under these Terms, we reserve the right to terminate a Paid Subscription at any time, on no less than 14 days' notice to you.
+Unless we inform you otherwise, we will allow you to retain access to the Paid Subscription for the remainder of the then-current billing period, after which we will downgrade your account to the free version of the Spotify Service.
+
+### [#user-guidelines](#user-guidelines)**User guidelines**
+
+We've established guidelines for using the Spotify Service, to make sure the Spotify Service stays enjoyable for everyone ("**Spotify User Guidelines**"). In using the Spotify Service, you must comply with the [Spotify User Guidelines](http://spotify.com/legal/user-guidelines) and the [Platform Rules](https://www.spotify.com/us/safetyandprivacy/platform-rules), as well as all applicable laws, rules, and regulations, and respect the intellectual property, privacy, and other rights of third parties.
+
+### [#brand-accounts](#brand-accounts)**Brand accounts**
+
+If you establish a Spotify account on behalf of a company, organization, entity, or brand ( "**Brand**," and such account a "**Brand Account**"), the terms "you" and "your," as used throughout these Terms (including other Spotify terms and conditions incorporated by reference herein), apply to both you and the Brand.
+
+If you create a Brand Account, you represent and warrant that you are authorized to grant all permissions and licenses provided in these Terms (including any other applicable Spotify terms and conditions) and to bind the Brand to these Terms.
+
+A Brand may follow users and create and share playlists, provided that the Brand does not take any action that implies an endorsement or commercial relationship between the Brand and the followed user, artist, songwriter, or any other person, unless the Brand has independently obtained the rights to imply such an endorsement.
+In addition, Brands must be transparent to our users about disclosing any endorsements or consideration provided to artists, songwriters, users, or any other party and must comply with all applicable laws, regulations, and codes of practice when engaging in the foregoing practices.
+
+### [#export-control-and-sanctions](#export-control-and-sanctions)**Export control and sanctions**
+
+You represent and warrant that you are (1) not located in, organized under the laws of, or ordinarily resident in any country or territory subject to territorial sanctions (collectively "**Sanctioned Country**"), nor are you owned or acting on behalf of a government subject to asset-blocking sanctions or any person or entity organized, located or ordinarily resident in a Sanctioned Country; and (2) not a person identified on, or more than 50% owned or controlled, directly or indirectly, by or acting on behalf or at the direction of any entity identified on, E.U., U.K., or U.S., or other applicable government restricted party lists, such as the consolidated list of persons, groups and entities subject to EU financial sanctions, or the UK Consolidated List, or Specifically Designated Nationals list maintained by the US government.
+
+Spotify's products may be subject to export control and economic sanctions laws of the European Union, the United Kingdom, the United States, including but not limited to Regulation 2021/821 as amended (EU Dual-Use Regulation), the UK Export Control Act 2002 and the UK Export Control Order 2008, the Export Administration Regulations maintained by the U.S. Department of Commerce, trade and economic sanctions maintained by the Treasury Department's Office of Foreign Assets Control and the International Traffic in Arms Regulations maintained by the Department of State, (collectively, "**Trade Control Laws**").
+
+You agree to comply with all applicable Trade Control Laws in your use of Spotify's products or services.
+Specifically, you agree not to – directly or indirectly – use, sell, export, reexport, transfer, divert, release, or otherwise dispose of any products, software, or technology (including products derived from or based on such technology) received from Spotify under these Terms to any destination, entity, or person or for any end-use prohibited by the Trade Control Laws.
+Spotify shall not be required to act in any way that is prohibited under applicable Trade Control Laws, and it shall be in the sole discretion of Spotify to refrain from being directly or indirectly involved in the provision of products or services that may be prohibited under applicable Trade Control Laws.
+
+## [#4-content-and-intellectual-property-rights](#4-content-and-intellectual-property-rights)**4. Content and Intellectual Property Rights**
+
+### [#user-content](#user-content)**User Content**
+
+**The content you post on the Spotify Service**
+
+Spotify users may post, upload, or otherwise contribute content to the Spotify Service ("**User Content**"). For the avoidance of doubt, User Content includes all information, materials, messages or other communications, and any other content that is added, created, uploaded, submitted, distributed, or posted to or through the Spotify Service by users.
+For more information on User Content or other third-party content and its moderation, see our [Platform Rules](https://support.spotify.com/article/platform-rules/), information about [Content Actions](https://support.spotify.com/article/content-actions/), our [Safety & Privacy Center](https://www.spotify.com/us/safetyandprivacy) and our [Intellectual Property Policy](https://www.spotify.com/legal/copyright-policy/).
+
+You are solely responsible for all User Content that you post.
+
+You promise that, with respect to any User Content you post on Spotify, (1) you own or have the right to post such User Content; and (2) such User Content, or its use by Spotify pursuant to the license granted below, does not: (i) violate these Terms, including the Spotify User Guidelines, applicable law, or the intellectual property or other rights of any third party; or (ii) imply any affiliation with or endorsement of you or your User Content by Spotify or any artist, band, label, or other individual or entity without the prior express written consent from Spotify or such individual or entity.
+
+We may provide you with the ability to post or share User Content in different ways on the Spotify Service, including by sending messages or communications to other Spotify users.
+In posting or sharing User Content or other information on the Spotify Service, please keep in mind that, depending on the method of posting or sharing, content and other information may be privately transmitted to one or more users or it may be publicly accessible, and may be used and re-shared by others on the Spotify Service and across the web, so please use caution in posting or sharing on the Spotify Service, and be mindful of your account settings.
+Spotify is not responsible for what you or others post or share on the Spotify Service.
+
+**Monitoring user content**
+
+Spotify may, but has no obligation to, monitor or review User Content (whether publicly posted or privately shared). Spotify reserves the right to remove or disable access to any User Content for any or no reason.
+Spotify may take these actions without prior notification to you.
+
+### [#licenses-that-you-grant-to-us](#licenses-that-you-grant-to-us)**Licenses that you grant to us**
+
+**User Content**
+
+You retain ownership of your User Content when you post it to the Spotify Service.
+However, in order for us to make your User Content available on the Spotify Service and to provide you with certain features and functions, we do need a limited license from you to that User Content.
+Accordingly, you hereby grant to Spotify a non-exclusive, transferable, sublicensable, royalty-free, fully paid, irrevocable, worldwide license to reproduce, make available, perform and display, translate, modify, create derivative works from, distribute, and otherwise use any such User Content through any medium, whether alone or in combination with other Content or materials, in any manner and by any means, method or technology, whether now known or hereafter created, in connection with the Spotify Service.
+Where applicable and to the extent permitted under applicable law, you also agree to waive, and not to enforce, any "moral rights" or equivalent rights, such as your right to be identified as the author of any User Content, including Feedback, and your right to object to derogatory treatment of such User Content.
+
+**Feedback**
+
+If you provide ideas, suggestions, or other feedback in connection with your use of the Spotify Service or any Content ("**Feedback**"), such Feedback is not confidential and may be used by Spotify without restriction and without payment to you.
+Feedback is considered a type of User Content under these Terms.
+
+**Your Device**
+
+You also grant to us the right (1) to allow the Spotify Service to use the processor, bandwidth, and storage hardware on your Device in order to facilitate the operation of the Spotify Service, and (2) to provide advertising and other information to you, and (3) to allow our business partners to do the same.
+
+**Content experience**
+
+At Spotify, we aim to create great and unique experiences for each user.
+In [Understanding recommendations on Spotify](https://www.spotify.com/safetyandprivacy/understanding-recommendations), you can learn more about how our recommendation systems work, including how and why certain content is displayed to you.
+
+In any part of the Spotify Service, the Content that you access, including its selection and placement, may be influenced by commercial considerations, including Spotify's agreements with third parties.
+
+Some Content licensed by, provided to, created by, or otherwise made available by Spotify (e.g., podcasts or shows) may incorporate advertising or other promotional messages.
+
+**Infringement claims**
+
+Spotify respects the rights of intellectual property owners.
+If you believe that any Content infringes your copyright, trademark or other intellectual property rights, please see the [Spotify Intellectual Property Policy.](https://www.spotify.com/us/legal/intellectual-property-policy/)
+
+## [#5-customer-support-information-questions-and-complaints](#5-customer-support-information-questions-and-complaints)**5. Customer Support, Information, Questions, and Complaints**
+
+### [#spotify-support-community](#spotify-support-community)**Spotify support community**
+
+[Spotify Community](https://community.spotify.com/) is a place for discussions and exchange of information, tips, and other materials related to the Spotify Service.
+By using Spotify Community, you agree to the [Community Terms](https://www.spotify.com/us/legal/support-community-end-user-agreement/).
+
+### [#customer-support-information-questions-and-complaints](#customer-support-information-questions-and-complaints)**Customer support, information, questions, and complaints**
+
+For customer support with account- and payment-related questions ("**Customer Support Queries**"), please use Customer Support resources listed on the [About Us](https://www.spotify.com/us/about-us/contact/) section of our website.
+
+If you have any questions concerning the Spotify Service or these Terms (including any additional Spotify terms and conditions incorporated herein), please contact Spotify Customer Service by visiting the About Us section of our website.
+You may also contact us at the mailing address set forth in the "Service Provider" section at the start of these Terms.
+
+In addition, under California Civil Code Section 1789.3, you may contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 N. Market Blvd., Suite N 112, Sacramento, California 95834, or by telephone at 1-800-952-5210 in order to resolve a complaint regarding the Spotify Service or to receive further information regarding use of the Spotify Service.
+
+## [#6-problems-and-disputes](#6-problems-and-disputes)**6. Problems and Disputes**
+
+### [#suspending-and-terminating-the-spotify-service](#suspending-and-terminating-the-spotify-service)**Suspending and terminating the Spotify Service**
+
+These Terms will continue to apply to you until terminated by either you or Spotify.
+Spotify may terminate these Terms (including any additional terms and conditions incorporated herein) or suspend your access to the Spotify Service at any time if we believe you have breached any of these Terms, if we stop providing the Spotify Service or any material component thereof, or as we believe necessary to comply with applicable law.
+If you or Spotify terminate these Terms, or if Spotify suspends your access to the Spotify Service, you agree that Spotify shall have no liability or responsibility to you, and (except as expressly provided in these Terms) Spotify will not refund any amounts that you have already paid.
+You may terminate these Terms at any time, in which case you may not continue accessing or using the Spotify Service.
+To learn how to terminate your Spotify account, please use the Customer Support resources on our [About Us](https://www.spotify.com/us/about-us/contact/) page.
+
+The following sections shall survive termination: Sections 2 (The Spotify Service), 3 (Your Use of the Spotify Service) (except as set forth therein), 4 (Content and Intellectual Property Rights), 6 (Problems and Disputes), 7 (About These Terms), as well as any other sections of these Terms that, either explicitly or by their nature, must remain in effect even after termination of these Terms.
+
+### [#warranty-disclaimers](#warranty-disclaimers)**Warranty disclaimers**
+
+Some jurisdictions do not allow the exclusion of implied warranties or limitations on applicable statutory rights of a consumer, so the exclusion and limitations in this section may not apply to you.
+
+THE SPOTIFY SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT ANY WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.
+FURTHER, SPOTIFY AND ALL OWNERS OF THE CONTENT DISCLAIM ANY EXPRESS, IMPLIED, AND STATUTORY WARRANTIES REGARDING THE CONTENT, INCLUDING WARRANTIES OF SATISFACTORY QUALITY, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+NEITHER SPOTIFY NOR ANY OWNER OF CONTENT WARRANTS THAT THE SPOTIFY SERVICE OR CONTENT IS FREE OF MALWARE OR OTHER HARMFUL COMPONENTS.
+IN ADDITION, SPOTIFY MAKES NO REPRESENTATION REGARDING, NOR DOES IT WARRANT OR ASSUME ANY RESPONSIBILITY FOR, ANY THIRD-PARTY APPLICATIONS (OR THE CONTENT THEREOF), USER CONTENT, DEVICES OR ANY PRODUCT OR SERVICE ADVERTISED, PROMOTED OR OFFERED BY A THIRD PARTY ON OR THROUGH THE SPOTIFY SERVICE OR ANY HYPERLINKED WEBSITE, AND SPOTIFY IS NOT RESPONSIBLE FOR ANY TRANSACTIONS BETWEEN YOU AND ANY THIRD-PARTY PROVIDERS OF THE FOREGOING.
+NO ADVICE OR INFORMATION WHETHER ORAL OR IN WRITING OBTAINED BY YOU FROM SPOTIFY SHALL CREATE ANY WARRANTY ON BEHALF OF SPOTIFY.
+WHILE USING THE SPOTIFY SERVICE, YOU MAY HAVE ACCESS TO EXPLICIT CONTENT FILTERING FEATURES, BUT USE OF THESE FEATURES MAY STILL RESULT IN SOME EXPLICIT CONTENT BEING SERVED AND YOU SHOULD NOT RELY ON SUCH FEATURES TO FILTER ALL EXPLICIT CONTENT.
+THIS SECTION APPLIES TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW.
+
+### [#limitation-of-liability-and-time-for-filing-a-claim](#limitation-of-liability-and-time-for-filing-a-claim)**Limitation of liability and time for filing a claim**
+
+YOU AGREE THAT YOUR SOLE AND EXCLUSIVE REMEDY FOR ANY PROBLEMS OR DISSATISFACTION WITH THE SPOTIFY SERVICE IS TO UNINSTALL ANY SPOTIFY SOFTWARE AND TO STOP USING THE SPOTIFY SERVICE.
+YOU AGREE THAT SPOTIFY HAS NO OBLIGATION OR LIABILITY ARISING FROM OR RELATED TO THIRD-PARTY APPLICATIONS OR THE CONTENT THEREOF MADE AVAILABLE THROUGH OR IN CONNECTION WITH THE SPOTIFY SERVICE, AND WHILE YOUR RELATIONSHIP WITH SUCH THIRD-PARTY APPLICATIONS MAY BE GOVERNED BY SEPARATE AGREEMENTS WITH SUCH THIRD PARTIES, YOUR SOLE AND EXCLUSIVE REMEDY, AS WITH RESPECT TO SPOTIFY, FOR ANY PROBLEMS OR DISSATISFACTION WITH ANY THIRD-PARTY APPLICATIONS OR THE CONTENT THEREOF, IS TO UNINSTALL OR STOP USING SUCH THIRD-PARTY APPLICATIONS.
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL SPOTIFY, ITS OFFICERS, SHAREHOLDERS, EMPLOYEES, AGENTS, DIRECTORS, SUBSIDIARIES, AFFILIATES, SUCCESSORS, ASSIGNS, SUPPLIERS, OR LICENSORS BE LIABLE FOR (1) ANY INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, EXEMPLARY, OR CONSEQUENTIAL DAMAGES; (2) ANY LOSS OF USE, DATA, BUSINESS, OR PROFITS (WHETHER DIRECT OR INDIRECT), IN ALL CASES ARISING OUT OF THE USE OF OR INABILITY TO USE THE SPOTIFY SERVICE, DEVICES, THIRD-PARTY APPLICATIONS, OR THIRD-PARTY APPLICATION CONTENT, REGARDLESS OF LEGAL THEORY, WITHOUT REGARD TO WHETHER SPOTIFY HAS BEEN WARNED OF THE POSSIBILITY OF THOSE DAMAGES, AND EVEN IF A REMEDY FAILS OF ITS ESSENTIAL PURPOSE; OR (3) AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SPOTIFY SERVICE, THIRD-PARTY APPLICATIONS, OR THIRD-PARTY APPLICATION CONTENT MORE THAN THE GREATER OF (A) THE AMOUNTS PAID BY YOU TO SPOTIFY DURING THE TWELVE MONTHS PRIOR TO THE FIRST CLAIM; OR (B) $30.00.
+
+For clarification, these Terms do not limit Spotify's liability for fraud, fraudulent misrepresentation, death or personal injury to the extent that applicable law would prohibit such a limitation.
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, ANY CLAIM ARISING UNDER THESE TERMS MUST BE COMMENCED (BY FILING A DEMAND OR FILING AN INDIVIDUAL ACTION AS SPECIFIED UNDER THE ARBITRATION AGREEMENT BELOW) WITHIN ONE (1) YEAR AFTER THE DATE THE PARTY ASSERTING THE CLAIM FIRST KNOWS OR REASONABLY SHOULD KNOW OF THE ACT, OMISSION, OR DEFAULT GIVING RISE TO THE CLAIM; AND THERE SHALL BE NO RIGHT TO ANY REMEDY FOR ANY CLAIM NOT ASSERTED WITHIN THAT TIME PERIOD.
+
+### [#third-party-rights](#third-party-rights)**Third-party rights**
+
+You acknowledge and agree that the owners of the Content and certain distributors (such as app store providers) are intended beneficiaries of these Terms and have the right to enforce these Terms directly against you.
+Other than as set out in this section, (1) these Terms are not intended to grant rights to anyone except you and Spotify; and (2) in no event shall these Terms create any third-party beneficiary rights.
+
+If you have downloaded any of our mobile software applications (each, an "**App**") from the Apple Inc. ("**Apple**") App Store or if you are using the App on an iOS device, you acknowledge that you have read, understood, and agree to the following notice regarding Apple.
+These Terms are between you and Spotify only, not with Apple, and Apple is not responsible for the Spotify Service and the content thereof.
+Apple has no obligation whatsoever to furnish any maintenance and support services with respect to the Spotify Service.
+In the event of any failure of the Spotify Service to conform to any applicable warranty, you may notify Apple and Apple will refund the applicable purchase price for the App to you; and, to the maximum extent permitted by applicable law, Apple has no other warranty obligation whatsoever with respect to the Spotify Service.
+Apple is not responsible for addressing any claims by you or any third party relating to the Spotify Service or your possession or use of the Spotify Service, including: (1) product liability claims; (2) any claim that the Spotify Service fails to conform to any applicable legal or regulatory requirement; (3) claims arising under consumer protection or similar legislation; and (4) claims with respect to intellectual property infringement.
+Apple is not responsible for the investigation, defense, settlement, and discharge of any third-party claim that the Spotify Service or your possession and use of the App infringe that third party's intellectual property rights.
+You agree to comply with any applicable third-party terms, when using the Spotify Service.
+Apple, and Apple's subsidiaries, are third-party beneficiaries of these Terms, and upon your acceptance of these Terms, Apple will have the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third-party beneficiary of these Terms.
+
+### [#indemnification](#indemnification)**Indemnification**
+
+You agree to indemnify and hold Spotify harmless from and against all damages, losses, and expenses of any kind (including reasonable attorneys' fees and costs) arising out of or related to: (1) your breach of any of these Terms (including any additional Spotify terms and conditions incorporated herein); (2) any User Content you post or otherwise contribute; (3) any activity in which you engage on or through the Spotify Service; and (4) your violation of any law or the rights of a third party.
+
+### [#governing-law-jurisdiction-class-action-waiver-and-jury-trial-waiver](#governing-law-jurisdiction-class-action-waiver-and-jury-trial-waiver)**Governing law, jurisdiction, class action waiver, and jury trial waiver**
+
+To the fullest extent permitted by applicable law, these Terms and any dispute, claim, and/or controversy that in any way relates to or arises in connection with these Terms or your relationship with Spotify as a user of the Spotify Service ("**Dispute**") are governed by and shall be construed in accordance with the laws of the state of New York, except to the extent preempted by or inconsistent with federal law.
+Further, to the fullest extent permitted by applicable law, you and Spotify agree to the exclusive jurisdiction of the federal or state courts located in New York, New York, to resolve any Dispute that is not subject to mandatory arbitration under the Arbitration Agreement below (including, but not limited to, any Dispute involving the applicability and enforceability of the Arbitration Agreement), and waive any jurisdictional, venue, or inconvenient forum objections to such courts.
+
+To the fullest extent permitted by applicable law, you and Spotify agree that each party may bring claims (whether in court or in arbitration) against the other only in an individual capacity.
+Neither party may participate as a plaintiff, claimant, or class member in any class, collective, consolidated, private attorney general, or representative proceeding (whether in court or arbitration). Notwithstanding the foregoing, you or Spotify may participate in a class-wide, collective, or representative settlement of claims.
+
+To the fullest extent permitted by applicable law, the parties agree to waive any right to a jury trial.
+
+### [#arbitration-agreement](#arbitration-agreement)**ARBITRATION AGREEMENT**
+
+This Arbitration Agreement section sets forth the terms and conditions pursuant to which Disputes between you and Spotify will be resolved through individual arbitration ("**Arbitration Agreement**").
+
+#### [#dispute-resolution-and-arbitration](#dispute-resolution-and-arbitration)**Dispute resolution and arbitration**
+
+Subject to the exceptions set forth in the "Exceptions to arbitration" section below, you and Spotify agree that any Dispute between you and Spotify (whether based in contract, tort, statute, fraud, misrepresentation, or any other legal theory, whether the claims arose before the existence of this or any prior Arbitration Agreement, and whether the claims arise after the termination of these Terms) will be determined by binding individual (not class) arbitration.
+The arbitrator has the authority to rule on all issues except that a court has exclusive authority to: (1) decide arbitrability, as well as scope, validity, and enforceability of this Arbitration Agreement, including, but not limited to, any Dispute over the applicable version of the Arbitration Agreement; (2) decide whether you and Spotify have complied with the pre-arbitration filing requirements (including the requirements described in the "Pre-arbitration notice of dispute and informal resolution period" section below); (3) enforce the prohibition on class or representative actions; (4) enforce the provisions regarding mass arbitrations; and (5) enjoin an arbitration from proceeding if it does not comply with this Arbitration Agreement.
+THERE IS NO JUDGE OR JURY IN ARBITRATION, AND COURT REVIEW OF AN ARBITRATION AWARD IS LIMITED.
+The arbitrator can award the same damages and relief as a court (including attorneys' fees and costs where allowable under applicable law), except that (as discussed below) the arbitrator may not award any relief, including declaratory or injunctive relief, benefiting anyone but the parties to the arbitration.
+This arbitration provision will survive termination of these Terms.
+
+#### [#exceptions-to-arbitration](#exceptions-to-arbitration)**Exceptions to arbitration**
+
+You and Spotify both agree that any Dispute relating to any actual or alleged infringement of your or Spotify's intellectual property rights shall be brought in the federal courts of New York, New York, and that nothing in this Arbitration Agreement will be deemed to waive, preclude, or otherwise limit either of your or Spotify's rights, at any time, to elect to have an individual action heard in: (1) a U.S. small claims court (so long as the action is litigated exclusively in small claims court and is not removed or appealed to a court of general jurisdiction); or (2) a court of law, in accordance with the jurisdiction and venue described in the "Governing law, jurisdiction, class action waiver, and jury trial waiver" section above, seeking only temporary or preliminary individualized injunctive relief, pending a final ruling from the arbitrator.
+In addition, this Arbitration Agreement does not stop you or us from bringing issues to the attention of federal, state, or local agencies.
+Such agencies can, if the law allows, seek relief against us on your behalf (or vice versa). Nor does this Arbitration Agreement preclude you or us from entering into or participating in a class-wide, collective, or representative settlement of claims.
+
+#### [#no-class-or-representative-proceedings-and-class-action-waiver](#no-class-or-representative-proceedings-and-class-action-waiver)**No class or representative proceedings and class action waiver**
+
+YOU AND SPOTIFY AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER IN ARBITRATION OR LITIGATION ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS, COLLECTIVE, CONSOLIDATED, PRIVATE ATTORNEY GENERAL, OR REPRESENTATIVE ACTION.
+Unless both you and Spotify agree, no arbitrator or judge may consolidate more than one person's claims or otherwise preside over any form of representative or class proceeding.
+The arbitrator may award injunctive relief only in favor of the individual party seeking relief and only to the extent necessary to provide relief warranted by that party's individual claim.
+If a court decides that applicable law precludes enforcement of any of this paragraph's limitations as to a particular claim for relief or request for relief (such as a request for public injunctive relief) and all appeals have been exhausted or the decision is otherwise final, then the parties agree that such a claim or request for relief shall be decided by a court only after all other claims and requests for relief are arbitrated.
+
+#### [#pre-arbitration-notice-of-dispute-and-informal-resolution-period](#pre-arbitration-notice-of-dispute-and-informal-resolution-period)**Pre-arbitration notice of dispute and informal resolution period**
+
+A party who intends to seek arbitration must first send a written notice of the Dispute ("**Notice**") to the other.
+Notices to Spotify must be sent by email to [tounotice@spotify.com](mailto:tounotice@spotify.com), and Notices to you must be sent to the email address associated with your Spotify account.
+All Notices must: (1) be personally signed by the party sending the Notice; (2) provide the relevant user's name, email address associated with the user's Spotify account, and Spotify username; (3) provide the claimant's address of residence (and if different, mailing address); (4) describe with specificity the nature and basis of the Dispute; and (5) set forth the alleged damage and harm suffered and the specific relief sought with a calculation for it.
+
+After a Notice containing all of the information required above is received, the parties agree to engage in good faith for a period of sixty (60) days in an effort to resolve the Dispute (this time period may be extended by agreement of the parties) ("**Informal Resolution Period**"). The party receiving the Notice may request a telephone or video settlement conference during the Informal Resolution Period in an effort to facilitate resolution of the Dispute ("**Informal Settlement Conference**"). The Informal Settlement Conference, if any, will take place at a mutually agreeable time, which can be after the sixty (60) day Informal Resolution Period if needed to accommodate the parties' schedules.
+During the Informal Settlement Conference, you and a Spotify representative must both personally participate in a good-faith effort to resolve the Dispute without the need to proceed with arbitration.
+Any counsel representing the parties also may participate.
+Personal participation in an Informal Settlement Conference will not be required if both you and Spotify agree in writing.
+
+The Notice, Informal Resolution Period, and Informal Settlement Conference are intended to give the parties a meaningful opportunity to resolve Disputes informally.
+If any aspect of this "Pre-arbitration notice of dispute and informal resolution period" section has not been met, the parties agree that a court can enjoin the filing or prosecution of an arbitration and, unless prohibited by law, the arbitration administrator shall not accept or administer an arbitration nor demand fees in connection with such an arbitration.
+Notwithstanding the foregoing, a party retains the right to raise non-compliance with the requirements of this section and seek appropriate relief in arbitration, if neither party wishes to bring the issue to a court.
+
+Any applicable statute of limitations or contractual limitations period will be tolled for any claims and requests for relief set forth in a Notice from the date that either you or Spotify sends the other a fully complete Notice until: (1) thirty (30) days after completion of the Informal Resolution Period, if no Informal Settlement Conference is held; or (2) thirty (30) days after completion of the Informal Settlement Conference if an Informal Settlement Conference is held ("**Tolling Period**").
+
+Neither you nor Spotify may commence an arbitration proceeding until after the Tolling Period has ended.
+
+### [#arbitration-rules-and-fees](#arbitration-rules-and-fees)**Arbitration rules and fees**
+
+Either you or Spotify may start arbitration proceedings.
+Any arbitration between you and Spotify will be administered by National Arbitration and Mediation ("**NAM**") in accordance with their rules applicable to the nature of the Dispute, including the Comprehensive Dispute Resolution Rules and Procedures and/or the Supplemental Rules for Mass Arbitration Filings ("**NAM Rules**"), as modified by this Arbitration Agreement.
+You and Spotify agree that the substantive and procedural provisions of the Federal Arbitration Act (and not state arbitration law) apply and govern the interpretation and enforcement of this Arbitration Agreement (despite the choice of law provision above). The NAM Rules, as well as instructions on how to file a demand for arbitration ("**Demand**") with NAM, appear at [www.namadr.com/resources/rules-fees-forms/](http://www.namadr.com/resources/rules-fees-forms/). The Demand must attach the relevant Notice and be personally signed by the party initiating the arbitration (and their counsel, if represented). The Demand shall also disclose any person or entity that is funding the prosecution of, or has a financial interest in, the arbitration.
+
+If NAM is unavailable, unwilling, or otherwise unable to administer an arbitration in accordance with this Arbitration Agreement, then another administrator that will do so will be selected by agreement of the parties.
+If the parties cannot agree, then they will jointly petition a court to appoint an administrator that will do so.
+To start an arbitration, the claimant shall send a copy of the Demand to NAM and the other party.
+If you initiate arbitration, you shall serve the Demand on Spotify via email at [tounotice@spotify.com](mailto:tounotice@spotify.com) and to Spotify's registered agent at CT Corporation System, 28 Liberty Street, New York, New York, 10005. If Spotify initiates arbitration, Spotify shall serve the Demand on you at the email address associated with your Spotify account.
+The claimant must certify in the Demand that the requirements set forth in the "Pre-arbitration notice of dispute and informal resolution period" section above have been met, and must attach a copy of the Notice to the Demand.
+
+Each party retains the right to request a hearing in arbitration from the arbitrator.
+Any arbitration hearings will be conducted by phone or videoconference to the extent possible, but if the arbitrator determines that a hearing should be conducted in person, the locale for such hearing shall be in the county or parish where you reside or at another agreed upon locale.
+
+As in court, any counsel participating in an arbitration certifies that they are complying with the requirements of Federal Rule of Civil Procedure 11(b), including a certification that the claim or the relief sought is neither frivolous nor brought for an improper purpose.
+The arbitrator is authorized to impose any sanctions available under the NAM Rules, Federal Rule of Civil Procedure 11, or applicable federal or state law against all appropriate represented parties and counsel.
+
+Spotify will pay all filing, administration, case-management, hearing, and arbitrator fees ("**Arbitration Fees**") if it initiates an arbitration.
+If you choose to file an arbitration proceeding, the allocation and payment of Arbitration Fees will be governed by the NAM Rules, unless a different allocation is required by court order or for this Arbitration Agreement to be enforced.
+You and Spotify agree that arbitration should be cost effective for all parties.
+Either party may engage with the arbitration administrator around fee reductions and deferred payments.
+
+Regardless of the manner in which the arbitration is conducted, the arbitrator shall issue a reasoned written decision sufficient to explain the essential findings and conclusions on which the decision and award, if any, are based.
+The arbitrator may consider rulings in other arbitrations involving different users, but an arbitrator's ruling will not be binding or have preclusive effect in any proceeding involving different users.
+An arbitration award that has been satisfied may not be filed or entered in court.
+
+### [#mass-arbitration](#mass-arbitration)**Mass arbitration**
+
+If you elect to have your claim addressed as part of a mass arbitration (defined below), you agree to the additional procedures set forth below.
+
+If twenty-five (25) or more claimants submit Notices or attempt to file Demands raising similar claims, are represented by the same or coordinated counsel (regardless of whether the Notices or Demands are submitted simultaneously), and the parties cannot resolve the cases during the Informal Resolution Period, all of the cases must be resolved in arbitration through staged sets of proceedings.
+You agree to this process even though it may delay the arbitration of your case.
+
+These mass filing procedures are intended to facilitate the efficient and orderly resolution and settlement of mass arbitrations.
+If any aspect of this "Mass arbitration" section has not been met, the parties agree that a court can enjoin the filing or prosecution of arbitrations inconsistent with this section and, unless prohibited by law, the arbitration administrator shall not accept or administer an arbitration, nor will the administrator demand fees in connection with such arbitrations, until such issues are finally resolved.
+Similarly, any claimants who dispute whether their claims are part of a mass arbitration or are otherwise subject to the requirements of this section may ask a court to resolve that Dispute.
+Notwithstanding the foregoing, if neither party wishes to bring the issue to a court, both parties retain the right to raise issues regarding compliance with or applicability of the requirements of this section and seek appropriate relief in arbitration, including from a NAM Procedural Arbitrator.
+
+If these mass filing procedures apply to your case, the Tolling Period for your claims will be extended until your case is selected to proceed as part of a staged proceeding, withdrawn, opted out of arbitration (as set forth below), or otherwise resolved.
+
+First Stage: In the first stage, counsel for the parties shall each select twenty-five (25) cases per side (50 cases total) to be filed in arbitration and to proceed individually in accordance with this Arbitration Agreement, with each case assigned to a separate and different arbitrator (unless the parties agree otherwise). In the meantime, any remaining cases shall not be filed or deemed filed in arbitration, nor shall any Arbitration Fees be assessed in connection with those cases unless and until they are selected to be filed in individual arbitration proceedings as part of a staged process.
+After the first stage is completed, the parties shall engage in a global, non-binding, and confidential mediation of all remaining cases with a retired federal or state court judge, and Spotify shall pay the mediator's fee.
+
+Second Stage: If the parties are unable to resolve the remaining cases after the mediation, the parties shall repeat the same process as in the first stage outlined above.
+After the second stage is completed, the parties will again engage in a global, non-binding, and confidential mediation of all remaining cases with a retired federal or state court judge, with the mediator's fee paid for by Spotify.
+
+If the parties are unable to resolve any remaining cases after a second global mediation session:
+
+Option One: You and Spotify, separately or by agreement, may opt out of arbitration and elect to have your case heard in a court of competent jurisdiction consistent with the remainder of these Terms.
+You may opt out of arbitration by providing an individual, personally signed notice of your intention to opt out of arbitration to Spotify via email at [tounotice@spotify.com](mailto:tounotice@spotify.com) within thirty (30) days after the conclusion of the second global mediation session.
+Spotify may opt your case out of arbitration by sending a notice of intent to opt out to your counsel within fourteen (14) days after your 30-day opt-out-period ends.
+Counsel for the parties may agree to adjust these deadlines.
+
+OR
+
+Option Two: If neither you nor Spotify elects to have your case heard in court consistent with Option One, then you agree that your case will be resolved through continuing staged proceedings as set forth below.
+Assuming the number of remaining cases exceeds two hundred (200), then two hundred (200) cases shall be randomly selected (or selected through a process agreed to by counsel for the parties) to be filed and to proceed in individual arbitrations as part of a staged process.
+The parties shall meet and confer regarding ways to increase the efficiency of the process, including whether to allow more than two hundred (200) cases to be brought at a time.
+If the number of remaining cases is fewer than two hundred (200), then all of those cases shall be filed and proceed in individual arbitrations.
+No more than five (5) cases within any set of two hundred (200) cases may be assigned to the same arbitrator to proceed individually, unless the parties agree otherwise in writing.
+Any remaining cases shall not be filed or deemed filed in arbitration, nor shall any Arbitration Fees be assessed in connection with those cases unless and until they are selected to be filed in individual arbitration proceedings as part of a staged process.
+
+Throughout the staged process above, the arbitrators for the cases are encouraged to resolve the cases within one hundred twenty (120) days of appointment or as swiftly as possible thereafter, consistent with fairness to the parties.
+If any case selected for a staged set of proceedings is withdrawn prior to the arbitrator's award (and without the consent of the other party), another case shall be selected to proceed individually in arbitration consistent with the process set forth above.
+
+A court of competent jurisdiction will have the authority to enforce this "Mass arbitration" section and, if necessary, to enjoin the filing or prosecution of arbitrations or the assessment or collection of Arbitration Fees.
+This "Mass arbitration" section and each of its requirements are intended to be severable from the rest of this Arbitration Agreement.
+But if a court of competent jurisdiction decides that the staging process set forth in this "Mass arbitration" section applies to your Dispute and is not enforceable (and after exhaustion of all appeals), then your Dispute will proceed in a court of competent jurisdiction, consistent with the remainder of the Terms, and will not proceed in arbitration.
+
+### [#enforceability](#enforceability)**Enforceability**
+
+If in the process of arbitrating or litigating a Dispute this Arbitration Agreement is invalidated in whole, the parties agree that they may seek to resolve the Dispute in a U.S. small claims court or in the federal or state courts of New York, New York, consistent with the "Governing law, jurisdiction, class action waiver, and jury trial waiver" section above.
+To the fullest extent permitted by applicable law, each party may bring a Dispute against the other party only in an individual capacity and not participate as a plaintiff, claimant, or class member in any class, collective, consolidated, private attorney general, or representative proceeding.
+Notwithstanding the foregoing, either party may participate in a class-wide settlement.
+
+## [#7-about-these-terms](#7-about-these-terms)**7. About These Terms**
+
+Under applicable law, you may have certain rights that can't be limited by a contract.
+These Terms are in no way intended to restrict those rights.
+
+### [#changes](#changes)**Changes**
+
+We may make changes to these Terms (including any additional Spotify terms and conditions incorporated by reference herein) from time to time by notifying you of such changes by any reasonable means, including by posting the revised Terms on the applicable Spotify Service (provided that, for material changes, we will seek to supplement such notice by email, an in-service pop-up message, or other prominent notice within the Spotify Service, or other means). Your use of the Spotify Service following any changes to these Terms will constitute your acceptance of such changes.
+Premium Subscribers who do not wish to continue using the Spotify Service under the updated Terms must close their Spotify account prior to their renewal date or thirty (30) days after the Effective Date, whichever occurs first.
+If Spotify makes any material change to the Arbitration Agreement (other than a change to the notice address), you may reject any such change by sending us a personally signed, written notice of your decision to opt out of those changes via email to tounotice@spotify.com.
+This opt-out notice must be sent within thirty (30) days of when we notify users of the change and include: (1) your name, address, email address associated with your Spotify account, phone number, and Spotify username.
+Such an opt-out must be sent by you personally from your personal email address, and not by your agent, attorney, or anyone else purporting to act on your behalf.
+The opt-out notice also must include a statement that you wish to reject the change to the Arbitration Agreement.
+Opting out of a material change to the Arbitration Agreement is not an opt-out of arbitration altogether.
+Even if you opt out of a material change to the Arbitration Agreement, you and Spotify agree that any Dispute will be determined by binding individual (not class) arbitration in accordance with the Arbitration Agreement in effect immediately before any such opt-out.
+
+### [#entire-agreement](#entire-agreement)**Entire agreement**
+
+Other than as stated in this section or as explicitly agreed upon in writing between you and Spotify, these Terms constitute all the terms and conditions agreed upon between you and Spotify and supersede any prior agreements in relation to the subject matter of these Terms, whether written or oral.
+As noted above, other terms and conditions, guidelines and policies governing use of the Spotify Service are incorporated herein by reference.
+These include the following (a) additional terms and conditions related to specific services offered on the Spotify Service: the [Spotify Paid Subscription Terms](https://www.spotify.com/us/legal/paid-subscription-terms/); the [Spotify Audiobook Purchase Terms and Conditions](https://www.spotify.com/us/legal/audiobook-purchase-terms/); [Spotify's Card Terms](https://www.spotify.com/us/legal/gift-card); and [Spotify Support Community Terms](https://www.spotify.com/us/legal/support-community-end-user-agreement/); and (b) guidelines and policies: the [Spotify Privacy Policy](https://www.spotify.com/legal/privacy-policy/); the [Spotify User Guidelines](https://www.spotify.com/legal/user-guidelines); the [Spotify Platform Rules](https://support.spotify.com/article/platform-rules/) and the [Spotify Intellectual Property Policy](https://www.spotify.com/legal/copyright-policy/).
+
+### [#severability-and-waiver](#severability-and-waiver)**Severability and waiver**
+
+Unless as otherwise stated in these Terms, should any provision of these Terms be held invalid or unenforceable for any reason or to any extent, the remaining provisions of these Terms will not be affected, and the application of that provision shall be enforced to the extent permitted by law.
+
+Any failure by Spotify or any third-party beneficiary to enforce these Terms or any provision thereof shall not waive Spotify's or the applicable third-party beneficiary's right to do so.
+
+### [#assignment](#assignment)**Assignment**
+
+Spotify may assign any or all of these Terms, and may assign or delegate, in whole or in part, any of its rights or obligations under these Terms.
+You may not assign these Terms, in whole or in part, nor transfer or sublicense your rights under these Terms to any third party.
+
+== doc: user-guidelines ==
+title: [#spotify-user-guidelines](#spotify-user-guidelines)**Spotify User Guidelines**
+--
+# [#spotify-user-guidelines](#spotify-user-guidelines)**Spotify User Guidelines**
+
+Hello! Welcome to the Spotify User Guidelines ("**User Guidelines**") which apply when using Spotify's websites, applications and services that reference these User Guidelines (the "**Services**") including accessing any type of material or content made available through those Services ("**Content**"). These User Guidelines are designed to ensure the Services stay enjoyable for everyone.
+In addition to these User Guidelines, content must adhere to the [Spotify Platform Rules](https://www.spotify.com/platform-rules/plain/) ("**Platform Rules**").
+
+We may update these User Guidelines and the [Platform Rules](https://www.spotify.com/platform-rules/plain/) from time to time - you can find the latest version on our website.
+
+Violating the User Guidelines or [Platform Rules](https://www.spotify.com/platform-rules/plain/) may result in removal of any content or material you've contributed to the Services and/or termination or suspension of your account.
+We try to make the Services broadly available to everyone, but you cannot use our Services if we've previously terminated your account on any of our Services.
+We also prohibit attempts to circumvent prior enforcement actions, including through the creation of new accounts.
+
+The following is not permitted for any reason whatsoever in relation to the Services and the material or content made available through the Services, or any part thereof:
+
+1. reverse-engineering, decompiling, disassembling, modifying, or creating derivative works, except where such restriction is expressly prohibited by applicable law. If applicable law allows you to decompile any part of the Services or Content where required in order to obtain the information necessary to create an independent program that can be operated with the Services or with another program, the information you obtain from such activities (a) may only be used for the foregoing objective, (b) may not be disclosed or communicated without Spotify's prior written consent to any third party to whom it is not necessary to disclose or communicate in order to achieve that objective, and (c) may not be used to create any software or service that is substantially similar in its expression to any part of the Services or the Content;
+
+2. copying, reproducing, redistributing, "ripping," recording, transferring, performing, framing, linking to or displaying to the public, broadcasting, or making available to the public, or any other use which is not expressly permitted under the Agreements or applicable law, or which otherwise infringes intellectual property rights;
+
+3. importing or copying any local files that you do not have the legal right to import or copy in this way;
+
+4. transferring copies of cached Content from an authorized Device to any other Device via any means;
+
+5. "crawling" or "scraping", whether manually or by automated means, or otherwise using any automated means (including bots, scrapers, and spiders), to view, access or collect information, or using any part of the Services or Content to train a machine learning or AI model or otherwise ingesting Spotify Content into a machine learning or AI model;
+
+6. selling, renting, sublicensing, leasing or other monetization except as expressly permitted under the Agreements;
+
+7. selling a user account or playlist, or otherwise accepting or offering to accept any compensation, financial or otherwise, to influence the name of an account or playlist or the content included on an account or playlist; or
+
+8. artificially increasing play counts or follow counts, artificially promoting Content, or other manipulation including by (i) using any bot, script or other automated process, (ii) providing or accepting any form of compensation (financial or otherwise), or (iii) any other means;
+
+9. circumventing any technology used by Spotify, its licensors, or any third party, including any territorial or other content access restrictions applied by Spotify or its licensors;
+
+10. circumventing or blocking advertisements or creating or distributing tools designed to block advertisements;
+
+11. removing or altering any copyright, trademark, or other intellectual property notices (including for the purpose of disguising or changing any indications of ownership or source);
+
+12. deleting or altering any part of the Services or Content except as expressly permitted under the Agreements or, in the case of Content made available by another user, with such user's express consent; or
+
+13. providing your password to any other person or using any other person's username and password.
+
+Please respect Spotify, the owners of the material and content on the Services, and other users of the Services.
+Don't engage in any activity, post any User Content, or register or use a username, which is or includes material that:
+
+1. is illegal, or intended to promote or commit an illegal act of any kind, including violations of intellectual property rights, privacy rights, publicity rights, or proprietary rights of Spotify or a third party, or would violate any agreement to which you are a party, such as, by way of example and not limitation, an exclusive recording agreement or publishing agreement;
+
+2. includes your password or purposely includes any other user's password or purposely includes personal data of third parties or is intended to solicit such personal data;
+
+3. exposes confidential or proprietary information of a third party or personal information about yourself that is not intended to be broadcast to people around the world;
+
+4. includes malicious content such as malware, Trojan horses, or viruses, or otherwise interferes with any user's access to the Spotify Service;
+
+5. impersonates or misrepresents your affiliation with Spotify (including, for instance, by using Spotify's copyrighted content, using the Spotify logo without permission, or otherwise using Spotify trademarks in a confusing manner), another user, person, or entity, or is otherwise fraudulent, false, deceptive, or misleading;
+
+6. involves the transmission of unsolicited mass mailings or other forms of spam, junk mail, chain letters, or similar;
+
+7. unauthorized commercial or sales activities, such as advertising, promotions, contests, sweepstakes, gambling, bookmaking, or pyramid schemes;
+
+8. unauthorized linking to, referencing, or otherwise promoting commercial products or services, except as expressly authorized by Spotify;
+
+9. interferes with or in any way disrupts the Spotify Service, tampers with, breaches, or attempts to probe, scan, or test for vulnerabilities in the Spotify Service or Spotify's computer systems, network, usage rules, or any of Spotify's security components, authentication measures or any other protection measures applicable to the Spotify Service, the Content or any part thereof;
+
+10. conflicts with the Spotify Terms and Conditions of Use or any other terms or policies applicable to your use of any of the Services; or
+
+11. has been removed from any of our services for a breach of our terms or policies, such as a prohibited track, episode or show. This includes content being created or repurposed to reconstitute or serve the same objective as previously removed Content.
+
