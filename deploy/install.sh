@@ -75,12 +75,24 @@ done
 echo "installed units to $UNIT_DIR"
 
 # Push uses the SSH remote, so the service account needs a working key.
+# Use `runuser -u <user> --` (not `sudo -u <user>`) because sudo runs the command
+# through the account's login shell, which is /usr/sbin/nologin for the system
+# account we recommend — that would make the check fail even with a valid key.
+# runuser execs ssh directly, and ssh finds the key via the account's passwd home.
 if command -v ssh >/dev/null 2>&1; then
-    if sudo -u "$USER_NAME" ssh -o BatchMode=yes -o ConnectTimeout=10 -T git@github.com >/dev/null 2>&1; then
+    if [[ $USER_UNITS -eq 1 ]]; then
+        SSH_AS=(ssh)  # user units run as the invoking user
+    elif command -v runuser >/dev/null 2>&1; then
+        SSH_AS=(runuser -u "$USER_NAME" -- ssh)
+    else
+        SSH_AS=(sudo -u "$USER_NAME" -s /bin/sh -c 'exec ssh "$@"' ssh)
+    fi
+    if "${SSH_AS[@]}" -o BatchMode=yes -o ConnectTimeout=10 -T git@github.com >/dev/null 2>&1; then
         echo "SSH auth to git@github.com OK for $USER_NAME"
     else
         echo "WARNING: $USER_NAME cannot SSH to git@github.com (BatchMode)." >&2
-        echo "         Push will fail until an authorized key is in ~$USER_NAME/.ssh." >&2
+        echo "         Push will fail until an authorized key is in ~$USER_NAME/.ssh" >&2
+        echo "         (ssh finds it via the account's home directory, not \$HOME)." >&2
     fi
 fi
 

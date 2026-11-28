@@ -12,6 +12,8 @@ Group=@SERVICE_USER@
 WorkingDirectory=@REPO@
 ExecStart=@PYTHON@ @REPO@/scripts/auto_update.py --repo @REPO@ --branch @BRANCH@
 Environment=PYTHONUNBUFFERED=1
+# Never prompt interactively during the push; fail fast instead.
+Environment="GIT_SSH_COMMAND=ssh -o BatchMode=yes -o ConnectTimeout=15"
 # Needs write access to the repo (.git, domains/) and read access to the
 # account's SSH key in ~/.ssh for the push.
 NoNewPrivileges=true
