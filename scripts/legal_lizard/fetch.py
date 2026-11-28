@@ -1,6 +1,7 @@
 """Polite HTTP fetching: robots.txt compliance, identifying UA, rate limiting."""
 from __future__ import annotations
 
+import re
 import time
 import urllib.robotparser
 from urllib.parse import urlparse
@@ -17,6 +18,32 @@ TIMEOUT = 30
 
 class FetchError(Exception):
     """Raised when a document cannot be fetched or is disallowed."""
+
+
+_CHARSET_RE = re.compile(rb'charset\s*=\s*["\']?\s*([a-zA-Z0-9_.:-]+)', re.IGNORECASE)
+
+
+def _detect_charset(content: bytes, content_type: str | None) -> str | None:
+    """Pick the real character encoding for a response body.
+
+    Servers without a charset parameter (or with a wrong one) make ``requests``
+    guess, and ``resp.text`` then mojibakes UTF-8 pages into latin-1 (e.g.
+    Avigilon serves ``text/html`` with no charset). Prefer, in order:
+    the HTTP header charset, a BOM, a ``<meta charset>``/``<meta
+    http-equiv="Content-Type">`` declaration in the body, then fall back to
+    requests' own guess.
+    """
+    header = _CHARSET_RE.search((content_type or "").encode("latin-1", "ignore"))
+    if header:
+        return header.group(1).decode("ascii", "ignore")
+    if content.startswith(b"\xef\xbb\xbf"):
+        return "utf-8-sig"
+    if content.startswith(b"\xff\xfe") or content.startswith(b"\xfe\xff"):
+        return "utf-16"
+    meta = _CHARSET_RE.search(content[:4096])
+    if meta:
+        return meta.group(1).decode("ascii", "ignore")
+    return None
 
 
 class PoliteFetcher:
@@ -56,4 +83,10 @@ class PoliteFetcher:
             resp.raise_for_status()
         except requests.RequestException as e:
             raise FetchError(f"failed to fetch {url}: {e}") from e
+        charset = _detect_charset(resp.content, resp.headers.get("Content-Type"))
+        if charset:
+            try:
+                return resp.content.decode(charset)
+            except (LookupError, UnicodeDecodeError):
+                pass  # unknown/invalid charset name or mismatch -> fall back
         return resp.text

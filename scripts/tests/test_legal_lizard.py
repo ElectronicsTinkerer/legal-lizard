@@ -5,6 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from legal_lizard.config import domain_from_key, load_config
 from legal_lizard.extract import extract_main_content, extract_main_soup, register_extractor
+from legal_lizard.fetch import _detect_charset, PoliteFetcher
 from legal_lizard.format import sentence_per_line
 from legal_lizard.legaltxt_build import build_legaltxt
 from legal_lizard.markdown import html_to_markdown
@@ -281,6 +282,42 @@ def test_build_legaltxt_roundtrip():
     assert set(parsed.docs) == {"tos", "pp"}
     assert parsed.docs["tos"].metadata["title"] == "Terms of Service"
     assert "You agree to these terms." in parsed.docs["tos"].body
+
+
+def test_detect_charset_prefers_header_meta_and_bom():
+    body = '<html><head><meta charset="utf-8"></head><body>hi</body></html>'.encode()
+    # No charset in header -> meta tag wins (Avigilon-style text/html).
+    assert _detect_charset(body, "text/html") == "utf-8"
+    # Explicit header charset wins over meta.
+    assert _detect_charset(body, "text/html; charset=iso-8859-1") == "iso-8859-1"
+    # BOM beats everything.
+    assert _detect_charset(b"\xef\xbb\xbfhi", None) == "utf-8-sig"
+    # http-equiv content-type meta also works.
+    http_equiv = b'<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">'
+    assert _detect_charset(http_equiv, "text/html") == "UTF-8"
+    # Nothing declared -> None (caller falls back to requests' guess).
+    assert _detect_charset(b"plain ascii", "text/plain") is None
+
+
+def test_fetch_decodes_utf8_body_without_header_charset():
+    html = '<html><head><meta charset="utf-8"></head><body><p>“quoted”</p></body></html>'
+    body = html.encode("utf-8")
+
+    class FakeResp:
+        content = body
+        headers = {"Content-Type": "text/html"}  # no charset, like avigilon.com
+        def raise_for_status(self):
+            pass
+
+    class FakeSession:
+        headers = {}
+        def get(self, url, timeout=None):
+            return FakeResp()
+
+    fetcher = PoliteFetcher(delay=0, session=FakeSession())
+    fetcher._robots["example.com"] = None  # skip robots.txt lookup
+    text = fetcher.fetch("https://example.com/terms")
+    assert "“quoted”" in text  # not mojibake 'â\x80\x9cquotedâ\x80\x9d'
 
 
 def test_write_if_changed(tmp_path):
