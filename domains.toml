@@ -197,6 +197,29 @@ tos-developer-ppu = "https://docs.x.com/developer-terms/ppu-agreement.md"
 tos-developer-restricted-use-cases = "https://docs.x.com/developer-terms/restricted-use-cases.md"
 # tos-x-rules = "https://help.x.com/en/rules-and-policies/x-cookies" # Gives 403
 
+[org.mozilla]
+has_legaltxt = false
+extract = { keep = "main.mzp-l-main" }
+aup = "https://www.mozilla.org/en-US/about/legal/acceptable-use/"
+community-guidelines = "https://www.mozilla.org/en-US/about/governance/policies/participation/"
+pp = "https://www.mozilla.org/en-US/privacy/"
+pp-account = "https://www.mozilla.org/en-US/privacy/mozilla-accounts/"
+# Note: this page does not properly load
+# pp-eu-eea-swiss-and-california-users = "https://support.mozilla.org/en-US/kb/information-eu-eea-swiss-and-california-users"
+pp-firefox = "https://www.mozilla.org/en-US/privacy/firefox/"
+pp-firefox-focus-klar = "https://www.mozilla.org/en-US/privacy/firefox-focus/"
+pp-mdn-plus = "https://www.mozilla.org/en-US/privacy/mdn-plus/"
+pp-smart-window = "https://www.mozilla.org/en-US/privacy/smart-window/"
+pp-subscription-services = "https://www.mozilla.org/en-US/privacy/subscription-services/"
+pp-thunderbird = "https://www.mozilla.org/en-US/privacy/thunderbird/"
+tos-account = "https://www.mozilla.org/en-US/about/legal/terms/services/"
+tos-firefox = "https://www.mozilla.org/en-US/about/legal/terms/firefox/"
+tos-mdn-plus = "https://www.mozilla.org/en-US/about/legal/terms/mdn-plus/"
+tos-smart-window = "https://www.mozilla.org/en-US/about/legal/terms/smart-window/"
+tos-subscription-services = "https://www.mozilla.org/en-US/about/legal/terms/subscription-services/"
+tos-thunderbird = "https://www.mozilla.org/en-US/about/legal/terms/thunderbird/"
+tos-website = "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+
 [org.zrcn]
 has_legaltxt = true
 
