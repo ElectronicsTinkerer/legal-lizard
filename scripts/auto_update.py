@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Entry point: scrape, commit per-org changes, and push — for scheduled runs.
+"""Entry point: pull, scrape, commit per-org changes, and push — for scheduled runs.
 
-Typically driven by the systemd timer (see deploy/). Runs the scraper, creates
-one commit per org whose files under domains/ changed, then pushes once.
+Typically driven by the systemd timer (see deploy/). Before scraping, fast-forwards
+the runner branch from the remote (--ff-only); if the pull fails for any reason
+(unreachable remote, non-fast-forward), the pull is aborted and scraping
+continues with the local state. Then runs the scraper, creates one commit per
+org whose files under domains/ changed, and pushes once.
 If the push fails, the commits are left in the local repository, an error is
 logged, and the exit code is non-zero so systemd marks the run as failed.
 """
@@ -19,6 +22,7 @@ from legal_lizard.automation import (
     commit_org,
     ensure_branch,
     group_by_org,
+    pull_updates,
     push,
     run_scraper,
 )
@@ -44,6 +48,9 @@ def build_parser() -> argparse.ArgumentParser:
                    help="run the scraper and report commits, but make no commits or push")
     p.add_argument("--no-push", action="store_true",
                    help="commit locally but do not push")
+    p.add_argument("--no-pull", action="store_true",
+                   help="do not pull the latest repo state from the remote "
+                        "before scraping")
     return p
 
 
@@ -56,6 +63,16 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         ensure_branch(repo, branch, remote=args.remote)
         print(f"on runner branch {branch}")
+
+    # Pull the latest remote state before scraping so runs always start from the
+    # newest committed documents. Any pull error aborts the pull (the working
+    # tree is left untouched by --ff-only) and scraping continues with local
+    # state, so a network or divergence problem never blocks the run.
+    if not args.dry_run and not args.no_pull:
+        if pull_updates(repo, remote=args.remote, branch=branch):
+            print(f"pulled latest {args.remote}/{branch}")
+        else:
+            print(f"continuing without pull; scraping with local state of {branch}")
 
     scraper_argv = ["--output-dir", str(repo / "domains")]
     if args.dry_run and "--dry-run" not in args.scraper_args:

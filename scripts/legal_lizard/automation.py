@@ -7,6 +7,7 @@ changed, and then pushes once to the remote.
 from __future__ import annotations
 
 import subprocess
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -35,6 +36,33 @@ def ensure_branch(repo: Path, branch: str, remote: str = "origin",
         _git(repo, "checkout", "-b", branch, f"{remote}/{base}")
     else:
         _git(repo, "checkout", branch)
+
+
+def pull_updates(repo: Path, remote: str = "origin", branch: str | None = None) -> bool:
+    """Fast-forward the current (or given) branch from the remote before scraping.
+
+    Returns True when the branch is already up to date or was fast-forwarded.
+    On any git error — unreachable remote, auth failure, or a non-fast-forward
+    pull (aborted atomically by --ff-only, leaving the checkout untouched) — a
+    warning is printed and False is returned, so the caller can abort the pull
+    and continue with the local state instead of failing the whole run.
+    """
+    branch = branch or current_branch(repo)
+    probe = _git(repo, "ls-remote", "--heads", remote, branch, check=False)
+    if probe.returncode != 0:
+        print(f"WARNING: could not reach remote '{remote}' to pull {branch} "
+              f"({probe.stderr.strip()}); aborting pull and continuing with "
+              f"local state", file=sys.stderr)
+        return False
+    if not probe.stdout.strip():
+        return True  # remote has no such branch yet (e.g. first run); nothing to pull
+    try:
+        _git(repo, "pull", "--ff-only", remote, branch)
+    except GitError as e:
+        print(f"WARNING: git pull of {remote}/{branch} failed; aborting pull "
+              f"and continuing with local state: {e}", file=sys.stderr)
+        return False
+    return True
 
 
 def _git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess:

@@ -25,8 +25,9 @@ whose files under `domains/` changed (message: `Detected updates to <org>` plus 
 `Sections` list of the changed documents), and then pushes once to the remote:
 
 ```sh
-python3 scripts/auto_update.py                  # scrape, commit per org, push
-python3 scripts/auto_update.py --dry-run        # report only, no commits/push
+python3 scripts/auto_update.py                  # pull, scrape, commit per org, push
+python3 scripts/auto_update.py --dry-run        # report only, no pull/commits/push
+python3 scripts/auto_update.py --no-pull        # skip the pre-scrape pull
 python3 scripts/auto_update.py --no-push        # commit locally, skip the push
 python3 scripts/auto_update.py --branch weekly  # use a different runner branch
 ```
@@ -34,7 +35,11 @@ python3 scripts/auto_update.py --branch weekly  # use a different runner branch
 Scheduled runs work on a dedicated runner branch — `nightly-runner` by default,
 created from `origin/main` on first use — so automated commits never land directly
 on the branch you work on interactively. Pass `--branch` (or `--branch` to
-`install.sh`) to use a different one.
+`install.sh`) to use a different one. Before scraping, the runner does a
+`git pull --ff-only` of that branch so it always starts from the newest remote
+state; if the pull fails for any reason (offline, auth, non-fast-forward), the
+pull is aborted and scraping continues with the local checkout instead of
+failing the run.
 
 If the push fails, the commits are left in the local repository and the exit code is
 non-zero, so the failed run is visible (e.g. via `systemctl status legal-lizard`).

@@ -175,5 +175,97 @@ def test_main_no_changes_skips_push(repo, monkeypatch):
     monkeypatch.setattr(automation, "push",
                         lambda *a: (_ for _ in ()).throw(AssertionError("pushed")))
     # --branch main == current branch, so no remote is needed for ensure_branch.
+    # The pre-scrape pull fails (no remote) but must not abort the run.
     rc = auto_update.main(["--repo", str(repo), "--branch", "main"])
+    assert rc == 0
+
+
+def advance_remote(remote: Path, tmp_path: Path, filename: str, content: str) -> None:
+    """Push one extra commit to the remote's main from a throwaway clone."""
+    clone = tmp_path / "advancing-clone"
+    subprocess.run(["git", "clone", str(remote), str(clone)], check=True,
+                   capture_output=True)
+    git(clone, "config", "user.name", "Other")
+    git(clone, "config", "user.email", "other@localhost")
+    (clone / filename).write_text(content)
+    git(clone, "add", "-A")
+    git(clone, "commit", "-m", "remote advance")
+    git(clone, "push", "origin", "main")
+
+
+def rev_parse(repo: Path, ref: str) -> str:
+    return subprocess.run(["git", "-C", str(repo), "rev-parse", ref],
+                          capture_output=True, text=True).stdout.strip()
+
+
+def remote_rev(remote: Path, ref: str) -> str:
+    return subprocess.run(["git", "--git-dir", str(remote), "rev-parse", ref],
+                          capture_output=True, text=True).stdout.strip()
+
+
+def test_pull_updates_fast_forwards(repo, remote, tmp_path):
+    advance_remote(remote, tmp_path, "domains/com/example/tos.md", "remote terms\n")
+    assert automation.pull_updates(repo, "origin", "main") is True
+    assert rev_parse(repo, "main") == remote_rev(remote, "main")
+    assert (repo / "domains/com/example/tos.md").read_text() == "remote terms\n"
+
+
+def test_pull_updates_failure_aborts_and_leaves_local_state(repo, remote, tmp_path):
+    advance_remote(remote, tmp_path, "extra.md", "remote\n")
+    (repo / "local.md").write_text("local\n")
+    git(repo, "add", "-A")
+    git(repo, "commit", "-m", "local commit")  # diverge -> pull is non-ff
+    head_before = rev_parse(repo, "HEAD")
+    assert automation.pull_updates(repo, "origin", "main") is False
+    assert rev_parse(repo, "HEAD") == head_before  # untouched by the aborted pull
+    assert not (repo / "extra.md").exists()
+
+
+def test_pull_updates_unreachable_remote_returns_false(repo):
+    # The repo fixture has no 'origin' remote, so ls-remote fails.
+    head_before = rev_parse(repo, "HEAD")
+    assert automation.pull_updates(repo, "origin", "main") is False
+    assert rev_parse(repo, "HEAD") == head_before
+
+
+def test_pull_updates_no_remote_branch_is_noop(repo, remote):
+    # origin exists but has no nightly-runner branch: nothing to pull.
+    assert automation.pull_updates(repo, "origin", "main") is True
+    assert rev_parse(repo, "main") == remote_rev(remote, "main")
+
+
+def test_main_pulls_remote_before_scraping(repo, remote, tmp_path, monkeypatch):
+    advance_remote(remote, tmp_path, "domains/com/example/tos.md", "remote terms\n")
+    monkeypatch.setattr(auto_update, "run_scraper", lambda argv: 0)
+    rc = auto_update.main(["--repo", str(repo), "--branch", "main"])
+    assert rc == 0
+    assert rev_parse(repo, "main") == remote_rev(remote, "main")
+    assert "remote advance" in local_log(repo, "main")
+
+
+def test_main_continues_scraping_when_pull_fails(repo, remote, tmp_path, monkeypatch):
+    advance_remote(remote, tmp_path, "extra.md", "remote\n")
+    (repo / "local.md").write_text("local\n")
+    git(repo, "add", "-A")
+    git(repo, "commit", "-m", "local commit")  # diverge -> pull fails
+
+    def fake_scraper(argv):
+        (repo / "domains/com/example/tos.md").write_text("scraped terms\n")
+        return 0
+
+    monkeypatch.setattr(auto_update, "run_scraper", fake_scraper)
+    rc = auto_update.main(["--repo", str(repo), "--branch", "main", "--no-push"])
+    assert rc == 0  # pull failure did not fail the run
+    assert "Detected updates to com.example" in local_log(repo, "main")
+    assert "remote advance" not in local_log(repo, "main")  # pull was aborted
+
+
+def test_main_no_pull_skips_pull(repo, remote, monkeypatch):
+    monkeypatch.setattr(auto_update, "run_scraper", lambda argv: 0)
+
+    def boom(*a, **k):
+        raise AssertionError("pull_updates must not be called with --no-pull")
+
+    monkeypatch.setattr(auto_update, "pull_updates", boom)
+    rc = auto_update.main(["--repo", str(repo), "--branch", "main", "--no-pull"])
     assert rc == 0
