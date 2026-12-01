@@ -35,6 +35,14 @@ has_legaltxt = false
 # nodeId will stay constant.
 # tos = "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM"
 
+[com.apple]
+# So many different files, links, and languages. Definitely incomplete.
+has_legaltxt = false
+# pp = "https://www.apple.com/legal/privacy/en-ww/" # Does not parse correctly
+tos = "https://www.apple.com/legal/internet-services/terms/site.html"
+tos-ip-guidelines = "https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html"
+tos-unsolicited-ideas = "https://www.apple.com/legal/intellectual-property/policies/ideas.html"
+
 [com.discord]
 # Note: the following developer guidelines are currently missing from here!
 # - Discord Social SDK Terms
@@ -222,6 +230,14 @@ tos-identity-affiliation = "https://info.arxiv.org/help/policies/identity_and_af
 tos-moderation = "https://info.arxiv.org/help/moderation/index.html"
 tos-submittal-agreement = "https://info.arxiv.org/help/policies/submission_agreement.html"
 
+# [org.ieee]
+# Unfortunately, a bunch of these policies are in PDF form, so are not (yet) added.
+# Parsing is difficult :(
+# has_legaltxt = false
+# pp = "https://privacy.ieee.org/policies"
+# tos = "https://www.ieee.org/about/help/site-terms-conditions"
+# tos-data-access-use = "https://privacy.ieee.org/policies?name=ieee-data-access-and-use-policy"
+# tos-export-restrictions = "https://www.ieee.org/about/help/export"
 
 [org.mozilla]
 has_legaltxt = false
