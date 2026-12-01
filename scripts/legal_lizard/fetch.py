@@ -71,13 +71,35 @@ class PoliteFetcher:
             return True
         return rp.can_fetch(USER_AGENT, url)
 
+    @staticmethod
+    def _find_robots_entry(rp, useragent: str):
+        """Pick the robots.txt entry that applies to ``useragent``.
+
+        Portable reimplementation of RobotFileParser._find_entry (Python 3.14+):
+        exact group match on the lowercased UA token, then substring match via
+        Entry.applies_to, then the ``*`` group. Avoids the private attribute,
+        which does not exist on older interpreters.
+        """
+        groups = getattr(rp, "groups", None)
+        if groups:
+            entry = groups.get(useragent.split("/")[0].lower())
+            if entry is not None:
+                return entry
+        for entry in rp.entries:
+            if entry.applies_to(useragent):
+                return entry
+        if groups:
+            return groups.get("*")
+        return None
+
     def disallow_reason(self, url: str) -> str | None:
         """Return the robots.txt rule that blocks ``url`` for our User-Agent.
 
         Returns None when the URL is allowed (or robots.txt is unreadable).
-        Uses the same entry/rule selection as RobotFileParser.can_fetch via
-        the private ``_find_entry``; within the entry the longest matching
-        rule line decides, with a disallow winning ties (per RFC 9309).
+        Entry selection mirrors RobotFileParser.can_fetch: a group whose
+        name matches our UA token first, then any entry whose user-agent
+        substring-matches, then the ``*`` entry. Within the entry the longest
+        matching rule line decides, with a disallow winning ties (RFC 9309).
         """
         rp = self._robots_for(urlparse(url).netloc)
         if rp is None:
@@ -91,7 +113,7 @@ class PoliteFetcher:
         norm_url = urlunparse(("", "", *parsed[2:]))
         if norm_url == "/robots.txt":
             return None  # implicitly allowed
-        entry = rp._find_entry(USER_AGENT)  # noqa: SLF001 - mirrors can_fetch
+        entry = self._find_robots_entry(rp, USER_AGENT)
         if entry is None:
             return None
         best_match = -1
