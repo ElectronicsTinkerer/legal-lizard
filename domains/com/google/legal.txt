@@ -23,7 +23,7 @@ Looking to change your privacy settings?
 
 [Take the Privacy Checkup](https://myaccount.google.com/privacycheckup?utm_source=pp&utm_medium=Promo-in-product&utm_campaign=pp_intro)
 
-Effective October 16, 2026
+Effective November 30, 2026
 
 |
 
@@ -70,7 +70,7 @@ You can use our services in a variety of ways to manage your privacy.
 For example, you can sign up for a Google Account if you want to create and manage content like emails and photos, or see more relevant search results.
 And you can use many Google services when you’re signed out or without creating an account at all, like searching on Google or watching YouTube videos.
 You can also choose to browse the web in a private mode, like [Chrome Incognito](https://support.google.com/chrome/answer/9845881) mode, which helps keep your browsing private from other people who use your device.
-And across our services, you can adjust your privacy settings (like history and personalization controls) to make choices about whether we save some types of data to your Google account and how we use it.
+And across our services, you can adjust your privacy settings (like history and personalization settings) to make choices about whether we save some types of data to your Google Account and how we use it.
 
 To help explain things as clearly as possible, we’ve added examples, explanatory videos, and definitions for [key terms](/privacy/key-terms#key-terms). And if you have any questions about this Privacy Policy, you can [contact us](https://support.google.com/policies?p=privpol_privts).
 
@@ -147,7 +147,9 @@ These include:
 
 - [IP address](/privacy#footnote-ip)
 
-- [Activity on Google services](/privacy#footnote-activity-on-services), such as from your searches or [places you label like home or work](/privacy#footnote-places-you-label)
+- [Activity on Google services](/privacy#footnote-activity-on-services), such as from your searches
+
+- [Places you label like home or work](/privacy#footnote-places-you-label)
 
 - [Information about things near your device](/privacy#footnote-near-device), such as Wi-Fi access points, cell towers, and Bluetooth-enabled devices
 
@@ -175,7 +177,7 @@ We use the information we collect from all our services for the following purpos
 
 We use your information to [deliver our services](/privacy#footnote-deliver-services), like processing the terms you search for in order to return results or helping you share content by suggesting recipients from your contacts.Maintain & improve our servicesWe also use your information to [ensure our services are working as intended](/privacy#footnote-ensure-working), such as tracking outages or troubleshooting issues that you report to us.
 And we use your information to [make improvements](/privacy#footnote-make-improvements) to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services.Develop new servicesWe use the information we collect in existing services to help us develop new ones.
-For example, understanding how people organized their photos in Picasa, Google’s first photos app, helped us design and launch Google Photos.Provide personalized services, including content and adsWe use the information we collect to tailor our services for you, including providing customized and personalized experiences and recommendations, including things like content, and [search results](/privacy#footnote-customized-search). For example, [Security Checkup](https://myaccount.google.com/security-checkup?utm_source=pp) provides security tips adapted to how you use Google products.
+For example, understanding how people organized their photos in Picasa, Google’s first photos app, helped us design and launch Google Photos.Provide personalized services, including content and adsWe use the information we collect to tailor our services for you, including providing customized and personalized experiences and recommendations, including things like content and [search results](/privacy#footnote-customized-search). For example, [Security Checkup](https://myaccount.google.com/security-checkup?utm_source=pp) provides security tips adapted to how you use Google products.
 And, depending on your available settings, Google Play could use information like apps you’ve already installed and videos you’ve watched on YouTube to suggest new apps you might like.
 You may choose to allow certain Google services, including services like Search or Gemini Apps, to access data from other Google services you use, such as Google Photos and Workspace apps like Gmail and Drive, in order to provide you with a more personalized experience, subject to the policies and settings of the accessing service.
 For example, Search may process some of the data that you allow Search to access to [personalize content](/privacy#footnote-personalize-content), including ads.Depending on your settings, we may also show you [personalized ads](/privacy#footnote-personalized-ads) based on your interests, activity, or personalized content from Google services.
@@ -222,9 +224,9 @@ Your [Google Account](https://myaccount.google.com/) includes:
 Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience.
 For example, if you have YouTube History turned on, the videos you watch and the things you search for are saved in your account so you can get better recommendations and remember where you left off.
 Saving activity from services like Search, Maps, and Shopping to your Search Services History lets you do things like resume an AI Mode interaction where you left off or see past searches as Autocomplete suggestions.
-When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History.
-And if you have Web & App Activity turned on, your activity from some other Google services are saved in your account so you can get more personalized experiences.
-Web & App Activity also has a subsetting that lets you control whether some [information about your activity on other sites, apps, and devices that use Google services](https://support.google.com/websearch/answer/54068#zippy=%2Cinfo-about-your-browsing-and-other-activity-on-sites-apps-and-devices-that-use-google-services) is saved with Web & App Activity in your Google Account and used to improve Google services.
+When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History.
+And if you have Web & App Activity turned on, your activity from some other Google services is saved in your account so you can get more personalized experiences.
+Web & App Activity also has a subsetting that lets you control whether some [information about your activity on other sites, apps, and devices that use Google services](https://support.google.com/websearch/answer/54068#zippy=%2Cinfo-about-your-browsing-and-other-activity-on-sites-apps-and-devices-that-use-google-services), such as visits to websites that partner with Google to run ads, is saved with Web & App Activity in your Google Account and used to improve Google services.
 
 Go to [My Activity](https://myactivity.google.com/myactivity?utm_source=pp) and [Personalization Settings](https://myactivity.google.com/activitycontrols?utm_source=pp)
 
@@ -625,6 +627,8 @@ When used in "local storage" mode, it enables data to be stored across sessions.
 This makes data retrievable even after a browser has been closed and reopened.
 One technology that facilitates web storage is HTML 5.
 
+### Cookies
+
 A cookie is a small file containing a string of characters that is sent to your computer when you visit a website.
 When you visit the site again, the cookie allows that site to recognize your browser.
 Cookies may store user preferences and other information.
@@ -713,10 +717,10 @@ For example, a device’s unique identifier can be used to customize our service
 
 For example, if you’re signed in to your Google Account and have Search Services History or Web & App Activity turned on, your activity data on Google sites, apps, and services that use those settings may be saved as history in your Google Account.
 Some activity may include information about the general area you were in when using the Google service.
-When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.
+Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.
 This helps protect your privacy.
 
-In some cases, depending on your [personalization settings](https://myactivity.google.com/activitycontrols) like Personalized Recommendations in Search services, areas that you have searched from in the past may be used to estimate a relevant location for your search.
+In some cases, depending on your [personalization settings](https://myactivity.google.com/activitycontrols) like Search Services Personalization, areas that you have searched from in the past may be used to estimate a relevant location for your search.
 For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches.
 
 You can view and control your Search Services History and Web & App Activity at [My Activity](https://myactivity.google.com/myactivity).
@@ -862,6 +866,8 @@ For example, information about security threats can help us notify you if we thi
 For example, we may collect information that’s publicly available online or from other public sources to help train Google’s AI models and build products and features like Google Translate, Gemini Apps, and Cloud AI capabilities.
 Or, if your business’s information appears on a website, we may index and display it on Google services.
 
+### rely on cookies to function properly
+
 For example, we use a cookie called ‘lbcs’ that makes it possible for you to open many Google Docs in one browser.
 Blocking this cookie would prevent Google Docs from working as expected.
 [Learn more](/technologies/cookies#types-of-cookies)
@@ -876,8 +882,8 @@ Some examples of how we use your information to help keep our services safe and 
 
 ### search results
 
-For example, when you’re signed in to your Google Account and have the Personalized Recommendations in Search services control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services.
-[Learn more about Personalized Recommendations in Search services](https://support.google.com/websearch?p=personalized_recommendations). You may also get customized search results even when you’re signed out.
+For example, when you’re signed in to your Google Account and have the Search Services Personalization control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services.
+You can [learn more here](https://support.google.com/websearch?p=personalized_recommendations). You may also get customized search results even when you’re signed out.
 If you don’t want this level of search customization, you can [search and browse privately](https://support.google.com/websearch?p=privpol_incognito) or turn off [signed-out search customization](https://www.google.com/history/optout?utm_source=pp).
 
 ### sensitive categories
@@ -1007,7 +1013,7 @@ Depending on your available settings, some examples of how we use the informatio
 
 - If you have communicated with someone via Gmail and want to add them to a Google Doc or an event in Google Calendar, Google makes it easy to do so by autocompleting their email address when you start to type in their name. This feature makes it easier to share things with people you know. [Learn more](https://support.google.com/accounts?p=autocontacts&hl=en_US)
 
-- The Google app can use data that you have stored in other Google products to show you personalized content, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Personalized Recommendations in Search services setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity.
+- The Google app can use data that you have saved in other Google products to personalize your experience, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Search Services Personalization setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity.
 
 - If you connect your Google Account to your Google Home, you can manage your information and get things done through the Google Assistant. For example, you can add events to your Google Calendar or get your schedule for the day, ask for status updates on your upcoming flight, or send information like driving directions to your phone. [Learn more](https://support.google.com/googlehome?p=privpol_actions&hl=en_US)
 
