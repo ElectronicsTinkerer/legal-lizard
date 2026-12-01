@@ -90,8 +90,14 @@ class OrgChange:
 
 
 def changed_paths(repo: Path, under: str = "domains/") -> list[str]:
-    """Repo-relative paths with any staged/unstaged/untracked change under `under`."""
-    proc = _git(repo, "status", "--porcelain", "--", under)
+    """Repo-relative paths with any staged/unstaged/untracked change under `under`.
+    """
+    # -uall lists every untracked file instead of collapsing a wholly-untracked
+    # directory to its top-level path (e.g., '?? domains/io/'), which would not
+    # map back to an org in group_by_org since there's no files listed under the
+    # path (and group_by_org requires at least a domain/foo/bar/file (four parts)
+    # path to detect a change).
+    proc = _git(repo, "status", "--porcelain", "-uall", "--", under)
     paths = []
     for line in proc.stdout.splitlines():
         if not line.strip():

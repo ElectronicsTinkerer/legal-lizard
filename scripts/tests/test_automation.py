@@ -54,6 +54,26 @@ def test_changed_paths_rename(repo):
     assert paths == ["domains/com/example/aup.md"]
 
 
+def test_changed_paths_new_org_dir_not_collapsed(repo):
+    # A brand-new org directory is wholly untracked; plain --porcelain reports
+    # only '?? domains/io/' (collapsed), so changed_paths must expand it to
+    # individual files for group_by_org to see the org.
+    new_dir = repo / "domains" / "io" / "itch"
+    new_dir.mkdir(parents=True)
+    (new_dir / "tos.md").write_text("new terms\n")
+    (new_dir / "legal.txt").write_text("legal\n")
+    paths = changed_paths(repo)
+    assert sorted(paths) == [
+        "domains/io/itch/legal.txt",
+        "domains/io/itch/tos.md",
+    ]
+    changes = group_by_org(paths)
+    assert len(changes) == 1
+    assert changes[0].org_key == "io.itch"
+    assert changes[0].org_dir == "domains/io/itch"
+    assert changes[0].doc_keys == ["legal.txt", "tos.md"]
+
+
 def test_group_by_org_and_message(repo):
     changes = group_by_org([
         "domains/com/example/tos.md",
