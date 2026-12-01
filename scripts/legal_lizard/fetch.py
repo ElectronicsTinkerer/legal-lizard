@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 import time
 import urllib.robotparser
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse, urlunparse
 
 import requests
 
@@ -71,9 +71,47 @@ class PoliteFetcher:
             return True
         return rp.can_fetch(USER_AGENT, url)
 
+    def disallow_reason(self, url: str) -> str | None:
+        """Return the robots.txt rule that blocks ``url`` for our User-Agent.
+
+        Returns None when the URL is allowed (or robots.txt is unreadable).
+        Uses the same entry/rule selection as RobotFileParser.can_fetch via
+        the private ``_find_entry``; within the entry the longest matching
+        rule line decides, with a disallow winning ties (per RFC 9309).
+        """
+        rp = self._robots_for(urlparse(url).netloc)
+        if rp is None:
+            return None
+        if rp.disallow_all:
+            # robots.txt returned 401/403: every path is disallowed.
+            return "robots.txt fetch returned 401/403 (disallow-all)"
+        if rp.allow_all or not rp.last_checked:
+            return None
+        parsed = urlparse(unquote(url))
+        norm_url = urlunparse(("", "", *parsed[2:]))
+        if norm_url == "/robots.txt":
+            return None  # implicitly allowed
+        entry = rp._find_entry(USER_AGENT)  # noqa: SLF001 - mirrors can_fetch
+        if entry is None:
+            return None
+        best_match = -1
+        reason: str | None = None
+        agents = "/".join(entry.useragents)
+        for line in entry.rulelines:
+            m = line.applies_to(norm_url)
+            if m and m > best_match:
+                best_match = m
+                reason = (None if line.allowance
+                          else f"Disallow: {line.path} (User-agent: {agents})")
+            elif m and m == best_match and not line.allowance:
+                reason = f"Disallow: {line.path} (User-agent: {agents})"
+        return reason
+
     def fetch(self, url: str, ignore_robots: bool = False) -> str:
-        if not ignore_robots and not self.allowed(url):
-            raise FetchError(f"robots.txt disallows fetching {url}")
+        if not ignore_robots:
+            reason = self.disallow_reason(url)
+            if reason is not None:
+                raise FetchError(f"robots.txt disallows fetching {url}: {reason}")
         wait = self.delay - (time.monotonic() - self._last_request)
         if wait > 0:
             time.sleep(wait)

@@ -334,6 +334,55 @@ def test_fetch_respects_and_ignores_robots():
     assert fetcher.fetch("https://example.com/terms", ignore_robots=True) == "ok"
 
 
+def test_disallow_reason_reports_matching_rule():
+    import urllib.robotparser
+    from legal_lizard.fetch import FetchError
+
+    fetcher = PoliteFetcher(delay=0)
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse([
+        "User-agent: *",
+        "Disallow: /private/",
+        "Allow: /private/ok",
+        "User-agent: LegalLizard",
+        "Disallow: /terms",
+    ])
+    fetcher._robots["example.com"] = rp
+
+    # No rule matches / -> allowed, no reason.
+    assert fetcher.disallow_reason("https://example.com/") is None
+    # Specific UA entry wins over *.
+    assert "Disallow: /terms" in (fetcher.disallow_reason("https://example.com/terms") or "")
+
+    # With only a * group: longest match wins, so /private/ok is allowed again.
+    rp_star = urllib.robotparser.RobotFileParser()
+    rp_star.parse(["User-agent: *", "Disallow: /private/", "Allow: /private/ok"])
+    fetcher._robots["example.com"] = rp_star
+    assert fetcher.disallow_reason("https://example.com/private/ok") is None
+    assert "Disallow: /private/" in (fetcher.disallow_reason("https://example.com/private/x") or "")
+    # A specific UA entry shadows the * group for URLs it does not cover.
+    fetcher._robots["example.com"] = rp
+    assert fetcher.disallow_reason("https://example.com/private/x") is None
+
+    try:
+        fetcher.fetch("https://example.com/terms")
+        assert False, "should have raised"
+    except FetchError as e:
+        assert "Disallow: /terms" in str(e)
+
+
+def test_disallow_reason_reports_disallow_all():
+    import urllib.robotparser
+
+    fetcher = PoliteFetcher(delay=0)
+    rp = urllib.robotparser.RobotFileParser()
+    rp.disallow_all = True
+    rp.last_checked = 1
+    fetcher._robots["example.com"] = rp
+    reason = fetcher.disallow_reason("https://example.com/terms")
+    assert reason is not None and "401/403" in reason
+
+
 def test_sentence_per_line_leaves_markdown_structure_alone():
     md = "# Terms of Service\nSee [the policy](https://x.com/p) for details. More.\n- item one. Two.\n1. first. second.\n| A | B |\n"
     out = sentence_per_line(md)
