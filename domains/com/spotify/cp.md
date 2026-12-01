@@ -1,4 +1,4 @@
-# **Spotify Cookie Policy**
+# [#spotify-cookie-policy](#spotify-cookie-policy)**Spotify Cookie Policy**
 
 Effective as of 29 May 2023
 
@@ -15,25 +15,25 @@ Effective as of 29 May 2023
 This policy describes how Spotify uses cookies.
 From now on, we'll call it the 'Policy'. The purpose of this Policy is to provide you, a user of Spotify's services and/or websites (we'll collectively call these the 'Services'), with clear information about the purposes for which Spotify uses cookies and the choices you have when it comes to managing your cookie settings.
 
-## **1. What are cookies?**
+## [#1-what-are-cookies](#1-what-are-cookies)**1. What are cookies?**
 
 Cookies are small pieces of text which are downloaded to your device, for example, when you visit a website.
 Cookies are useful because they allow Spotify and our partners to uniquely recognise your device and support the continuity of your experience, for example by helping us to understand your preferences or past actions.
 You can find more general information about cookies at: [www.allaboutcookies.org](http://www.allaboutcookies.org/).
 
-## **2. How do we use cookies?**
+## [#2-how-do-we-use-cookies](#2-how-do-we-use-cookies)**2. How do we use cookies?**
 
 Cookies do lots of different jobs, like letting you navigate between pages efficiently, remembering your preferences, and generally improving your user experience.
 They can also help to ensure that ads you see online are more relevant to you and your interests.
 
 Spotify uses two main categories of cookie: (1) strictly necessary cookies; and (2) optional cookies:
 
-#### 
+#### [1. Strictly Necessary Cookies](#1-strictly-necessary-cookies)
 
 These cookies are set by Spotify or a third party on our behalf, and are essential to enable you to use the features of our Services, such as technically delivering content, setting your privacy preferences, logging in, making payments or filling in forms.
 Without these cookies, our Services cannot be provided so you cannot decline them.
 
-#### 
+#### [2. Optional Cookies](#2-optional-cookies)
 
 Optional cookies may be 'first party cookies' or 'third party cookies'. First party cookies set directly by Spotify or by a third party at our request.
 Third party cookies are set directly by a third party or set by Spotify at the request of a third party, such as our analytics or advertising service providers.
