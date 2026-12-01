@@ -197,6 +197,12 @@ tos-developer-ppu = "https://docs.x.com/developer-terms/ppu-agreement.md"
 tos-developer-restricted-use-cases = "https://docs.x.com/developer-terms/restricted-use-cases.md"
 # tos-x-rules = "https://help.x.com/en/rules-and-policies/x-cookies" # Gives 403
 
+[io.itch]
+has_legaltxt = false
+cp = "https://itch.io/docs/legal/cookie-policy"
+pp = "https://itch.io/docs/legal/privacy-policy"
+tos = "https://itch.io/docs/legal/terms"
+
 [org.mozilla]
 has_legaltxt = false
 extract = { keep = "main.mzp-l-main" }
