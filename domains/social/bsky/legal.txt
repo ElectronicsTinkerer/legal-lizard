@@ -514,6 +514,8 @@ We process, or our third-party providers may process for us, different kinds of 
 
     7. **Email Based Age Inference:** Using publicly available data about an existing email account to infer your age.
 
+## 9. Cookies
+
 We use cookies and other Tracking Technologies to collect certain information automatically.
 Tracking Technologies allow a website to recognize your device and can serve several purposes: to ensure that the website takes the user’s preferences into account by storing language preferences, to collect statistical data and adapt the content.
 Tracking Technologies can help provide you with a good experience when you browse websites and also help improve website functionality.
