@@ -149,14 +149,15 @@ tos-gai = "https://policies.google.com/terms/generative-ai/use-policy?"
 
 [com.linkedin]
 has_legaltxt = false
-copyright-policy = "https://www.linkedin.com/legal/copyright-policy"
-cp = "https://www.linkedin.com/legal/cookie-policy"
-pp = "https://www.linkedin.com/legal/privacy-policy"
-pp-california = "https://www.linkedin.com/legal/california-privacy-disclosure"
-pp-eu = "https://www.linkedin.com/legal/privacy/eu"
-pp-usa = "https://www.linkedin.com/legal/privacy/usa"
-tos = "https://www.linkedin.com/legal/user-agreement"
-tos-professional-community-policies = "https://www.linkedin.com/legal/professional-community-policies"
+# copyright-policy = "https://www.linkedin.com/legal/copyright-policy"
+# cp = "https://www.linkedin.com/legal/cookie-policy"
+# pp = "https://www.linkedin.com/legal/privacy-policy"
+# pp-california = "https://www.linkedin.com/legal/california-privacy-disclosure"
+# pp-eu = "https://www.linkedin.com/legal/privacy/eu"
+# pp-usa = "https://www.linkedin.com/legal/privacy/usa"
+# tos = "https://www.linkedin.com/legal/user-agreement"
+# tos-crawling = "https://www.linkedin.com/legal/crawling-terms" # "You're not allowed to"
+# tos-professional-community-policies = "https://www.linkedin.com/legal/professional-community-policies"
 
 [com.microsoft]
 has_legaltxt = false
