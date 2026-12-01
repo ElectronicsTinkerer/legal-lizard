@@ -77,7 +77,7 @@ tos-corporate = "https://docs.github.com/api/article/body?pathname=/en/site-poli
 tos-additional-products-and-features = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
 tos-partner-success-offering = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-partner-success-offering-terms"
 tos-community-guidelines = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-community-guidelines"
-tos-community-coc = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-community-code-of-conduct"
+tos-community-code-of-conduct = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-community-code-of-conduct"
 tos-pre-release-license-terms = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-pre-release-license-terms"
 tos-dpa-previews = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-dpa-previews"
 tos-sponsors-additional-terms = "https://docs.github.com/api/article/body?pathname=/en/site-policy/github-terms/github-sponsors-additional-terms"
@@ -139,6 +139,11 @@ pp = "https://policies.google.com/privacy"
 tos = "https://policies.google.com/terms"
 tos-gai = "https://policies.google.com/terms/generative-ai/use-policy?"
 
+[com.microsoft]
+has_legaltxt = false
+pp = "https://www.microsoft.com/en-us/privacy/privacystatement"
+terms-of-use = "https://www.microsoft.com/en-us/legal/terms-of-use"
+
 [com.netflix]
 has_legaltxt = false
 community-guidelines-games = "https://help.netflix.com/legal/gamescommunityguidelines"
@@ -154,6 +159,10 @@ pp = "https://www.spotify.com/us/legal/privacy-policy/"
 privacy-california-notice = "https://www.spotify.com/us/legal/notice-at-collection/"
 tos = "https://www.spotify.com/us/legal/end-user-agreement/"
 user-guidelines = "https://www.spotify.com/us/legal/user-guidelines/"
+
+[com.steampowered]
+has_legaltxt = false
+pp = "https://store.steampowered.com/privacy_agreement/english/"
 
 [com.whatsapp]
 # All the pages are generated via JS. Ugh... Ignoring this one for now.
@@ -193,11 +202,26 @@ tos-developer-ppu = "https://docs.x.com/developer-terms/ppu-agreement.md"
 tos-developer-restricted-use-cases = "https://docs.x.com/developer-terms/restricted-use-cases.md"
 # tos-x-rules = "https://help.x.com/en/rules-and-policies/x-cookies" # Gives 403
 
+[gov.nasa]
+has_legaltxt = false
+pp = "https://www.nasa.gov/privacy/"
+
 [io.itch]
 has_legaltxt = false
 cp = "https://itch.io/docs/legal/cookie-policy"
 pp = "https://itch.io/docs/legal/privacy-policy"
 tos = "https://itch.io/docs/legal/terms"
+
+[org.arxiv]
+# Note: this is not all of arxiv's policies, but I think it's all the "legal-esque" ones.
+has_legaltxt = false
+pp = "https://info.arxiv.org/help/policies/privacy_policy.html"
+tos-code-of-conduct = "https://info.arxiv.org/help/policies/code_of_conduct.html"
+tos-copyright = "https://info.arxiv.org/help/copyright.html"
+tos-identity-affiliation = "https://info.arxiv.org/help/policies/identity_and_affiliation.html"
+tos-moderation = "https://info.arxiv.org/help/moderation/index.html"
+tos-submittal-agreement = "https://info.arxiv.org/help/policies/submission_agreement.html"
+
 
 [org.mozilla]
 has_legaltxt = false
