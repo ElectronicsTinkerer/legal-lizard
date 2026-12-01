@@ -239,6 +239,28 @@ def test_extract_main_content_falls_back_when_empty():
     assert "Hi." in text
 
 
+def test_extract_main_content_keeps_page_wrapped_in_header_class():
+    # Steam wraps the whole page in body class "v6 ... v7menu responsive_page"
+    # and a "responsive_page_frame with_header" div; neither root elements nor
+    # layout wrappers named *header* may be treated as chrome.
+    page = (
+        "<html><body class='v6 widestore v7menu responsive_page'>"
+        "<div class='responsive_page_frame with_header'>"
+        "<div class='responsive_page_menu_ctn mainmenu'><a href='/'>Store</a></div>"
+        "<div class='responsive_page_content'><div class='main_content'>"
+        "<div id='ssa_box'>"
+        "<h1>Privacy Policy Agreement</h1>"
+        "<p>Valve respects the privacy of its visitors and customers.</p>"
+        "<p>We process personal data only as described in this policy.</p>"
+        "</div></div></div></div>"
+        "</body></html>"
+    )
+    text = extract_main_content(page)
+    assert "Valve respects the privacy" in text
+    assert "ssa_box" not in text
+    assert ">Store<" not in text and "Store" not in text
+
+
 def test_extract_main_content_keeps_cookie_policy_page():
     # itch.io wraps legal articles in a class like "name_cookie-policy";
     # "cookie" must not be treated as a chrome (consent banner) marker there.

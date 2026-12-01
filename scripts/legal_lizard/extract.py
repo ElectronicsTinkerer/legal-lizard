@@ -22,10 +22,12 @@ BOILERPLATE_TAGS = [
 BOILERPLATE_ROLES = {"navigation", "banner", "contentinfo", "complementary", "search"}
 
 # Class/id substrings that usually mark chrome rather than content.
+# "header" only counts as chrome as a standalone word: layout wrappers like
+# Steam's "responsive_page_frame with_header" wrap the whole page body.
 BOILERPLATE_CLASS_ID = re.compile(
-    r"(nav|menu|header|footer|sidebar|consent|banner|breadcrumb|"
+    r"(nav|menu|footer|sidebar|consent|banner|breadcrumb|"
     r"skip[-_]?link|skip[-_]?to|modal|popup|advert|ads?\b|social|share|"
-    r"related|recommended|promo)",
+    r"related|recommended|promo|\bheader\b)",
     re.IGNORECASE,
 )
 
@@ -45,6 +47,11 @@ MAIN_CANDIDATES = ["article", "main", '[role="main"]', "#content", ".content", "
 
 
 def _is_boilerplate(tag: Tag) -> bool:
+    if tag.name in ("html", "body", "[document]"):
+        # Never flag the root elements: their class lists describe the whole
+        # page (e.g. Steam's body "v6 ... v7menu responsive_page") and would
+        # decompose everything, including the real article.
+        return False
     if tag.get("role") in BOILERPLATE_ROLES:
         return True
     if tag.get("aria-hidden") == "true":
