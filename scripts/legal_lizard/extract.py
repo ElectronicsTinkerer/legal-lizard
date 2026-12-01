@@ -23,9 +23,17 @@ BOILERPLATE_ROLES = {"navigation", "banner", "contentinfo", "complementary", "se
 
 # Class/id substrings that usually mark chrome rather than content.
 BOILERPLATE_CLASS_ID = re.compile(
-    r"(nav|menu|header|footer|sidebar|cookie|consent|banner|breadcrumb|"
+    r"(nav|menu|header|footer|sidebar|consent|banner|breadcrumb|"
     r"skip[-_]?link|skip[-_]?to|modal|popup|advert|ads?\b|social|share|"
     r"related|recommended|promo)",
+    re.IGNORECASE,
+)
+
+# "cookie" only marks chrome as a standalone word (cookie banner, consent
+# popup), never when it names the content itself, e.g. itch.io's
+# class "name_cookie-policy" on the cookie policy article page.
+COOKIE_CHROME = re.compile(
+    r"\bcookie\b(?![-_ ]?(policy|statement|declaration))",
     re.IGNORECASE,
 )
 
@@ -48,7 +56,8 @@ def _is_boilerplate(tag: Tag) -> bool:
         return True
     classes = " ".join(tag.get("class", []))
     ident = tag.get("id", "") or ""
-    if BOILERPLATE_CLASS_ID.search(f"{classes} {ident}"):
+    haystack = f"{classes} {ident}"
+    if BOILERPLATE_CLASS_ID.search(haystack) or COOKIE_CHROME.search(haystack):
         return True
     return False
 

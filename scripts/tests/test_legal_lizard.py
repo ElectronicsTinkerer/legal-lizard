@@ -239,6 +239,25 @@ def test_extract_main_content_falls_back_when_empty():
     assert "Hi." in text
 
 
+def test_extract_main_content_keeps_cookie_policy_page():
+    # itch.io wraps legal articles in a class like "name_cookie-policy";
+    # "cookie" must not be treated as a chrome (consent banner) marker there.
+    page = (
+        "<html><body>"
+        "<div class='knowledge_base_article_page name_cookie-policy'>"
+        "<div class='content_column'><div class='text_content'>"
+        "<h1>Cookie Policy</h1>"
+        "<p>We use cookies to remember your preferences and keep you signed in.</p>"
+        "<p>You can restrict cookies in your browser settings at any time.</p>"
+        "</div></div></div>"
+        "<div class='cookie_banner'><a href='/accept'>Accept cookies</a></div>"
+        "</body></html>"
+    )
+    text = extract_main_content(page)
+    assert "We use cookies to remember your preferences" in text
+    assert "Accept cookies" not in text
+
+
 def test_load_config_extract_table(tmp_path):
     cfg = tmp_path / "domains.toml"
     cfg.write_text(
