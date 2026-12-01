@@ -224,6 +224,8 @@ This remains true even when you use the profiles feature, although you can add a
 
 - Removing device access to your Netflix account:To remove access to your Netflix account from devices that are logged into the account, visit the “Account” section of our website, locate the “Sign out of all devices” option, and follow the instructions to sign out of your devices. Users of public or shared devices should log out at the completion of each session. If you sell or return a computer or Netflix supported device, be sure to first log out. If you or other users on the account do not maintain the security of your email address, login information, and signed-in devices, or fail to log out a device you sell or return, then others may be able to access your Netflix account, including your personal information.
 
+## Section D: Cookies and other Technologies
+
 We, our Service Providers, Netflix Marketing Providers, and Advertising Companies use cookies, other similar technologies (such as pixel tags), hashed identifiers, and resettable device identifiers for various reasons.
 This section explains the types of technologies used, what they do, and your corresponding choices.
 To choose whether or not to receive cookies and similar technologies, please see the section below “[How can I exercise choice regarding these technologies?](#choice)”
