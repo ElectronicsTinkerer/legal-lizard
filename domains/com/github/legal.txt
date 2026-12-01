@@ -1484,7 +1484,7 @@ We dedicate these Community Guidelines to the public domain for anyone to use, r
 These are only guidelines; they do not modify our [Terms of Service](/en/site-policy/github-terms/github-terms-of-service) and are not intended to be a complete list.
 Under those terms, GitHub retains full discretion to remove any content or terminate any accounts for activity that violates our [Acceptable Use Policies](/en/site-policy/acceptable-use-policies/github-acceptable-use-policies). These guidelines describe when we will exercise that discretion.
 
-== doc: tos-community-coc ==
+== doc: tos-community-code-of-conduct ==
 title: GitHub Community Code of Conduct
 --
 # GitHub Community Code of Conduct
