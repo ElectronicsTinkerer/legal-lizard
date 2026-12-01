@@ -1,0 +1,2107 @@
+== doc: legal-txt ==
+title: legal.txt
+standard: 1.0.0/20261127
+--
+
+== doc: aup ==
+title: Acceptable Use Policy
+--
+# Acceptable Use Policy
+
+You may not use any of Mozilla’s services to:
+
+- Do anything illegal or otherwise violate applicable law,
+
+- Threaten, harass, or violate the privacy rights of others; send unsolicited communications; or intercept, monitor, or modify communications not intended for you,
+
+- Harm users such as by using viruses, spyware or malware, worms, trojan horses, time bombs or any other such malicious codes or instructions,
+
+- Deceive, mislead, defraud, phish, or commit or attempt to commit identity theft,
+
+- Engage in or promote illegal gambling,
+
+- Degrade, intimidate, incite violence against, or encourage prejudicial action against someone or a group based on age, gender, race, ethnicity, national origin, religion, sexual orientation, disability, geographic location or other protected category,
+
+- Exploit or harm children,
+
+- Sell, purchase, or advertise illegal or controlled products or services,
+
+- Upload, download, transmit, display, or grant access to content that includes graphic depictions of sexuality or violence,
+
+- Collect or harvest personally identifiable information without permission. This includes, but is not limited to, account names and email addresses,
+
+- Engage in any activity that interferes with or disrupts Mozilla’s services or products (or the servers and networks which are connected to Mozilla’s services),
+
+- Violate the copyright, trademark, patent, or other intellectual property rights of others,
+
+- Violate any person’s rights of privacy or publicity,
+
+You may not use any Mozilla service in a way that violates this Acceptable Use Policy or any other binding terms, including any license or terms of service, that apply to the particular service.
+You also may not sell, resell, or duplicate any Mozilla product or service without written permission from Mozilla.
+
+These are only examples.
+You should not consider this a complete list, and we may update the list from time to time.
+Mozilla reserves the right to remove any content or suspend any users that it deems in violation of these conditions.
+
+Please also be aware of Mozilla’s [Community Participation Guidelines](https://www.mozilla.org/about/governance/policies/participation/), which address participation in Mozilla communities.
+
+== doc: community-guidelines ==
+title: Mozilla Community Participation Guidelines
+--
+# Mozilla Community Participation Guidelines
+
+## Version 3.1 – Updated January 16, 2020
+
+The heart of Mozilla is people.
+We put people first and do our best to recognize, appreciate and respect the diversity of our global contributors.
+The Mozilla Project welcomes contributions from everyone who shares our goals and wants to contribute in a healthy and constructive manner within our community.
+As such, we have adopted this code of conduct and require all those who participate to agree and adhere to these Community Participation Guidelines in order to help us create a safe and positive community experience for all.
+
+These guidelines aim to support a community where all people should feel safe to participate, introduce new ideas and inspire others, regardless of:
+
+- Background
+
+- Family status
+
+- Gender
+
+- Gender identity or expression
+
+- Marital status
+
+- Sex
+
+- Sexual orientation
+
+- Native language
+
+- Age
+
+- Ability
+
+- Race and/or ethnicity
+
+- Caste
+
+- National origin
+
+- Socioeconomic status
+
+- Religion
+
+- Geographic location
+
+- Any other dimension of diversity
+
+Openness, collaboration and participation are core aspects of our work — from development on Firefox to collaboratively designing curriculum.
+We gain strength from diversity and actively seek participation from those who enhance it.
+These guidelines exist to enable diverse individuals and groups to interact and collaborate to mutual advantage.
+This document outlines both expected and prohibited behavior.
+
+## When and How to Use These Guidelines
+
+These guidelines outline our behavior expectations as members of the Mozilla community in all Mozilla activities, both offline and online.
+Your participation is contingent upon following these guidelines in all Mozilla activities, including but not limited to:
+
+- Working in Mozilla spaces.
+
+- Working with other Mozillians and other Mozilla community participants virtually or co-located.
+
+- Representing Mozilla at public events.
+
+- Representing Mozilla in social media (official accounts, staff accounts, personal accounts, Facebook pages).
+
+- Participating in Mozilla offsites and trainings.
+
+- Participating in Mozilla-related forums, mailing lists, wikis, websites, chat channels, bugs, group or person-to-person meetings, and Mozilla-related correspondence.
+
+These guidelines work in conjunction with our Anti-Harassment/Discrimination Policies[[1]](#note-1), which sets out protections for, and obligations of, Mozilla employees.
+The Anti-Harassment/Discrimination Policy is crafted with specific legal definitions and requirements in mind.
+
+While these guidelines / code of conduct are specifically aimed at Mozilla’s work and community, we recognize that it is possible for actions taken outside of Mozilla’s online or in person spaces to have a deep impact on community health.
+(For example, in the past, we publicly identified an anonymous posting aimed at a Mozilla employee in a non-Mozilla forum as clear grounds for removal from the Mozilla community.) This is an active topic in the diversity and inclusion realm.
+We anticipate wide-ranging discussions among our communities about appropriate boundaries.
+
+## Expected Behavior
+
+The following behaviors are expected of all Mozillians:
+
+### Be Respectful
+
+Value each other’s ideas, styles and viewpoints.
+We may not always agree, but disagreement is no excuse for poor manners.
+Be open to different possibilities and to being wrong.
+Be respectful in all interactions and communications, especially when debating the merits of different options.
+Be aware of your impact and how intense interactions may be affecting people.
+Be direct, constructive and positive.
+Take responsibility for your impact and your mistakes – if someone says they have been harmed through your words or actions, listen carefully, apologize sincerely, and correct the behavior going forward.
+
+### Be Direct but Professional
+
+We are likely to have some discussions about if and when criticism is respectful and when it’s not.
+We *must* be able to speak directly when we disagree and when we think we need to improve.
+We cannot withhold hard truths.
+Doing so respectfully is hard, doing so when others don’t seem to be listening is harder, and hearing such comments when one is the recipient can be even harder still.
+We need to be honest and direct, as well as respectful.
+
+### Be Inclusive
+
+Seek diverse perspectives.
+Diversity of views and of people on teams powers innovation, even if it is not always comfortable.
+Encourage all voices.
+Help new perspectives be heard and listen actively.
+If you find yourself dominating a discussion, it is especially important to step back and encourage other voices to join in.
+Be aware of how much time is taken up by dominant members of the group.
+Provide alternative ways to contribute or participate when possible.
+Be inclusive of everyone in an interaction, respecting and facilitating people’s participation whether they are: Remote (on video or phone) Not native language speakers Coming from a different culture Using pronouns other than “he” or “she” Living in a different time zone Facing other challenges to participate Think about how you might facilitate alternative ways to contribute or participate.
+If you find yourself dominating a discussion, step back.
+Make way for other voices and listen actively to them.
+Understand Different Perspectives Our goal should not be to “win” every disagreement or argument.
+A more productive goal is to be open to ideas that make our own ideas better.
+Strive to be an example for inclusive thinking.
+“Winning” is when different perspectives make our work richer and stronger.
+Appreciate and Accommodate Our Similarities and Differences Mozillians come from many cultures and backgrounds.
+Cultural differences can encompass everything from official religious observances to personal habits to clothing.
+Be respectful of people with different cultural practices, attitudes and beliefs.
+Work to eliminate your own biases, prejudices and discriminatory practices.
+Think of others’ needs from their point of view.
+Use preferred titles (including pronouns) and the appropriate tone of voice.
+Respect people’s right to privacy and confidentiality.
+Be open to learning from and educating others as well as educating yourself; it is unrealistic to expect Mozillians to know the cultural practices of every ethnic and cultural group, but everyone needs to recognize one’s native culture is only part of positive interactions.
+Lead by Example By matching your actions with your words, you become a person others want to follow.
+Your actions influence others to behave and respond in ways that are valuable and appropriate for our organizational outcomes.
+Design your community and your work for inclusion.
+Hold yourself and others accountable for inclusive behaviors.
+Make decisions based on the highest good for [Mozilla’s mission](/en-US/mission/).
+
+## Behavior That Will Not Be Tolerated
+
+The following behaviors are considered to be unacceptable under these guidelines.
+
+### Violence and Threats of Violence
+
+Violence and threats of violence are not acceptable - online or offline.
+This includes incitement of violence toward any individual, including encouraging a person to commit self-harm.
+This also includes posting or threatening to post other people’s personally identifying information (“doxxing”) online.
+
+### Personal Attacks
+
+Conflicts will inevitably arise, but frustration should never turn into a personal attack.
+It is not okay to insult, demean or belittle others.
+Attacking someone for their opinions, beliefs and ideas is not acceptable.
+It is important to speak directly when we disagree and when we think we need to improve, but such discussions must be conducted respectfully and professionally, remaining focused on the issue at hand.
+
+### Derogatory Language
+
+Hurtful or harmful language related to:
+
+- Background
+
+- Family status
+
+- Gender
+
+- Gender identity or expression
+
+- Marital status
+
+- Sex
+
+- Sexual orientation
+
+- Native language
+
+- Age
+
+- Ability
+
+- Race and/or ethnicity
+
+- Caste
+
+- National origin
+
+- Socioeconomic status
+
+- Religion
+
+- Geographic location
+
+- Other attributes
+
+is not acceptable.
+This includes deliberately referring to someone by a gender that they do not identify with, and/or questioning the legitimacy of an individual’s gender identity.
+If you’re unsure if a word is derogatory, don’t use it.
+This also includes repeated subtle and/or indirect discrimination; when asked to stop, stop the behavior in question.
+
+### Unwelcome Sexual Attention or Physical Contact
+
+Unwelcome sexual attention or unwelcome physical contact is not acceptable.
+This includes sexualized comments, jokes or imagery in interactions, communications or presentation materials, as well as inappropriate touching, groping, or sexual advances.
+Additionally, touching a person without permission, including sensitive areas such as their hair, pregnant stomach, mobility device (wheelchair, scooter, etc) or tattoos is unacceptable.
+This includes physically blocking or intimidating another person.
+Physical contact or simulated physical contact (such as emojis like “kiss”) without affirmative consent is not acceptable.
+The sharing or distribution of sexualized images or text is unacceptable.
+
+### Disruptive Behavior
+
+Sustained disruption of events, forums, or meetings, including talks and presentations, will not be tolerated.
+This includes:
+
+- ‘Talking over’ or ‘heckling’ speakers.
+
+- Drinking alcohol to excess or using recreational drugs to excess, or pushing others to do so.
+
+- Making derogatory comments about those who abstain from alcohol or other substances, pushing people to drink, talking about their abstinence or preferences to others, or pressuring them to drink - physically or through jeering.
+
+- Otherwise influencing crowd actions that cause hostility in the session.
+
+### Influencing Unacceptable Behavior
+
+We will treat influencing or leading such activities the same way we treat the activities themselves, and thus the same consequences apply.
+
+## Consequences of Unacceptable Behavior
+
+Bad behavior from any Mozillian, including those with decision-making authority, will not be tolerated.
+Intentional efforts to exclude people (except as part of a consequence of the guidelines or other official action) from Mozilla activities are not acceptable and will be dealt with appropriately.
+
+Reports of harassment/discrimination will be promptly and thoroughly investigated by the people responsible for the safety of the space, event or activity.
+Appropriate measures will be taken to address the situation.
+
+Anyone being asked to stop unacceptable behavior is expected to comply immediately.
+Violation of these guidelines can result in anyone being asked to leave an event or online space, either temporarily or for the duration of the event, or being banned from participation in spaces, or future events and activities in perpetuity.
+
+Mozilla Staff are held accountable, in addition to these guidelines, to Mozilla’s staff Anti-Harassment/Discrimination Policies [[1]](#note-1). Mozilla staff in violation of these guidelines may be subject to further consequences, such as disciplinary action, up to and including termination of employment.
+For contractors or vendors, violation of these guidelines may affect continuation or renewal of contract.
+
+In addition, any participants who abuse the reporting process will be considered to be in violation of these guidelines and subject to the same consequences.
+False reporting, especially to retaliate or exclude, will not be accepted or tolerated.
+
+## Reporting
+
+If you believe you’re experiencing unacceptable behavior that will not be tolerated as outlined above, please use [cpg-report@mozilla.com](mailto:cpg-report@mozilla.com) to report.
+Reports are triaged by the Community Participation Guidelines Response Lead.
+
+After receiving a concise description of your situation, they will review and determine the next steps.
+In addition to conducting any investigation, they can provide a range of resources, from a private consultation to other community resources.
+They will involve other colleagues or outside specialists (such as legal counsel), as needed to appropriately address each situation.
+
+- Additional Resources: [How to Report](/en-US/about/governance/policies/participation/reporting/)
+
+- Questions: [cpg-questions@mozilla.com](mailto:cpg-questions@mozilla.com)
+
+Please also report to us if you observe a potentially dangerous situation, someone in distress, or violations of these guidelines, even if the situation is not happening to you.
+
+If you feel you have been unfairly accused of violating these guidelines, please follow the same reporting process.
+
+### Mozilla Spaces
+
+Each physical or virtual Mozilla space shall have a designated contact.
+
+### Mozilla Events
+
+All Mozilla events will have designated a specific safety guideline with emergency and anti-abuse contacts at the event as well as online.
+These contacts will be posted prominently throughout the event, and in print and online materials.
+Event leaders are requested to speak at the event about the guidelines and to ask participants to review and agree to them when they sign up for the event.
+
+Reports will receive an email notice of receipt.
+Once an incident has been investigated and a decision has been communicated to the relevant parties, all have the opportunity to appeal this decision by sending an email to [cpg-questions@mozilla.com](mailto:cpg-questions@mozilla.com).
+
+## Ask Questions
+
+Everyone is encouraged to ask questions about these guidelines.
+If you are organizing an event or activity, reach out for tips for building inclusion for your event, activity or space.
+Your input is welcome and you will always get a response within 24 hours (or on the next weekday, if it is the weekend) if you reach out to [cpg-questions@mozilla.com](mailto:cpg-questions@mozilla.com). Please [review this change log](https://github.com/mozilla/cpg/blob/master/CHANGELOG.md) for updates to this document.
+
+## License and Attribution
+
+This set of guidelines is distributed under a [Creative Commons Attribution-ShareAlike license](https://creativecommons.org/licenses/by-sa/3.0/).
+
+These guidelines have been adapted with modifications from Mozilla’s original Community Participation Guidelines, the [Ubuntu Code of Conduct](https://www.ubuntu.com/about/about-ubuntu/conduct), Mozilla’s [View Source Conference Code of Conduct](https://viewsourceconf.org/berlin-2016/code-of-conduct/), and the [Rust Language Code of Conduct](https://www.rust-lang.org/conduct.html), which are based on Stumptown Syndicate’s [Citizen Code of Conduct](http://citizencodeofconduct.org/). Additional text from the [LGBTQ in Technology Code of Conduct](http://lgbtq.technology/coc.html) and the [WisCon code of conduct](http://wiscon.net/policies/anti-harassment/code-of-conduct/). This document and all associated processes are only possible with the hard work of many, many Mozillians.
+
+## Modifications to these Guidelines
+
+Mozilla may amend the guidelines from time to time and may also vary the procedures it sets out where appropriate in a particular case.
+Your agreement to comply with the guidelines will be deemed agreement to any changes to it.
+This policy does not form part of any Mozilla employee’s contract of employment or otherwise have contractual effect.
+
+[1] The anti-harassment policy is accessible to paid staff [here](https://mana.mozilla.org/wiki/display/PR/Open+Door+Policy).
+
+== doc: pp ==
+title: Mozilla Privacy Policy
+--
+# Mozilla Privacy Policy
+
+September 9, 2020
+
+## What do we mean by "personal information?"
+
+For us, "personal information" means information which either directly identifies you (like your name, email address, or billing information) or can be reasonably linked or combined to identify you (like an account identification number or IP address). We’ll always tell you what personal information we’re collecting from you.
+See each product’s Privacy Notice for specific details.
+
+Any information that falls outside of this is "non-personal information."
+
+If we store your personal information with information that is non-personal, we will consider the combination as personal information.
+If we remove all personal information from a set of data then the remaining is non-personal information.
+
+## How do we learn information about you?
+
+We learn information about you when:
+
+- you give it to us directly (e.g., when you choose to send us crash reports);
+
+- we collect it automatically through our products and services (e.g., when your Firefox browser checks with us to see if it is up to date);
+
+- someone else tells us information about you (e.g., when Thunderbird works with your email providers to set up your account); or
+
+- when we try and understand more about you based on information you've given to us (e.g., when we use your IP address to customize language for some of our services).
+
+## What do we do with your information once we have it?
+
+When you give us information, we will use it in the ways for which you've given us permission.
+Generally, we use your information to help us provide and improve our products and services for you.
+
+For users in the EU, EEA, Switzerland, and California: see [here](https://support.mozilla.org/kb/information-eu-eea-and-swiss-users) for more information.
+
+## When do we share your information with others?
+
+- When we have asked and received your permission to share it.
+
+- For processing or providing products and services to you, but only if those entities receiving your information are contractually obligated to handle the data in ways that are approved by Mozilla.
+
+- When we are fulfilling our [mission of being open](/about/manifesto/). We sometimes release information to make our products better and foster an open web, but when we do so, we will remove your personal information and try to disclose it in a way that minimizes the risk of you being re-identified.
+
+- When the law requires it. We follow the law whenever we receive requests about you from a government or related to a lawsuit. We'll notify you when we're asked to hand over your personal information in this way unless we're legally prohibited from doing so. When we receive requests like this, we'll only release your personal information if we have a good faith belief that the law requires us to do so. Nothing in this policy is intended to limit any legal defenses or objections that you may have to a third party's request to disclose your information.
+
+- When we believe it is necessary to prevent harm to you or someone else. We will only share your information in this way if we have a good faith belief that it is reasonably necessary to protect the rights, property or safety of you, our other users, Mozilla or the public.
+
+- If our organizational structure or status changes (if we undergo a restructuring, are acquired, or go bankrupt) we may pass your information to a successor or affiliate.
+
+## How do we store and protect your personal information?
+
+We are committed to protecting your personal information once we have it.
+We implement physical, business and technical security measures.
+Despite our efforts, if we learn of a security breach, we'll notify you so that you can take appropriate protective steps.
+
+We also don't want your personal information for any longer than we need it, so we only keep it long enough to do what we collected it for.
+Once we don't need it, we take steps to destroy it unless we are required by law to keep it longer.
+
+## What if we change this privacy policy or any of our privacy notices?
+
+We may need to change this policy and our notices.
+The updates will be posted online.
+If the changes are substantive, we will announce the update through Mozilla's usual channels for such announcements such as blog posts and forums.
+Your continued use of the product or service after the effective date of such changes constitutes your acceptance of such changes.
+To make your review more convenient, we will post an effective date at the top of the page.
+
+## Contact Mozilla
+
+If you want to make a correction to your information, or you have any questions about our privacy policies, please get in touch with:
+
+Mozilla Corporation
+ Attn: Mozilla - Privacy
+ 1875 Mission Street, Suite 103,
+ San Francisco, CA 94103
+ USA
+ [compliance@mozilla.com](mailto:compliance@mozilla.com)
+
+[See here for Data Subject Access Requests.](https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0) If you are under 13, we don’t want your personal information, and you must not provide it to us.
+If you are a parent and believe that your child who is under 13 has provided us with personal information, please contact us to have your child’s information removed.
+
+For product support requests, please [visit our forums](https://support.mozilla.org/).
+
+== doc: pp-account ==
+title: Mozilla Accounts Privacy Notice
+--
+# Mozilla Accounts Privacy Notice
+
+Last updated August 10, 2026
+
+## At Mozilla, we believe that privacy is fundamental to a healthy internet
+
+That’s why we build our products and services, to give you greater control over the information you share online and the information you share with us.
+In this Privacy Notice, we explain what data we process, how we process it, and for what purposes.
+Then, we explain how you can exercise choices about how we process your information.
+
+## How Mozilla processes your data
+
+### To provide you with your Mozilla account
+
+Mozilla accounts allow you to access Mozilla services across devices with a single login.
+To enable this, Mozilla processes your account data, contact data (email address) and authorization data.
+You can also choose to provide additional content data, such as a display name or profile image.
+
+Mozilla also collects [certain data](#bookmark-how-we-use-data), like technical and settings data, to provide the core functionality of Mozilla accounts and its connected services, connect new devices, remember and respect your settings, and provide you with features such as sync, our built-in VPN and Link collections.
+
+If you enable sync, Mozilla receives the information that you sync across devices in encrypted form; this may include Firefox tabs, add-ons, passwords, form autofill information, bookmarks, history, and preferences.
+This encryption is end-to-end: your synced data is encrypted before it ever leaves your browser and can only be decrypted by another sync client with the encryption keys; Mozilla cannot decrypt this information.
+
+When you subscribe to services that require a paid subscription, your payment will be processed in accordance with the [Mozilla Subscription Services Privacy Notice](/privacy/subscription-services/). Mozilla receives a record of your account (including your billing address and the last four digits of your payment method) and the status of your account’s subscription.
+Mozilla does not store your full payment details.
+
+*More details, including how to adjust your data settings:* You can learn more about how to [manage your Mozilla account](https://support.mozilla.org/kb/firefox-accounts-managing-account-data), [how to enable sync](https://support.mozilla.org/kb/sync-firefox-desktop), more details on [how sync works](https://support.mozilla.org/kb/sync) and more details on the [data](https://dictionary.telemetry.mozilla.org/?page%3D1%26search%3Dmozilla%2520accounts) we collect for accounts.
+
+### To provide and improve Mozilla accounts and connected services
+
+We also need to process data to keep Mozilla accounts operational, improve features and performance, and identify, troubleshoot and diagnose issues.
+For this we use technical, location and settings data, as well as interaction and system performance data.
+
+We process technical and interaction data to better understand how you engage with our services, such as your visits to the [Mozilla accounts website](https://accounts.firefox.com/) or our [help pages](https://support.mozilla.org/), dashboards and menu preferences, what products, services, and features you use in connection with your Mozilla account (including your use of Firefox, such as how often you use Firefox and when you last synced your data), what devices you’ve used to engage with us and your interactions with our communications.
+This allows us to understand how people access and use our services, which helps improve our business and the functionality of our services.
+
+When you use connected services, your data will be processed in accordance with the relevant service’s privacy notice:
+
+- [Firefox Browser](/privacy/firefox/)
+
+- [Smart Window](/privacy/smart-window/)
+
+- [Mozilla Subscription Services](/privacy/subscription-services/) for Mozilla VPN, Mozilla Monitor, and Firefox Relay
+
+If a Mozilla account connected service experiences an unexpected issue (for example, a crash) we use a third-party service to collect technical and interaction data such as error messages, device information and application state at the time of the crash, in order to help us diagnose and fix issues in our services.
+
+*More details, including how to adjust your data settings:* You can update your [Mozilla accounts data collection settings](https://support.mozilla.org/kb/firefox-accounts-managing-account-data) at any time. Please see the relevant notice for your data settings in relation to any connected services.
+
+### To provide Firefox Link collections
+
+The Firefox Link collections feature also requires an account.
+If you choose to create Link collections, we will process data about the links and related metadata that you choose to share in order to provide the feature and enforce our [Terms of Service](/about/legal/terms/services/).
+
+### To provide and improve security
+
+Mozilla uses technical and interaction data to help secure access to Mozilla accounts, enable transfer of encrypted data for sync and detect suspicious activity.
+Mozilla also uses a third-party Web Application Firewall to improve protection against web-application and [DDoS](https://en.wikipedia.org/wiki/Denial-of-service_attack) attacks.
+All data stored on Mozilla servers is encrypted.
+
+### To pseudonymize, de-identify, aggregate or anonymize data
+
+As part of the activities outlined in this notice, such as understanding usage of Mozilla accounts and measuring our marketing, we may create pseudonymous, de-identified, aggregated or anonymized data.
+In some cases, we may share or publish aggregated and anonymized data to facilitate research or as part of other lawful business purposes.
+
+### To communicate with you, including when marketing our services
+
+We use your contact data to communicate with you.
+We may contact you for reasons such as to alert you if we detect suspicious activity on your account, to verify changes to your account information, to send you marketing-related communications or to respond to customer support communications, and we may use third-party service providers to manage our communications with you.
+We also process interaction data related to these communications to better understand who has received them, and to make our communications more relevant and useful to you.
+
+### To comply with applicable laws, and identify and prevent harmful, unauthorized or illegal activity
+
+We may also be required to process your personal data to comply with applicable laws and data protection purposes, such as:
+
+- Responding to lawful requests and complying with [legal processes](/about/policy/transparency/), such as responding to subpoenas, investigations, or requests from government authorities. Mozilla requires a valid Legal Process to compel the disclosure of Specific User data to a government.
+
+- Responding to requests to exercise privacy rights, such as your right to access or delete your personal data.
+
+- Identifying, investigating and addressing potential fraudulent activities, or other harmful activities such as illegal activities, cyberattacks or intellectual property infringement (including filing or defending legal claims).
+
+- Performing content moderation and related trust and safety activities.
+
+- Performing internal compliance and security activities, such as audits and enterprise security management.
+
+## How we share your personal data
+
+To provide our services as described above, we may disclose personal data to:
+
+|  |  |
+| --- | --- |
+| Partners, service providers, suppliers and contractors | To perform the purposes listed above, we work with partners, service providers, suppliers and contractors. We have contractual protections in place, so that the entities receiving personal data are contractually obligated to handle the data in accordance with Mozilla’s instructions. [Learn more](https://support.mozilla.org/kb/firefox-subprocessor-list). |
+| Authorities | Mozilla requires a valid Legal Process to compel the disclosure of specific user data to a government. In those instances we may need to disclose the personal data set out in this Notice to law enforcement, government authorities, or similar entities to comply with applicable laws, and to identify and prevent harmful, unauthorized or illegal activity. |
+| Researchers | When we are fulfilling our [mission](/about/manifesto/) of being open, we sometimes release information to make our products better and foster an open web, but when we do, we will do so in a de-identified or aggregated [format](https://wiki.mozilla.org/Data_Publishing). |
+| Mozilla controlled entities and successors | As a global company, we share data across Mozilla-controlled affiliates and subsidiaries. We may also need to disclose personal data as part of a corporate transaction, such as a merger, acquisition, sale of assets or similar transaction. |
+
+## International transfers of data
+
+Mozilla Corporation (and our servers) are based in the United States.
+Because we are a global company, in order to provide the services outlined in this Privacy Notice, the information we collect may be accessed from locations where our people are located and may also be transferred to other jurisdictions as a result of sharing data with our partners.
+Whenever data is transferred across international borders, we ensure we have appropriate mechanisms in place (such as [standard contractual clauses](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en#eu-standard-contractual-clauses) approved by the European Commission and other relevant authorities) to protect your personal data.
+You can contact [dpo@mozilla.com](mailto:dpo@mozilla.com) for information on the safeguards implemented for international transfers, or for copies of the relevant standard contractual clauses.
+
+## How long we keep your data
+
+We only retain your personal data for as long as necessary to fulfill the purposes outlined in this Privacy Notice.
+In general, your account data is retained for as long as your account is active.
+You should note that Mozilla [periodically deletes](https://support.mozilla.org/kb/mozilla-account-deletion-inactivity) accounts that have not been signed in for more than two years (we’ll use reasonable efforts to send you a reminder prior to taking this action).
+
+With regard to the technical, settings and interaction data we collect, we generally maintain this data for up to 25 months, but actual retention periods may vary depending on the type of data and the purpose(s) for which it was collected (for example, we retain your “first opened” date of your account, so we know how long you’ve been a Mozilla account holder). Specific retention periods may also depend on the sensitivity of the data, the context of its collection, your settings and preferences, and our legal or contractual obligations to retain or delete your data, such as for fraud prevention, regulatory compliance, or service continuity.
+Once the retention period expires we securely delete your data, unless otherwise required by law.
+
+If you delete a link or link collection from Firefox Link collections, we may retain associated data for security and abuse prevention purposes.
+Content that is found to violate our [Terms of Service](/about/legal/terms/services/) may be retained indefinitely, to allow us to prevent and assess future abuse.
+
+Our services also use encrypted backup storage as another layer of protection to help recover from potential disasters; data in these environments is put beyond use and only processed for business continuity purposes.
+We may also retain data for extended periods of time on a de-identified or aggregated basis.
+
+## Your rights and choices
+
+### Your rights
+
+You have the right to:
+
+1. Be informed about what data we process about you, why and who it’s shared with (that’s this Notice!)
+
+2. Request a copy of the data we have about you
+
+3. Request portability of your data
+
+4. Request correction of any data we hold about you that is inaccurate or incomplete
+
+5. Have personal data we hold about you deleted (in certain circumstances)
+
+6. In some cases, restrict or object to how we use your personal data
+
+7. Complain to your relevant data protection authority if you have concerns about how we’re handling your personal data. We’d prefer it if you contact us first (via [dpo@mozilla.com](mailto:dpo@mozilla.com)), but you can also reach out to your relevant [EU data protection authority](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en), or search for (and contact) your local data protection authority
+
+To make any of the above requests regarding your personal data, please contact us (Mozilla Corporation) through our [Data Subject Access Request Portal](https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0); we will never discriminate against anyone for exercising their privacy rights.
+If you have any other questions regarding personal data or our privacy practices, please contact us at [compliance@mozilla.com](mailto:compliance@mozilla.com).
+
+If you’re in the UK or EEA, you can also contact our Data Protection Officer at [dpo@mozilla.com](mailto:dpo@mozilla.com), or by mail at:
+
+Bird & Bird DPO Services SRL
+ Avenue Louise 235 b 1
+ 1050 Brussels
+ Belgium
+
+We respond to all requests we receive from individuals wishing to exercise their data protection rights in accordance with applicable data protection laws, and we may need to ask you for additional information to confirm your identity before we can proceed with your request.
+
+### Your choices
+
+You can update your [Mozilla account settings](https://support.mozilla.org/kb/firefox-accounts-managing-account-data) at any time.
+
+## Changes
+
+We may need to change this policy and our notices, in which case the updates will be posted online, we will update the effective date of this notice and may announce the update more prominently through Mozilla's usual channels for such announcements, such as blog posts and forums.
+
+## Data definitions
+
+| Data Type | Description | Examples for Mozilla account users |
+| --- | --- | --- |
+| Account data | This is data related to the management of your Mozilla account, such as registration information. | Account username, display name, Mozilla account ID. |
+| Authentication data | We receive data to secure your accounts, and also create authentication-related data to maintain your account security. | Password hash, tokenData. |
+| Contact data | The email address you provide as part of your account registration, in addition to any other contact data you may choose to provide to us. | Email address, secondary email address, phone number. |
+| Interaction data | This is data about how you engage with our services. | Click counts, event logs, usage data. |
+| Language preference | Your inferred or preferred language (if you provide it in settings) for interacting with our services. | Language. |
+| Location | We infer your location from your IP address at the level of your country, city, or region. | Country code, city. |
+| Settings | These are your preferences or settings as to how the services are provided, such as your privacy preferences. If you have not made any specific choices, these will be the default settings. | Privacy settings, account settings. |
+| System performance data | This is data about how the services are operating on your device. | Timestamps, submission success/failure. |
+| Technical data | This is information about the hardware you are accessing our services from (such as your desktop computer, smartphone or tablet), its configurations and connections. | Device operating system, browser and version, timestamp, locale. |
+| Unique identifiers | These are unique identifiers, which may be created at various times to manage your interactions with the service. | Accounts_id, session_id. |
+
+## Lawful bases
+
+| What we use your data for | What data we process | Our lawful basis |
+| --- | --- | --- |
+| To provide you with your Mozilla account | Technical data Unique identifiers System performance Authorization data Content data Contact data | **Contract** to provide you with the necessary functionality for Mozilla accounts to operate. **Legitimate interest** in providing additional functionality, such as the use of optional avatars and display names. |
+| To provide and improve Mozilla accounts and connected services | Technical data Location Settings data Interaction data Unique identifiers System performance | **Contract** to ensure Mozilla accounts remain operational. **Legitimate interest** in understanding how Mozilla accounts (and connected services) are used, and improving performance, features and stability. |
+| To provide Firefox Link collections | Account data Contact data Interaction data Technical data Unique identifiers Location | **Contract** to provide you with the necessary functionality to utilize the feature, and to enforce our Terms of Use. **Legitimate interest** in understanding how the feature is used, and maintaining and improving the product. |
+| To provide and improve security | Technical data Location Unique identifiers Authorization data Contact data | **Contract** to provide a secure infrastructure to enable Mozilla accounts to operate. **Legitimate interest** in providing additional security measures, such as the ability to use 2-factor authentication. |
+| To pseudonymize, de-identify, aggregate or anonymize data | All data types | **Legitimate interest** in taking privacy-enhancing measures prior to performing analytics or sharing data with partners. |
+| To communicate with you, including marketing our services | Contact information Unique identifiers Interaction data | **Legitimate interest** in providing important account related updates and in promoting our products and services, including sending marketing communications and measuring and improving our marketing campaigns. **Consent**, where required under applicable law (e.g. jurisdictions which require consent to receive marketing communications). |
+| To comply with applicable laws, and identify and prevent harmful, unauthorized or illegal activity | All data types | **Compliance with law** in responding to data subject rights requests, responding to law enforcement requests, managing and protecting our (and our users’) rights, property and/or safety. **Legitimate interest**, where not strictly required by law, to support legal or regulatory processes or requests, preventing fraud and managing and protecting our (and our users’) rights, property and/or safety. |
+
+== doc: pp-firefox ==
+title: At Mozilla, we believe that privacy is fundamental to a healthy internet
+--
+## At Mozilla, we believe that privacy is fundamental to a healthy internet
+
+That’s why we build Firefox, and all our products, to give you greater control over the information you share online and the information you share with us.
+In this Privacy Notice, we explain what data we process, how we process it, and for what purposes.
+Then, we explain how you can exercise choices about how we process your information.
+
+## How is your data used?
+
+### To provide you with the Firefox browser
+
+Mozilla collects [certain data](#bookmark-how-we-use-data), like technical and settings data, to provide the core functionality of the Firefox browser and associated services, distinguish your device from others, remember and respect your settings, and provide you with default features such as [New Tab](https://support.mozilla.org/kb/about-new-tab-page), [PDF editing](https://support.mozilla.org/kb/view-pdf-files-firefox-or-choose-another-viewer), [password manager](https://support.mozilla.org/kb/manage-your-logins-firefox-password-manager) and [Total Cookie Protection](https://support.mozilla.org/kb/introducing-total-cookie-protection-standard-mode). You can further customize your Firefox experience by adjusting your [controls, buttons, and toolbars](https://support.mozilla.org/kb/customize-firefox-controls-buttons-and-toolbars) and adding [features with add-ons](https://support.mozilla.org/kb/find-and-install-add-ons-add-features-to-firefox).
+
+Some Firefox features, like automated [translation](https://support.mozilla.org/kb/website-translation) for web pages and [“alt-text” suggestions when you upload images in your PDFs](https://support.mozilla.org/kb/pdf-alt-text), are powered by artificial intelligence (AI) based on small language models downloaded to your device.
+These operate locally — web page content, PDFs, images and tab URLs stay on your device and are not sent to Mozilla’s servers or used for training purposes without your explicit consent.
+Note that other Firefox features may integrate third-party AI models, as further detailed in this Notice.
+Learn more, including how to [control AI-based features](https://support.mozilla.org/kb/firefox-ai-controls) and models in your settings.
+
+If you choose to use the Smart Window feature, your use of the feature is governed by the [Smart Window Privacy Notice](/privacy/smart-window/), which explains how data is processed in connection with Smart Window.
+
+### To adapt Firefox to your needs
+
+Firefox processes a variety of personal data in a way that does not leave your device, such as browsing history, web form data, temporary internet files, and cookies.
+This means the data stays on your device and is not sent to Mozilla’s servers unless it says otherwise in this Notice.
+If you choose to allow it, your precise location may also be processed for location-related functionality for websites like Google Maps; this data is only accessed from your device by the website(s) you choose to enable it for — it is not sent to Mozilla’s servers.
+
+If you enable the Shake to Summarize feature on a compatible device running a supported operating system that enables on-device intelligence, summaries you request will be created locally on your device.
+Otherwise, when you request a summary, your page content will be sent to a Mozilla server for processing and returned to your device; Mozilla does not store this content or resulting summaries.
+Learn more about Shake to Summarize on [iOS](https://blog.mozilla.org/en/firefox/shake-to-summarize/) and [Android](https://support.mozilla.org/kb/summarize-pages-android).
+
+*More details, including how to adjust your data settings:* Data processed on your device remains in your control. You can [manage your browsing data](https://support.mozilla.org/kb/delete-browsing-search-download-history-firefox) and your [local storage settings](https://support.mozilla.org/kb/storage), or update your [location permissions](https://support.mozilla.org/kb/does-firefox-share-my-location-websites) at any time.
+
+### To provide you with Firefox VPN
+
+If you are signed in to a Mozilla account, you can enable a Firefox feature to conceal your IP address through a proxy server (“VPN”). When enabled, it proxies Firefox network traffic through an intermediary to prevent your network provider from seeing which servers you connect to and to hide your IP address from the sites you visit.
+It does not proxy traffic from other applications on the device, and does not, on its own, make your website browsing fully anonymous.
+Use of VPN may impact your browsing experience, including by serving content not specific to your region.
+
+We use a proxy server operated on our behalf to provide the VPN feature.
+The proxy server does not have access to webpage content or other sensitive information, such as messages or passwords, and does not collect data about the websites you visit or the content of those sites.
+We do process limited technical data (such as the client version, connection status, and device type/operating system) to provide, maintain, and ensure the performance and stability of the service, as well as interaction data to understand usage of the feature and help guide improvements.
+
+### To provide and improve search functionality and suggestions
+
+As you type a search query within Firefox, Firefox offers [search suggestions](https://support.mozilla.org/kb/search-suggestions-firefox) to provide you with faster and more direct access to what you’re looking for.
+Some of the search suggestions come from your search provider (“Search Suggestions”). Others come from Firefox, and are based on information stored on your local device (including recent search terms, open tabs, and previously visited URLs), or content from Mozilla and Mozilla’s partners, including paid sponsors and internet resources like Wikipedia (“Suggestions from Firefox”).
+
+By default, Firefox shows Search Suggestions.
+Suggestion requests — including your real-time search query and technical data — are sent directly to your search provider as you type, and processed according to your search provider’s privacy notice ([linked below](#bookmark-search-pns)). You can turn off Search Suggestions or change your default search provider at any time, as outlined on this [Firefox Support](https://support.mozilla.org/kb/firefox-suggest) page.
+
+Users in the United States and certain other regions will also receive Suggestions from Firefox.
+You can turn these off entirely, or just turn off sponsored Suggestions from Firefox, in your browser settings.
+
+In the United States, Firefox fetches suggestions from Mozilla’s servers as you type your query.
+We use a privacy preserving technology called [OHTTP](https://blog.mozilla.org/en/products/firefox/partnership-ohttp-prio/), which combines encryption and a proxy server to conceal your IP address and other identifying information.
+Your real-time search query, along with technical, interaction, and IP-derived location data are passed through this OHTTP proxy by default before being sent to Mozilla.
+This helps prevent anyone (including Mozilla) from associating your specific query with you, or from combining it with unrelated information about your browsing activity.
+Mozilla processes this data to serve you relevant suggestions, understand how useful the suggestions are to you, and improve the service.
+In some circumstances Mozilla’s partners will receive de-identified search and interaction data, in order to serve relevant suggestions and measure user engagement with suggested content.
+
+Some users — including users in some regions outside the U.S. and U.S.-based users who deselect “retrieve Suggestions from Mozilla as you type” in their settings — will instead receive locally processed results when using the Suggestions from Firefox feature.
+For these users, the suggestions will be served locally, using information stored on your device, in your copy of Firefox.
+Your de-identified click and interaction data for specific query keywords (but not your search query) are sent to Mozilla via OHTTP to conceal your IP address and other identifying information.
+For sponsored suggestions, our partners may receive aggregated information about which of their suggestions are shown and clicked on, but not which users saw the suggestions or which keywords caused those suggestions to be served.
+(If Suggestions from Firefox are unavailable in your region, you will only receive suggestions Search Suggestions).
+
+### To serve relevant content and advertising on Firefox New Tab
+
+Firefox shows content on New Tab, along with advertising to support its development.
+You can turn these off at any time in your browser settings.
+
+We use technical data, language preference, and IP-derived location to serve this content in the correct format (i.e. for mobile vs desktop), language, and relevant location.
+Mozilla collects technical and interaction data, such as the position, size, views and clicks on New Tab content or ads, to understand how people are interacting with our content and to personalize future content, including sponsored content.
+This data may be shared with our advertising partners on an aggregated and/or de-identified basis.
+
+In some regions, we use this data to build models and group users based on common attributes.
+These groupings help us understand how people are interacting with our content and to personalize future content, including sponsored content.
+We use on-device processing and OHTTP to avoid revealing to Mozilla the attributes of any specific user.
+[Learn more](https://support.mozilla.org/kb/firefox-new-tab-personalization).
+
+We also work with advertising providers to deliver relevant sponsored content using programmatic technologies.
+To support this, we may share limited, non-identifying information — such as device type, IP-derived location information, and category of content viewed — to help determine which ads to display.
+We don’t share any information that identifies you.
+You can turn off sponsored content in your New Tab settings at any time.
+
+In some cases, when ads are enabled on New Tab, additional browsing and interaction data (including interactions with our advertisers) may also be processed locally on your device to measure the effectiveness of those ads; the [shortcuts](https://support.mozilla.org/kb/about-new-tab-page#w_shortcuts) feature also uses browsing data locally on your device to select top shortcuts, some of which may be sponsored.
+Any such data will only be shared with Mozilla and/or our advertising partners via our privacy-preserving technologies on an aggregated and/or de-identified basis.
+
+When a user visits a third-party website by clicking an advertisement or link in Firefox, that site may use cookies and other web APIs available to any website to collect data subject to that website’s privacy and/or cookie notices.
+
+You can turn off or customize any of these New Tab features along with their associated data processing in your browser settings ([Desktop](https://support.mozilla.org/kb/customize-your-new-tab-page), [Android](https://support.mozilla.org/kb/customize-firefox-home-screen), [iOS](https://support.mozilla.org/kb/customize-firefox-home-ios)). You can also [disable sponsored content](https://support.mozilla.org/kb/sponsor-privacy) while continuing to use the rest of the features.
+
+### To provide Mozilla accounts
+
+If you sign up for a Mozilla account, we process additional information alongside the data set out in this Notice, such as account details, contact information and sync data, in accordance with the [Mozilla Accounts Privacy Notice](/privacy/mozilla-accounts/).
+
+### To provide AI chatbots
+
+You have the option to use a third-party AI chatbot of your choice to help you with things like summarizing what you’re reading, writing, and brainstorming ideas, subject to that provider’s [terms of use and privacy notice](https://support.mozilla.org/kb/ai-chatbot#w_learn-about-chatbot-providers).
+
+If you choose to enable a chatbot in the sidebar and/or through a shortcut, Mozilla does not have access to your conversations or the underlying content you input into the selected chatbot.
+We do collect technical and interaction data on how this feature is used to help improve Firefox, such as how often each third-party chatbot provider is chosen, how often suggested prompts are used, and the length of selected text.
+
+*More details, including how to adjust your data settings:* You can read more about how to [manage or remove](https://support.mozilla.org/kb/ai-chatbot) AI chatbots in Firefox.
+
+### To provide and enable add-ons (addons.mozilla.org)
+
+You can install add-ons from [addons.mozilla.org](https://addons.mozilla.org) (“AMO”) or from the Firefox Add-ons Manager, which is accessible from the Firefox menu button in the toolbar.
+We process your search queries in the Add-ons Manager to be able to provide you with suggested add-ons.
+If you choose to install any add-ons, Firefox will process technical, IP-derived location, and settings data, and periodically connect with Mozilla’s servers to install and apply the correct updates to your add-ons.
+We also collect technical and interaction data on usage of add-ons, to help improve Firefox.
+
+When you visit the [AMO website](https://addons.mozilla.org/firefox/), Mozilla collects technical and interaction data about your usage of the site in accordance with our [Mozilla Websites, Communications and Cookies](/privacy/websites/) notice.
+
+*More details, including how to adjust your data settings:* Learn [how to remove or enable add-ons](https://support.mozilla.org/kb/disable-or-remove-add-ons). You can also review the [Privacy Notice](/privacy/websites/) for the [add-ons website](https://addons.mozilla.org/firefox/).
+
+### To maintain and improve features, performance and stability
+
+Mozilla runs [studies](https://support.mozilla.org/kb/shield) within Firefox and makes certain [experimental features](https://support.mozilla.org/kb/firefox-labs-explore-experimental-features-firefox) available through Firefox Labs to test different features and ideas before they’re made available to all Firefox users or become part of the core Firefox offering — this allows us to make more informed decisions about what our users want and need.
+This research uses technical, system performance, IP-derived location, settings and interaction data.
+
+We also need to process data to keep Firefox operational, improve features and performance, and identify, troubleshoot and diagnose issues.
+For this we use technical, IP-derived location, and settings data, as well as interaction and system performance data (such as number of tabs open, memory usage or the outcome of automated processes like updates). In the rare situations where the information needed also includes limited browsing data (e.g., Top Level Domain annotations for page-load performance monitoring), it will be transmitted using OHTTP; this helps prevent Mozilla from linking you or your device to the data collected for this purpose.
+
+On desktop and Android, if Firefox encounters an unexpected issue, the [Mozilla Crash Reporter](https://support.mozilla.org/kb/mozillacrashreporter) will also ask if you wish to send us additional information, which may include sites that were open at the time of the crash and other browsing data.
+On Desktop and Android if you opt in to sending us crash reports automatically, we collect this information without prompting you each time; on iOS, crash reports contain less information and are sent automatically to us by default.
+You can change your settings at any time.
+
+*More details, including how to adjust your data settings:* You can [learn more](https://support.mozilla.org/kb/shield) about the studies you’re enrolled in and opt out of all (or a specific) studies at any time, and opt into experimental features through [Firefox Labs](https://support.mozilla.org/kb/firefox-labs-explore-experimental-features-firefox). You can also [learn more](https://support.mozilla.org/kb/technical-and-interaction-data) about the technical and interaction data we process, including how to turn it off.
+
+### To improve security
+
+Because maintaining the latest version of Firefox helps keep you safe against vulnerabilities, desktop versions of Firefox regularly connect to Mozilla’s servers (or another service that you used to install Firefox) to check for software updates; updates for Android and iOS versions of Firefox are managed by Google’s Play Store and Apple’s App Store, respectively.
+
+We also process technical data and settings data to protect against malicious add-ons.
+In addition to these standard processes, we use [Google’s Safe Browsing Service](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work) to protect you from malicious downloads and phishing attacks, and validate webpage and technical data with [Certificate Authorities](https://support.mozilla.org/kb/secure-website-certificate). As part of our work to improve privacy and security for all internet users, we collect technical data via OHTTP, to better understand, prevent and defend against fingerprinting.
+
+For [some Firefox users](https://support.mozilla.org/kb/firefox-dns-over-https), Firefox routes DNS requests to a resolver service that has agreed to Mozilla’s [strict privacy standards for resolvers](https://wiki.mozilla.org/Security/DOH-resolver-policy). This provides added protection from privacy leaks to local networks and also from certain DNS security attacks.
+System logs of your DNS requests are deleted from the service within 24 hours and are only used for the purpose of DNS resolution.
+[Learn more](https://support.mozilla.org/kb/firefox-dns-over-https#w_switching-providers) about DNS over HTTPS.
+
+*More details, including how to adjust your data settings:* [Upgrades and add-ons blocklist](https://support.mozilla.org/kb/how-stop-firefox-making-automatic-connections), [Google’s Safe Browsing Service](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work), [OHTTP](https://blog.mozilla.org/en/products/firefox/partnership-ohttp-prio/).
+
+### To understand usage of Firefox
+
+We process [data](#bookmark-understand-usage) to better understand how you engage with our services, such as how much you use Firefox, your language preference, how often you use our search tools or interact with search suggestions, how fast pages load for you and how many ads or [CAPTCHAs](https://en.wikipedia.org/wiki/CAPTCHA) you see.
+This allows us to measure how people access and use our services, which helps improve our business and the functionality of Firefox.
+
+*More details, including how to adjust your data settings:* You can update your data collection settings for [Desktop](https://support.mozilla.org/kb/share-data-mozilla-help-improve-firefox) and [Mobile](https://support.mozilla.org/kb/mobile-manage-firefox-data-collection-and-privacy) at any time. Note that deselecting “Allow Firefox to send technical and interaction data to Mozilla” will not impact the [Daily Usage Ping](https://support.mozilla.org/kb/usage-ping-settings). This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox; it is not tied to any other data about you and you can opt out in settings.
+
+### To market our services
+
+When you allow us to do so, Firefox sends Mozilla data about the website domain or specific advertising campaign (if any) that referred you to our download page to help us understand and improve our marketing efforts.
+Firefox also shares information with our marketing partners to measure and improve these campaigns; what information is specifically shared varies (depending on how you discovered Firefox and your operating system) but generally includes how you were referred to our download page and whether you actively use Firefox.
+When Firefox is pre-installed on your device, technical and interaction data (your device type and whether Firefox is used) will be sent to our marketing partners, and shared with Mozilla.
+
+*More details, including how to adjust your data settings:* Learn more about what [Campaign Measurement data](https://support.mozilla.org/kb/desktop-attribution-privacy) is collected and shared, and how to opt out. Firefox does not share information like your browsing history, search queries, or saved passwords with marketing technology partners. Mozilla only collects the data necessary to measure and improve our marketing campaigns.
+
+### To pseudonymize, de-identify, aggregate or anonymize data
+
+As part of the activities outlined above, such as understanding usage of Firefox and measuring our marketing, we may create pseudonymous, de-identified, aggregated or anonymized data.
+We use technology that is appropriate to the circumstances, including identifier removal, OHTTP, or [DAP](https://divviup.org/about/) — these help prevent data from being linked to you.
+In some cases, we may share or publish aggregated and anonymized data to facilitate research or as part of the lawful business purposes outlined above (such as sharing aggregated insights with advertising partners).
+
+### To communicate with you
+
+Depending on your settings (and whether or not you have a Mozilla account), we may communicate with you via in-product messaging, send you communications (including marketing-related communications), ask you to participate in research / surveys, or respond to customer support communications.
+You may also reach out to us directly, such as to [report a broken site within Firefox](https://support.mozilla.org/kb/report-breakage-due-blocking#w_what-information-does-mozilla-collect-from-your-report). When you communicate with us via these methods, we will only use the information you share for the purpose you provided it.
+We also process interaction data related to these communications to better understand who has received our service-related announcements (such as new features, updates or security alerts).
+
+When you visit Mozilla’s help pages in connection with Firefox, Mozilla collects technical and interaction data about your usage of our websites in accordance with our [Mozilla Websites, Communications and Cookies](/privacy/websites/) notice to enable us to understand your usage of our support and help pages and improve them.
+
+### To comply with applicable laws, and identify and prevent harmful, unauthorized or illegal activity
+
+We may also be required to process your personal data to comply with applicable laws and protection purposes, such as:
+
+- Responding to lawful requests and complying with [legal processes](/about/policy/transparency/), such as responding to subpoenas, investigations, or requests from government authorities. Mozilla requires a valid Legal Process to compel the disclosure of specific user data to a government.
+
+- Responding to requests to exercise privacy rights, such as your right to access or delete your personal data.
+
+- Identifying, investigating and addressing potential fraudulent activities, or other harmful activities such as illegal activities, cyberattacks or intellectual property infringement (including filing or defending legal claims).
+
+- Performing internal compliance and security activities, such as audits and enterprise security management.
+
+## How we share your personal data
+
+To provide our services as described above, we may disclose personal data to:
+
+|  |  |
+| --- | --- |
+| Partners, service providers, suppliers and contractors | To perform the purposes listed above, we work with partners, service providers, suppliers and contractors. We have contractual protections in place, so that the entities receiving personal data are contractually obligated to handle the data in accordance with Mozilla’s instructions. [Learn more](https://support.mozilla.org/kb/firefox-subprocessor-list). |
+| Authorities | Mozilla requires a valid Legal Process to compel the disclosure of specific user data to a government. In those instances we may need to disclose the personal data set out in this Notice to law enforcement, government authorities, or similar entities to comply with applicable laws, and to identify and prevent harmful, unauthorized or illegal activity. |
+| Researchers | When we are fulfilling our [mission](/about/manifesto/) of being open. We sometimes release information to make our products better and foster an open web, but when we do, we will do so in a de-identified and/or aggregated [format](https://wiki.mozilla.org/Data_Publishing). |
+| Mozilla controlled entities and successors | As a global company, we share data across Mozilla-controlled affiliates and subsidiaries. We may also need to disclose personal data as part of a corporate transaction, such as a merger, acquisition, sale of assets or similar transaction. |
+
+## International transfers of data
+
+Mozilla (and our servers) are based in the United States.
+Because we are a global company, in order to provide the services outlined in this Privacy Notice, the information we collect may be accessed from locations where our people are located and data may also be transferred to other jurisdictions as a result of sharing data with our partners.
+Where applicable, we ensure we have appropriate mechanisms in place (such as [standard contractual clauses](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en#eu-standard-contractual-clauses) approved by the European Commission and other relevant authorities) to protect your personal data.
+You can contact [dpo@mozilla.com](mailto:dpo@mozilla.com) for information on the safeguards implemented for international transfers, or for copies of the relevant standard contractual clauses.
+
+## How long we keep your data
+
+We only retain your personal data for as long as necessary to fulfill the purposes outlined in this Privacy Notice.
+In general, we do not retain personal data for more than 25 months, but actual retention periods may vary depending on the type of data and the purpose(s) for which it was collected (for example, we retain your “first seen” date for the period of your use of Firefox, so we know how long you’ve been a Firefox user). Specific retention periods may also depend on the sensitivity of the data, the context of its collection, your settings and preferences, and our legal or contractual obligations to retain or delete your data, such as for fraud prevention, regulatory compliance, or service continuity.
+Once the retention period expires we securely delete your data, unless otherwise required by law.
+
+Our services also use encrypted backup storage as another layer of protection to help recover from potential disasters; data in these environments is put beyond use and only processed for business continuity purposes.
+We may also retain data for extended periods of time on a de-identified or aggregated basis.
+
+## Your rights and choices
+
+### Your rights
+
+As a Firefox user, you have the right to:
+
+1. Be informed about what data we process about you, why and who it’s shared with (that’s this Notice!)
+
+2. Request a copy of the data we have about you
+
+3. Request portability of your data
+
+4. Request correction of any data we hold about you that is inaccurate or incomplete
+
+5. Have personal data we hold about you deleted (in certain circumstances)
+
+6. In some cases, restrict or object to how we use your personal data
+
+7. Complain to your relevant data protection authority if you have concerns about how we’re handling your personal data. We’d prefer it if you contact us first (via [dpo@mozilla.com](mailto:dpo@mozilla.com)), but you can also reach out to your relevant [EU data protection authority](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en), or search for (and contact) your local data protection authority
+
+To make any of the above requests regarding your personal data, please contact us (Mozilla Corporation) through our [Data Subject Access Request Portal](https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0); we will never discriminate against anyone for exercising their privacy rights.
+If you have any other questions regarding personal data or our privacy practices, please contact us at [compliance@mozilla.com](mailto:compliance@mozilla.com).
+
+If you’re in the UK or EEA, you can also contact our Data Protection Officer at [dpo@mozilla.com](mailto:dpo@mozilla.com), or by mail at:
+
+Bird & Bird DPO Services SRL
+ Avenue Louise 235 b 1
+ 1050 Brussels
+ Belgium
+
+We respond to all requests we receive from individuals wishing to exercise their data protection rights in accordance with applicable data protection laws, and we may need to ask you for additional information to confirm your identity before we can proceed with your request.
+
+Please note that, when you request deletion of your Firefox data, it will be deleted within 30 days of the request (with the exception of Interaction Data, which has a standard retention period of 90 days and is automatically deleted at the end of this period).
+
+### Your choices
+
+You can update your data collection settings for [Desktop](https://support.mozilla.org/kb/manage-firefox-data-collection-privacy-settings) and [Mobile](https://support.mozilla.org/kb/mobile-manage-firefox-data-collection-and-privacy) at any time.
+
+Firefox also provides [Global Privacy Control](https://support.mozilla.org/kb/global-privacy-control) (GPC), which you can enable to automatically notify websites not to sell or share information about your browsing session on that website.
+GPC operates as a “Do Not Sell” mechanism in some US states such as California, Colorado and Connecticut.
+It may also be used to indicate an opt-out of targeted advertising or general request to limit the sale or sharing of your personal data in those jurisdictions, as well as in jurisdictions such as the EU, UK, Nevada, Utah and Virginia.
+
+## Applicability (Firefox version)
+
+This Privacy Notice is for the most recent general release version of Firefox distributed by Mozilla.
+If you obtain Firefox elsewhere, or are running an older version, your copy of Firefox may contain different privacy characteristics.
+
+Mozilla’s pre-release versions of Firefox (which are distributed through channels such as Nightly, Beta, Developer Edition and TestFlight) are development platforms frequently updated with experimental features and studies.
+In addition to the data collection described in this Privacy Notice, these versions by default may send certain types of web activity and crash data to Mozilla (and in some cases to our partners).
+
+## Changes
+
+We may need to change this policy and our notices, in which case the updates will be posted online and we will update the effective date of this notice.
+If the changes are substantive, we will also announce the update more prominently through Mozilla’s usual channels for such announcements, such as blog posts and forums.
+
+## Data definitions
+
+| Data Type | Description | Examples for Firefox users |
+| --- | --- | --- |
+| Technical data | This is information about the hardware you are accessing our services from (such as your desktop computer, smartphone or tablet), its configurations and its connection to Firefox. | Device type, operating system, IP address, ISP (Internet Service Provider). |
+| Settings | These are your preferences or settings as to how the services are provided, such as your privacy preferences or toolbar settings. If you have not made any specific choices, these will be the default settings. | Enhanced Tracking Protection settings, cookie settings, permissions (location, camera, microphone), toolbar customization. |
+| Location | We infer your location from your IP address at the level of your country, city, or region. | Country code, city. |
+| Precise location | Your precise location (within a few feet or meters) | Precise location. |
+| Language preference | Your inferred or preferred language (if you provide it in settings) for interacting with our services. | Language. |
+| Unique identifiers | These are unique identifiers, which may be created at various times to manage your interactions with the service. | Client_id, session_id, cookie identifiers. |
+| System performance data | This is data about how the services are operating on your device. | Memory usage, page rendering speed. |
+| Interaction data | This is data about how you engage with our services, such as how many tabs you have open or what you’ve clicked on. | Click counts, impression data, attribution data, how many searches performed, time on page, ad and sponsored tile clicks. |
+| Browsing data | This is information about websites and URLs you’ve visited. This could include categories of browsing data (travel, shopping, social media), top level domains (example.com) or specific web pages visited. | Browsing category, Top Level Domains (TLDs), specific URLs. |
+| Search data | This is data about the search category, search keywords or search query of terms searched for. | Search category (Food, Travel), keywords (“Boston”), search term (“current weather in Boston”). |
+| Content | When you provide it to us, we may process data such as uploaded images or survey responses. | Uploaded image, bookmarks, comments, survey responses. |
+| Contact data | When you provide it to us, we may process data about how to contact you. | Email address, phone number. |
+
+## Lawful bases
+
+| What we use your data for | What data we process | Our lawful basis | More information, including choosing how you want to share this data in Firefox |
+| --- | --- | --- | --- |
+| To provide you with the Firefox browser | Technical data Location Language preference Settings data Unique identifiers Interaction data | **Contract** to provide you with the necessary functionality for Firefox to operate. **Legitimate interest** in providing additional functionality, accessibility services and a more personalized experience. | You can also learn more about [translation](https://support.mozilla.org/kb/website-translation) and [adding alt-text to images in PDFs](https://support.mozilla.org/kb/pdf-alt-text). |
+| To adapt Firefox to your needs | Any data type | **Legitimate interest** in making the data on your device work for you. | Data processed on your device remains in your control. You can manage your [local storage settings](https://support.mozilla.org/kb/storage) or [clear your browsing history](https://support.mozilla.org/kb/delete-browsing-search-download-history-firefox) at any time. |
+| To provide and improve search functionality | Technical data Location Language preference Settings data Unique identifiers System performance data Interaction data Search data | **Legitimate interest** in providing and improving search functionality, as well as a more personalized search experience and sponsored results. | You can update your [Search settings](https://support.mozilla.org/kb/change-your-default-search-settings-firefox) and [Search suggestion features](https://support.mozilla.org/kb/search-suggestions-firefox), at any time, and learn more about how we [categorize searches](https://blog.mozilla.org/en/products/firefox/firefox-search-update/). |
+| To serve relevant content and advertising on Firefox New Tab | Technical data Location Language preference Settings data Unique identifiers System performance data Interaction data Search data Browsing data | **Legitimate interest** in providing you content that you’re interested in and making sure that the ads you see are relevant (which supports our ability to provide our products and services). | You can read more information about [how to manage your New Tab page](https://support.mozilla.org/kb/customize-your-new-tab-page) including your [data settings](https://support.mozilla.org/kb/sponsor-privacy). You can opt out of having your data processed for personalization or advertising purposes by turning off personalization and/or sponsored content at any time. |
+| To provide Mozilla accounts | See our [Mozilla Accounts Privacy Notice](/privacy/mozilla-accounts/) |  |  |
+| To provide AI chatbots | Technical data Location Settings data Unique identifiers Interaction data | **Consent**, when you choose to enable an AI chatbot. | You can read more about how to [manage](https://support.mozilla.org/kb/ai-chatbot) or [remove](https://support.mozilla.org/kb/ai-chatbot#w_how-to-remove-the-ai-chatbot-shortcut-from-your-firefox-sidebar) AI chatbots in Firefox. |
+| To enable add-ons (addons.mozilla.org, “AMO”), including offering personalized suggestions | Technical data Location Settings data Unique identifiers Interaction data Search data | **Legitimate interest** in providing and understanding usage of the AMO infrastructure, including reviewing add-ons and blocking those known to cause security, stability or performance issues. **Consent**, when you choose to enable a specific Mozilla provided add-on. Data processed by each add-on is governed by their own Privacy Policy. | Learn [how to remove or enable add-ons](https://support.mozilla.org/kb/find-and-install-add-ons-add-features-to-firefox). You can also review the [Privacy Notice](/privacy/websites/) for the [add-ons website](https://addons.mozilla.org/firefox/). |
+| To maintain and improve features, performance and stability | Technical data Location Settings data Unique identifiers System performance data Interaction data Browsing data | **Contract** to ensure that Firefox remains operational. **Legitimate interest** in performing research and measures to improve features, performance and stability. **Consent** when you choose to send us crash reports, which may include browsing data. | You can [learn more](https://support.mozilla.org/kb/shield) about the studies you’re enrolled in and opt out of all (or a specific) studies at any time, and opt into experimental features through [Firefox Labs](https://support.mozilla.org/kb/firefox-labs-explore-experimental-features-firefox). |
+| To improve security | Technical data Location Settings data Unique identifiers System performance data Browsing data (for DNS over HTTPs only) | **Compliance with law** in securing personal data as required under applicable privacy and cybersecurity regulations. **Legitimate interest** in providing additional security measures for all our users and enhancing the overall security of the internet (such as our anti-fingerprinting work). | You can learn more about the [Upgrades and add-ons blocklist](https://support.mozilla.org/kb/how-stop-firefox-making-automatic-connections), [Google’s Safe Browsing Service](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work), [OHTTP](https://blog.mozilla.org/en/products/firefox/partnership-ohttp-prio/). |
+| To understand usage of Firefox | Technical data Location Settings data Unique identifiers Interaction data Content data System performance data Language preference | **Legitimate interest** in understanding how Firefox is used, enabling improvements and performing business functions such as usage reporting and forecasting. **Consent**, where required under applicable law (e.g. when non-essential cookies are used), or where users engage with surveys or voluntarily submit other information. | You can read more detailed information about the information we collect for [Desktop](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/index.html), [Android](https://dictionary.telemetry.mozilla.org/apps/fenix) or [iOS](https://dictionary.telemetry.mozilla.org/apps/firefox_ios). You can update your data collection settings for [Desktop](https://support.mozilla.org/kb/share-data-mozilla-help-improve-firefox) and [Mobile](https://support.mozilla.org/kb/mobile-manage-firefox-data-collection-and-privacy) at any time (note that deselecting “Allow Firefox to send technical and interaction data to Mozilla” will not impact the [Daily Usage Ping](https://support.mozilla.org/kb/usage-ping-settings)). This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox; it is not tied to any other data about you and you can opt out in settings. |
+| To market our services | Technical data Location Language preference Settings data Unique identifiers Interaction data Browsing data System performance data | **Legitimate interest** in promoting our products and services, including sending marketing communications and measuring and improving our marketing campaigns. **Consent**, where required under applicable law (e.g. jurisdictions which require consent to receive marketing communications). | Learn more about what [Campaign Measurement data](https://support.mozilla.org/kb/marketing-data) is collected and shared, and how to opt out. Note: Firefox does not share information like your browsing history, search queries, or saved passwords with marketing technology partners. Mozilla only collects the data necessary to measure and improve our marketing campaigns. |
+| To pseudonymize, de-identify, aggregate or anonymize data | All data types | **Legitimate interest** in taking privacy-enhancing measures prior to performing analytics or sharing data with partners. |  |
+| To communicate with you | Unique identifiers Interaction data Contact data Content data Language preference | **Legitimate interest** in letting you know about improvements or changes to our products or services, as well as reviewing and responding to questions or other requests. |  |
+| To comply with applicable laws, and identify and prevent harmful, unauthorized or illegal activity | All data types | **Compliance with law** in responding to data subject rights requests, responding to law enforcement requests, managing and protecting our (and our users) rights, property and/or safety. **Legitimate interest**, where not strictly required by law, to support legal or regulatory processes or requests, prevent fraud, and manage and protect our (and our users’) rights, property and/or safety. | Learn more about how we respond to [lawful requests](/about/policy/transparency/). |
+
+## Privacy notices for select search providers
+
+[Google](https://policies.google.com/privacy)
+
+[Microsoft (Bing)](https://www.microsoft.com/privacy/privacystatement#mainsearchaimodule)
+
+[DuckDuckGo](https://duckduckgo.com/privacy)
+
+[Amazon.com](https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ)
+
+[eBay.com](https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260)
+
+[Wikipedia](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy)
+
+[Perplexity](https://www.perplexity.ai/hub/legal/privacy-policy)
+
+== doc: pp-firefox-focus-klar ==
+title: At Mozilla, we believe that privacy is fundamental to a healthy internet
+--
+## At Mozilla, we believe that privacy is fundamental to a healthy internet
+
+That’s why we build Firefox Focus and Klar, and all our products, to give you greater control over the information you share online and the information you share with us.
+In this Privacy Notice, we explain what data we process, how we process it, and for what purposes.
+Then, we explain how you can exercise choices about how we process your information.
+
+## How Mozilla processes your data
+
+### To provide you with the Firefox Focus and Klar browser
+
+Focus and Klar process technical and settings data, as well as browsing history, web form data, temporary internet files, and cookies **on your device** to provide the core functionality of the browser, distinguish your device from others, remember and respect your settings.
+This means the data stays on your device unless it says otherwise in this Notice.
+Your browsing data is cleared from your device whenever you close your browser.
+
+Additionally, if you choose to allow it, your precise location may be processed for location-related functionality for websites like Google Maps; this data is only accessed from your device by the website(s) you choose to enable it for — it is not sent to Mozilla's servers.
+You can tap the trash can icon in the toolbar at any time to delete your browsing data or update your [location permissions](https://support.mozilla.org/kb/does-firefox-share-my-location-websites) at any time.
+
+### To provide and improve search functionality
+
+When you perform a search, your search query, device information and location data will be processed by your default search engine (according to their [applicable Privacy Notice](#privacy-notices-for-search-providers)) to provide your search results.
+You can also choose to enable your default search engine to provide search suggestions.
+
+### To maintain and improve performance and stability
+
+If Focus or Klar (on Android) encounters an unexpected issue, the [Mozilla Crash Reporter](https://support.mozilla.org/kb/how-send-crash-report-firefox-android) will ask if you wish to send us information, which may include sites that were open at the time of the crash and other browsing data.
+On iOS, crash reports contain less information and are sent automatically by default; you can [change your iOS settings](https://support.mozilla.org/kb/ios-crash-reports-pref) at any time.
+
+### To improve security
+
+We use [Google’s Safe Browsing Service](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work) to protect you from malicious downloads and phishing attacks, and validate webpage and technical data with [Certificate Authorities](https://support.mozilla.org/kb/secure-website-certificate).
+
+For some users, Focus and Klar route DNS requests to a resolver service that has agreed to Mozilla’s [strict privacy standards for resolvers](https://wiki.mozilla.org/Security/DOH-resolver-policy). This provides added protection from privacy leaks to local networks and also from certain DNS security attacks.
+System logs of your DNS requests are deleted from the service within 24 hours and are only used for the purpose of DNS resolution.
+[Learn more](https://support.mozilla.org/kb/firefox-dns-over-https#w_switching-providers) about DNS over HTTPS.
+
+### To understand usage of Firefox Focus
+
+We collect a minimal amount of technical and interaction data in order to understand how many daily active users Focus has.
+For a technical overview of the data collected in this daily usage ping, see more detail for [Focus on Android](https://dictionary.telemetry.mozilla.org/apps/focus_android/pings/usage-reporting) and [Focus on iOS](https://dictionary.telemetry.mozilla.org/apps/focus_ios/pings/usage-reporting). This data is retained for no more than 25 months, and you can opt out of sending the Daily Usage Ping in your [data collection settings](https://support.mozilla.org/kb/usage-ping-settings) at any time.
+Klar does not collect data on daily active users by default, but Klar users can opt in to sending it in their [data collection settings](https://support.mozilla.org/kb/usage-ping-settings).
+
+You can see more detail about the information we collect for [Focus on Android](https://dictionary.telemetry.mozilla.org/apps/focus_android), [Focus on iOS](https://dictionary.telemetry.mozilla.org/apps/focus_ios), [Klar on Android](https://dictionary.telemetry.mozilla.org/apps/klar_android) or [Klar on iOS](https://dictionary.telemetry.mozilla.org/apps/klar_ios).
+
+## How we share your personal data
+
+To provide our services as described above, we may disclose personal data to:
+
+|  |  |
+| --- | --- |
+| Search Engine Providers | To offer you a variety of search engine providers, we have contractual agreements in place with various search providers. |
+| Mozilla controlled entities and successors | As a global company, we share data across Mozilla-controlled affiliates and subsidiaries. We may also need to disclose personal data as part of a corporate transaction, such as a merger, acquisition, sale of assets or similar transaction. |
+
+## International transfers of data
+
+Mozilla Corporation (and our servers) are based in the United States.
+Because we are a global company, in order to provide the services outlined in this Privacy Notice, the information we collect may be accessed from locations where our people are located and data may also be transferred to other jurisdictions as a result of sharing data with our partners.
+Whenever data is transferred across international borders, we ensure we have appropriate mechanisms in place (such as [standard contractual clauses](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en#eu-standard-contractual-clauses) approved by the European Commission and other relevant authorities) to protect your personal data.
+You can contact [dpo@mozilla.com](mailto:dpo@mozilla.com) for information on the safeguards implemented for international transfers, or for copies of the relevant standard contractual clauses.
+
+## Your rights and choices
+
+### Your rights
+
+You have the right to:
+
+1. Be informed about what data we process about you, why and who it’s shared with (that’s this Notice!)
+
+2. Request a copy of the data we have about you
+
+3. Request portability of your data
+
+4. Request correction of any data we hold about you that is inaccurate or incomplete
+
+5. Have personal data we hold about you deleted (in certain circumstances)
+
+6. In some cases, restrict or object to how we use your personal data
+
+7. Complain to your relevant data protection authority if you have concerns about how we’re handling your personal data. We’d prefer it if you contact us first (via [dpo@mozilla.com](mailto:dpo@mozilla.com)), but you can also reach out to your relevant [EU data protection authority](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en), or search for (and contact) your local data protection authority
+
+To make any of the above requests regarding your personal data, please contact us (Mozilla Corporation) through our [Data Subject Access Request Portal](https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0); we will never discriminate against anyone for exercising their privacy rights.
+If you have any other questions regarding personal data or our privacy practices, please contact us at [compliance@mozilla.com](mailto:compliance@mozilla.com).
+
+If you’re in the UK or EEA, you can also contact our Data Protection Officer at [dpo@mozilla.com](mailto:dpo@mozilla.com), or by mail at:
+
+Bird & Bird DPO Services SRL
+ Avenue Louise 235 b 1
+ 1050 Brussels
+ Belgium
+
+We respond to all requests we receive from individuals wishing to exercise their data protection rights in accordance with applicable data protection laws, and we may need to ask you for additional information to confirm your identity before we can proceed with your request.
+
+### Your choices
+
+You can update your [data collection settings](https://support.mozilla.org/kb/send-usage-data-firefox-mobile-browsers) at any time.
+
+## Applicability (Focus / Klar version)
+
+This privacy notice is for the most recent general release version of Focus or Klar distributed by Mozilla.
+If you obtain Focus or Klar elsewhere, or are running an older version, your copy may contain different privacy characteristics.
+
+## Changes
+
+We may need to change this policy and our notices, in which case the updates will be posted online and we will update the effective date of this notice.
+If the changes are substantive, we will also announce the update more prominently through Mozilla's usual channels for such announcements, such as blog posts and forums.
+
+## Types of data defined
+
+| Data Type | Description | Examples for Focus / Klar users |
+| --- | --- | --- |
+| Technical data | This is information about the hardware you are accessing our services from (such as your desktop computer, smartphone or tablet), its configurations and its connection to Focus / Klar. | Device type, operating system, IP address, ISP (Internet Service Provider). |
+| Settings | These are your preferences or settings as to how the services are provided, such as your privacy preferences or toolbar settings. If you have not made any specific choices, these will be the default settings. | Enhanced Tracking Protection settings, cookie settings, permissions (location, camera, microphone), toolbar customization. |
+| System performance data | This is data about how the services are operating on your device. | Memory usage, page rendering speed. |
+| Location | We infer your location from your IP address at the level of your country, city, or region. | Country code, city. |
+| Precise Location | Your precise location (within a few feet or meters). | Precise location. |
+| Language preference | Your inferred or preferred language (if you provide it in settings) for interacting with our services. | Language. |
+| Unique identifiers | These are unique identifiers, which may be created at various times to manage your interactions with the service. | Client_id, session_id. |
+| Interaction data | This is data about how you engage with our services, such as how many searches you’ve performed. | Click counts, number of searches performed, time on page. |
+| Search data | This is data about the search query searched for. | Search term (“current weather in Boston”). |
+| Browsing data | This is information about websites and URLs you’ve visited. | Specific URLs. |
+
+## Lawful basis
+
+| What we use your data for | What data we process | Our lawful basis |
+| --- | --- | --- |
+| To provide you with the Firefox Focus and Klar browser | Any data type may be processed locally on your device. | **Contract** to provide you with the necessary functionality for Focus and Klar to operate. **Legitimate interest** in making the data on your device work for you. |
+| To provide and improve search functionality | Location Language preference Search data | **Legitimate interest** in providing search functionality. |
+| To maintain and improve features, performance and stability | Technical data Unique identifiers System performance Browsing data | **Consent** when you choose to send us crash reports. |
+| To improve security | Technical data Location Unique identifiers Browsing data (for DNS over HTTPs only) | **Legitimate interest** in providing additional security measures. |
+| To understand usage of Firefox | Technical data Interaction data | **Legitimate interest** in understanding how much Focus is used, enabling business functions such as usage reporting and forecasting. **Consent** when Klar users opt in to sending this data for usage reporting. |
+
+## Privacy notices for search providers
+
+[Google](https://policies.google.com/privacy)
+
+[DuckDuckGo](https://duckduckgo.com/privacy)
+
+[Amazon.com](https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ)
+
+[eBay.com](https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260)
+
+[Wikipedia](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy)
+
+== doc: pp-mdn-plus ==
+title: MDN Plus Privacy Notice
+--
+# MDN Plus Privacy Notice
+
+Version 1.2, Effective November 1, 2023
+
+## At Mozilla, we design products with your privacy in mind.
+
+MDN Plus is a subscription service providing premium functionality.
+MDN Plus is aimed at providing developers with a customized experience on MDN, increasing their productivity and making their day to day more successful.
+
+This privacy notice explains what data MDN Plus collects, shares, and why.
+We also adhere to the [Mozilla Privacy Policy](/privacy/) for how we receive, handle, and share information.
+
+## Things you should know:
+
+### Information we collect
+
+**Mozilla account information.** This service requires a Mozilla account, which provides MDN Plus read-only access to your Mozilla account profile information, for example your user ID, display name, avatar, email address, locale, and active product subscriptions. Learn more about [Mozilla account data practices](/privacy/mozilla-accounts).
+
+**MDN Plus account information.** When you use MDN Plus features, we receive the data required to provide those features to you. For instance, if you set saved pages, we receive your saved pages.
+
+**Location information.** MDN Plus receives your IP address when you sign up for and use the service. We use the IP address in order to approximate your location because MDN Plus is currently only available in certain countries.
+
+**Payment information.** When you subscribe to MDN Plus, you will send payment through one of our third-party payment providers: Stripe, Apple, PayPal, or Google Pay. Mozilla receives a record of your account (including your billing address and the last four digits of your payment method) and the status of your account’s subscription. Mozilla does not store your full payment details.
+
+**Interaction data.** Mozilla receives data about your interactions with MDN Plus, including when you log in and when you make changes to your Mozilla account like changing your email address or product subscriptions.
+
+**Technical data.** Mozilla receives basic information from MDN Plus about the web browser you’re using and the operating system it’s running on. When MDN Plus connects to our servers to authenticate and update your MDN Plus account, your IP address is temporarily collected as part of our server logs.
+
+We use the data to improve performance and stability for our users, and to measure MDN Plus' performance.
+
+MDN Plus doesn’t share any of your data with third parties.
+
+### Data privacy questions?
+
+Much of the information that we store about our Mozilla account users is easily accessible by [signing in to your account](https://accounts.firefox.com/signin), where you can also update your data sharing settings.
+To make requests regarding your personal data, please contact us through our [Data Subject Access Request Portal](https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0).
+
+If you have any other questions regarding our privacy practices, please contact us at compliance@mozilla.com.
+
+We respond to all requests we receive from individuals wishing to exercise their data protection rights regardless of where the individual lives.
+We will honor your request unless a legal requirement prevents us from doing so or a legal exception applies.
+
+Please visit our [forums](https://support.mozilla.org/) for general MDN Plus related support help.
+
+== doc: pp-smart-window ==
+title: Smart Window Privacy Notice
+--
+# Smart Window Privacy Notice
+
+Last updated September 1, 2026
+
+## Smart Window allows you to use AI to enhance your browsing experience
+
+Safety, transparency, privacy, and user choice have always been core to Firefox, and those values also guide the design of its AI-enhanced version, Smart Window.
+
+Smart Window is completely optional and opt-in.
+If activated, it builds on the classic Firefox experience (classic window) by using AI to enhance your browsing experience.
+It allows you to interact with a digital assistant that learns how you use the web, adapts to your preferences, and helps you complete tasks more efficiently.
+To do so, it collects and processes certain information about your browsing activity.
+
+When you use Smart Window, Mozilla processes certain data specifically to provide AI-enhanced features.
+That processing is governed by this Smart Window Privacy Notice, in addition to the [Firefox Privacy Notice](/privacy/firefox/). You can open a Firefox classic window at any time in the File menu of your browser, or toggle between Smart and classic windows using the icon in the top right corner.
+Your use of classic windows will be governed by the [Firefox Privacy Notice](/privacy/firefox/), unless and until you choose to open a new Smart Window.
+
+To the extent there is any inconsistency between the Firefox and Smart Window privacy notices, this notice will govern with respect to Smart Window-related processing.
+Your use of Smart Window is also subject to the [Smart Window Terms of Use](/about/legal/terms/smart-window/) and the [Firefox Terms of Use](/about/legal/terms/firefox/).
+
+You need a Mozilla account to use Smart Window.
+Creating and using that account involves processing additional data — such as account activity and contact information — as described in the [Mozilla Accounts Privacy Notice](/privacy/mozilla-accounts/).
+
+You can choose to use Smart Window with a model endpoint other than those provided by Mozilla by customizing the settings in your Smart Window preferences.
+Note that if you select a model endpoint not offered in the Smart Window interface, your information will be processed by that endpoint and will not be routed through a Mozilla server.
+If that endpoint is operated by a third party, its terms of service and privacy notice will apply.
+
+## How is your data used?
+
+### To create Memories about your activity
+
+Smart Window infers information about you based on your interactions with the assistant and your [Firefox browsing activity](https://support.mozilla.org/kb/smart-window-memories), including websites you have visited.
+This may include activity outside of Smart Window (such as in classic windows), but it does not include activity in Private Windows.
+By default, this information is processed on a Mozilla server to infer your interests, which we call Memories.
+For example, if you search for “vegan restaurants,” chat about vegan recipe substitutions, and submit queries like “are Oreos vegan?,” the assistant may infer an interest in veganism.
+We do not retain this information on our servers after processing.
+Instead, Memories are stored locally on your device and automatically expire after a limited period unless your subsequent activity indicates continued relevance.
+
+You can review or delete a specific Memory in your settings, block all Memories from being used in a particular chat, or remove a specific Memory from a chat and re-run the associated query without it.
+More information about how to manage your Memories can be found [here](https://support.mozilla.org/kb/smart-window-memories).
+
+### To provide the Smart Window assistant
+
+The assistant feature lives in your Smart Bar, and can help improve your searches, answer questions, retrieve pages you have visited in classic or Smart Windows, and make information on the web easier to consume.
+When you ask it to do so, it can also perform certain actions on your behalf, such as closing or organizing your open tabs.
+To provide these features, the assistant processes your query and, where relevant to your request, browsing context and stored Memories.
+When you submit a query in the Smart Bar, the assistant uses a local (on-device) intent classification model to determine whether the query is best addressed by a **chat** or a **search**.
+
+If your query is classified as a chat, the assistant will leverage any potentially relevant stored Memories or browsing context to tailor the prompt.
+For example, if your query relates to your past browsing activity (such as “what were the ingredients of that chicken pasta recipe I saw yesterday?” or “compare the five different black sneakers I looked at last week”), the assistant may review limited browsing data from your history — namely page titles and URLs — to identify potentially relevant content, access those pages in the background, and incorporate relevant content from those pages into the proposed prompt.
+You can exclude specific pages by deleting them from your history or bookmarks or, when the assistant’s search is limited to open tabs, by closing the relevant tab.
+
+Where your query appears to contain location-related information, the assistant may infer your location to further personalize prompts.
+
+The assistant sends the full prompt (including your query, any relevant Memories, and any additional relevant browsing context) to a Mozilla server.
+
+Upon receipt, Mozilla forwards the request to a third-party large language model (LLM) on your behalf.
+The LLM receives the request from Mozilla, not directly from you, and sees a Mozilla IP address rather than your own.
+The request includes only the information needed to generate a response or perform the requested action.
+Additional information about our LLM partners, and how you can select which LLM you use, is available [here](https://support.mozilla.org/kb/smart-window-models).
+
+The LLM provides a response based on information in its knowledge base and information included in the prompt.
+Where it does not have sufficient information in its knowledge base, Mozilla calls our search index partner on your behalf to review the query and returns any response to the assistant.
+The request does not include personal identifiers that link the query to you.
+
+We share that response with you in the chat, along with the specific Memories included in the prompt.
+You can then choose to disable Memories and re-run the prompt without them, continue or close the chat, or initiate a broader web search.
+
+If the assistant cannot provide a satisfactory response or classifies your query as a **search**, it may tailor your query using relevant Memories, browser context, or chat history to help find the information you seek.
+Once submitted, your search provider will process that query in accordance with its own Privacy Notice.
+
+### To maintain and improve features, performance and stability
+
+We also process data to keep Smart Window operational, improve features and performance, and identify, troubleshoot, and diagnose issues, including feedback you choose to provide us with about the assistant.
+Mozilla never retains chat logs without your permission.
+
+We designed Smart Window to give users access to new, innovative features as soon as they become available and we may offer experimental Smart Window features on a temporary basis.
+Some experiments may involve additional processing of technical, system performance, location, settings, interaction and browsing data to assess usage, functionality, stability, and other concerns.
+Where an experiment would involve material changes to how we process your information, we will provide notice of those changes as described below.
+
+## Changes
+
+Mozilla aims to remain at the forefront of AI browser technology and may update Smart Window and this notice by posting those changes online and updating the effective date of this notice.
+If the changes are substantive, we will also announce the updates more prominently through Mozilla's usual channels for such announcements, such as through an in-product notification.
+
+## Lawful bases
+
+Smart Window’s lawful basis table defines terms as laid out in the [Firefox Privacy Notice](/privacy/firefox/#notice).
+
+| What we use your data for | What data we process | Our lawful basis | More information, including choosing how you want to share this data in Firefox |
+| --- | --- | --- | --- |
+| To create Memories about your activity | Settings Browsing data Search data Content | **Consent** when you ask Smart Window to remember things about you, or deliberately provide it with certain pieces of information. **Legitimate interest** in providing additional functionality, and a more personalized experience. | Memories are stored locally on your device, and remain within your control. You can [turn off Memory creation, or delete specific Memories](https://support.mozilla.org/kb/smart-window-memories) at any time. |
+| To provide the Smart Window assistant | Location Language preference Unique identifiers Interaction data Browsing data Search data Content | **Contract** to provide you with the necessary functionality for Smart Window to operate. **Consent** when processing is necessary to perform specific tasks that you have requested. **Legitimate interest** in providing additional functionality and a personalized experience. | [You can choose which AI model powers the assistant](https://support.mozilla.org/kb/smart-window-models), and can switch models at any time, or can [customize](https://support.mozilla.org/kb/smart-window-byom) Smart Window with your own model. Mozilla does not train models on your Smart Window interactions, and works to protect your data, as described [here](https://support.mozilla.org/kb/smart-window-safety). |
+| To maintain and improve features, performance and stability | Technical data Location Settings data Unique identifiers System performance data Interaction data Browsing data Content | **Contract** to ensure that Smart Window continues to function as intended. **Legitimate interest** in improving features, performance and stability. **Consent** when you choose to share chat logs or browsing data to help us identify, troubleshoot and diagnose issues, or improve the Smart Window product. | You [can choose to share feedback](https://support.mozilla.org/kb/smart-window-user-feedback) about Smart Window, including sharing chat logs for human review. We never review this data without your consent. |
+
+== doc: pp-subscription-services ==
+title: Mozilla Subscription Services | Privacy Notice
+--
+# Mozilla Subscription Services | Privacy Notice
+
+Effective December 17, 2025
+
+## At Mozilla, we design products with your privacy in mind.
+
+**Mozilla VPN** protects your device’s internet connections. Mozilla partners with Mullvad to privately and securely encrypt your internet traffic.
+
+**Mozilla Monitor** can monitor to see if any of your accounts have been in known data breaches. In some regions, it can also help you scan for and remove your information from places around the web.
+
+**Firefox Relay** protects your identity with secure email and, in some regions, phone masking. Our secure and easy to use email and phone masks help keep your identity private so you can sign up for new accounts anonymously, stop spam texts and junk calls, and get only the emails you want in your inbox.
+
+This privacy notice explains what data Mozilla VPN, Mozilla Monitor and Firefox Relay collect, share, and why.
+We also adhere to the [Mozilla Privacy Policy](/privacy/) for how we receive, handle, and share information.
+
+## Things You Should Know
+
+**Mozilla account information.** These services require a Mozilla account, which sends Mozilla your email address, locale, and IP address. Learn more about [Mozilla Account data practices](/privacy/mozilla-accounts/).
+
+**Payment information.** When you subscribe to services that require a paid subscription, you will send payment through one of our third-party payment providers: Stripe, Apple, PayPal, or Google Pay. Mozilla receives a record of your account (including your billing address and the last four digits of your payment method) and the status of your account’s subscription. Mozilla does not store your full payment details.
+
+### Mozilla VPN
+
+**Interaction data.** Interaction data collection is disabled by default. If you opt in, Mozilla will receive data about your interactions with Mozilla VPN. For example, we would be able to know things like if you’ve excluded any Apps from protection (but not which ones), in how many devices you are using your Mozilla VPN Subscription, and whether or not you’ve enabled the ads blocking feature. For a full review of our telemetry, you can learn more in [VPN interaction data](https://dictionary.telemetry.mozilla.org/apps/mozilla_vpn). We use interaction data to improve performance and stability for our users, and to measure the services’ performance.
+
+In addition, to help understand the effectiveness of our marketing campaigns, Mozilla may receive your IP address in addition to campaign data and referral data like what ad campaigns you engaged with and your operating system, device type, device identifiers, and operating system version.
+Mozilla shares this with Adjust, but we do not share or store your IP address.
+Read the [Adjust documentation](https://github.com/mozilla-mobile/mozilla-vpn-client/blob/main/src/adjust/adjust.md).
+
+**Technical data.** Across the services, your IP address is temporarily collected as part of our server logs for 90 days. For VPN, Mozilla also receives information about the installed version of your Mozilla VPN client software, and the devices they are installed on, including their operating systems and hardware configuration. We use technical data to improve performance and stability for our users, and to measure the services’ performance.
+
+In addition, if you have provided consent to data collection within the application, our partner Sentry.io will receive technical data for error and performance monitoring purposes.
+Learn more at [Sentry.io’s Privacy Policy](https://sentry.io/privacy/).
+
+**Location data.** Mozilla receives your IP address when you sign up for and use the service(s) and it is collected as part of our servers logs for 90 days; we use the IP address in order to approximate your location because Mozilla Subscription Services availability, pricing and offers may depend on your country. We also use it for fraud and abuse prevention purposes across our products.
+
+**Network data.** When you activate Mozilla VPN, it will encrypt your internet traffic and send it to Mullvad. No logs of your network activity are maintained by either Mozilla nor our partner Mullvad when you’re using the Mozilla VPN service in any circumstance. Learn more at [Mullvad’s Privacy Policy](https://mullvad.net/help/no-logging-data-policy/).
+
+### Mozilla Monitor
+
+**Interaction data.** Mozilla receives data about your interactions with the services. For instance, when you log in and out and the preferences you set; learn more about [Monitor interaction data](https://dictionary.telemetry.mozilla.org/apps/monitor_frontend). More generally, Mozilla may also use cookies, device information, and IP addresses, along with clear GIFs, cookies and third party services to help us understand in the aggregate how users engage with our products, services, communications, websites, online campaigns, snippets, devices, and other platforms. We use:
+
+- [HaveIbeenpwned.](https://haveibeenpwned.com/) HaveIbeenpwned receives a hashed version of your email address in order to perform a scan of where your personal data may have been compromised. HaveIbeenpwned keeps this personal data to continuously scan for new breaches; you can request removal of your email address from HaveIbeenpwned via their [opt-out mechanism](https://haveibeenpwned.com/OptOut).
+
+- [Amazon Web Services (AWS).](https://aws.amazon.com/privacy/) Mozilla Monitor uses AWS so as to be able to email you in connection with the Mozilla Monitor Service, which includes Full Reports, Breach Alerts, and Safety Tips. This data will be deleted when you unsubscribe from your Monitor subscription.
+
+- [Formstack.](https://www.formstack.com/) Mozilla Monitor uses Formstack to capture feedback optionally provided by users. For information on Formstack’s privacy practices, see the [Formstack Privacy Policy](https://www.formstack.com/legal).
+
+- [Google Analytics.](https://marketingplatform.google.com/about/analytics/) Mozilla Monitor uses Google Analytics to obtain metrics on how users engage with our websites. This helps us to improve site content. For more information about how Google uses your personal information, please visit [Google Analytics’ Privacy & Security](https://support.google.com/analytics/topic/2919631?&ref_topic=1008008&sjid=14989286036636170427-NA). You can install the [Google Analytics Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout) to prevent data collection about your visits to the Service and prohibit data transmission to Google Analytics.
+
+### Firefox Relay
+
+**Interaction data.** Mozilla receives data about your interactions with Firefox Relay, for instance, when you log in and out and the preferences you set. Learn more about [Relay interaction data](https://github.com/mozilla/fx-private-relay/blob/main/METRICS.md); you can opt out of this collection by turning on the [Do Not Track (DNT)](https://support.mozilla.org/kb/how-do-i-turn-do-not-track-feature) feature in your browser.
+
+More generally, Mozilla may also use cookies, device information, and IP addresses, along with cookies and third party services to help us understand in the aggregate how users engage with our products, services, communications, websites, online campaigns, snippets, devices, and other platforms.
+We use:
+
+- Google Analytics, which places a cookie on your device, to obtain metrics on how users engage with our websites. This helps us to improve site content. To prevent Google Analytics from collecting data about your use of Mozilla Monitor, you can install the [Google Analytics Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout).
+
+**Technical data.** Mozilla receives basic information about the installed version of your Relay Add-on software, and the device they are installed on, including the operating system and hardware configuration. Across the services, your IP address is temporarily collected as part of our server logs for 90 days. We use technical data to improve performance and stability for our users, and to measure the services’ performance.
+
+**Location data.** Mozilla receives your IP address when you sign up for and use the service(s). We use the IP address in order to approximate your location because Mozilla Subscription Services availability, pricing and offers may depend on your country. We also use your IP address for fraud and abuse prevention purposes across our products.
+
+**Firefox Relay email messages.** To send and forward your email messages from your masked email address(es) to your primary email address, Firefox Relay processes your email messages. We do not read or store the content of any of your messages. In the event that an email cannot be delivered to you, we will keep it on our servers and delete it after it has been delivered (in no event will we hold onto it for more than three days). If you use the feature to block promotional emails, the service will check email headers to determine whether the email should be blocked.
+
+**Firefox Relay masks (and where you use them).** Mozilla maintains a copy of your account information to provide the service, in particular to associate your primary email address with your masked email address(es). If you create a custom mask, Mozilla stores it in order to forward emails to it. Mozilla stores the site where you created the mask, sites where you subsequently use the mask, and any labels associated with the mask in order to ensure that your masks are easily findable when you’re ready to use them. Learn how to [enable and disable these features](https://relay.firefox.com/faq).
+
+**Firefox Relay phone calls and text messages.** To send and forward your phone calls and text messages, Firefox Relay processes your phone number and text messages. We store a log of the phone numbers you’ve contacted through Relay in order to show your call and text logs, send text replies and block phone numbers. We do not monitor or store the content of phone calls you make through Firefox Relay. Learn how to [enable and disable these features](https://relay.firefox.com/faq).
+
+**Information we share.** Firefox Relay shares information with third parties to provide the service to you. Mozilla has contracted with these companies requiring them to protect your information. Here’s who we use to support Firefox Relay:
+
+- **[Amazon Web Services.](https://aws.amazon.com/privacy/)** Amazon Web Services (AWS) is a cloud-computing platform. Firefox Relay uses AWS to receive emails sent to your masked email address(es) and to forward them to the primary email address associated with your Mozilla account. Only Mozilla knows the association between your primary email address and your masked email address(es).
+
+- **[Twilio.](https://www.twilio.com/en-us/legal/privacy)** Twilio receives your phone number, your phone mask, and the phone numbers that you exchange phone calls and text messages with. Twilio also receives the content of text messages you send and receive through Firefox Relay and Mozilla has set the Twilio service to delete its records of the text messages you send and receive through Firefox Relay after 7 days.
+
+## Other Information You Should Know
+
+You can learn more about [managing your data](https://support.mozilla.org/kb/firefox-accounts-managing-account-data) and how to [enable or disable sync](https://support.mozilla.org/kb/how-do-i-set-sync-my-computer). Also, much of the information that we store about our Mozilla account users is easily accessible by [signing in](https://accounts.firefox.com/signin) to your account, where you can also update your [data sharing settings](https://accounts.firefox.com/settings/). To make requests regarding your personal data, please contact us through our [Data Subject Access Request Portal](https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0).
+
+If you have any other questions regarding personal data or our privacy practices, please contact us at compliance@mozilla.com.
+
+We respond to all requests we receive from individuals wishing to exercise their data protection rights regardless of where the individual lives.
+We will honor your request unless a legal requirement prevents us from doing so or a legal exception applies.
+
+Please visit our [forums](https://support.mozilla.org/) for general support help.
+
+== doc: pp-thunderbird ==
+title: Thunderbird Privacy Notice
+--
+# Thunderbird Privacy Notice
+
+Last updated May 9, 2025
+
+The Thunderbird Desktop, Thunderbird for iOS, Thunderbird for Android, and K-9 Mail applications (together, “Thunderbird”) allow users to privately integrate and manage their online communications.
+K-9 Mail is a variant of Thunderbird for Android.
+All references to “Thunderbird” or “Thunderbird for Android” apply equally to K-9 Mail.
+
+This Privacy Notice explains what data Thunderbird collects and shares, and why.
+We also adhere to the [Mozilla Privacy Policy](/privacy/) for how we receive, handle, and share information.
+
+This privacy notice is for the most recent general release version of Thunderbird distributed by MZLA Technologies Corporation (a subsidiary of Mozilla Foundation). If you obtain Thunderbird elsewhere, or are running an older version, your copy of Thunderbird may contain different privacy characteristics.
+
+## Thunderbird Collects Data To:
+
+### Improve Performance, Stability, and Functionality For Our Users
+
+Thunderbird sends telemetry about your interactions with Thunderbird to us.
+There are two types of telemetry data: interaction data and technical data.
+
+**Interaction data**: Thunderbird receives measurements about how you use Thunderbird and how well it’s working, such as, whether calendars and filters are being used, and how many email accounts a user has.
+
+**Technical data**: Thunderbird also receives environment data from your device, such as, application version, hardware configuration, device operating system, and language preference. When Thunderbird sends technical data to us, your IP address is temporarily collected as part of our server logs.
+
+We use this information to make better decisions on which features should remain included or need to be changed, identify improvements for new features we implement, and find other ways to improve Thunderbird for all our users.
+Read the telemetry documentation for [Thunderbird Desktop](https://support.mozilla.org/kb/thunderbird-telemetry) or [Thunderbird Mobile](https://support.mozilla.org/kb/thunderbird-mobile-telemetry) to learn how to opt-out of this data collection.
+Mozilla’s [data dictionary](https://dictionary.telemetry.mozilla.org/) contains information on some of the data points collected.
+
+### Set-Up, Configure, and Process Your Email
+
+Thunderbird collects your email domain and other technical data to set-up and configure your email account.
+Other information, like your name, your email messages, and your account’s address book are stored and processed locally on your device and never sent to us.
+Learn more [here](https://support.mozilla.org/kb/automatic-account-configuration).
+
+**Email domain**: Thunderbird receives your email address domain. Your full email address is never processed or stored on our servers (unless you choose to share it when you send a crash report).
+
+**Sending Email**: When using Thunderbird to send an email, you can choose recipients from your contacts. You may optionally attach data such as photos, videos, and audio files to your message. This data is exchanged via your email server between you and the recipient of your email and is never shared with us.
+
+**Technical data**: Thunderbird also receives information about the application’s version and device operating system. When Thunderbird sends technical data to us, your IP address is temporarily collected as part of our server logs.
+
+### Set Up and Configure Your Calendar (Desktop Only)
+
+Thunderbird collects the domain for your email/calendar, as well as technical data to set up and configure your calendar.
+Other information, like your name, your calendar events, and event attendees are stored and processed locally on your computer and never sent to us.
+If you are using a remote calendar such as Google, Microsoft, or Apple, calendar content is solely shared with the respective calendar provider and anyone you specifically choose to send appointments to.
+Calendar contents and personal data are used only to display and enable you to use your calendar in Thunderbird.
+
+### Set Up and Schedule Calendar Appointments with Thunderbird Appointment
+
+With Thunderbird Appointment, you can allow others to schedule appointments on your calendar.
+
+You can connect your Google, Microsoft, or Apple calendar to Thunderbird Appointment to assist with scheduling.
+
+If you choose to connect your Apple Calendar, Microsoft 365, or Google Calendar to Thunderbird Appointment, we will receive basic information about your calendar invites such as the title, date, stated location, the name and emails of the attendees, and any text in the appointment to display them within Thunderbird Appointment and allow you to invite others to schedule time in your calendar.
+We will receive technical and interaction data about your interactions with this feature such as how many events you create, whether you have connected to a Google, Microsoft, or Apple account.
+
+We will only use your data to provide and improve the Thunderbird Appointment service.
+
+### Review Crash Reports
+
+#### Thunderbird Desktop
+
+If Thunderbird crashes, we will ask you to share a report with more detailed information about the crash, but you always have the choice to decline.
+Thunderbird uses the information in the crash report to diagnose and correct the problem that caused the crash.
+
+**Sensitive data**: Crash reports include a “dump file” of Thunderbird’s memory contents at the time of the crash, which may contain data that identifies you or is otherwise sensitive to you.
+
+**Webpage data**: Crash reports include any active URLs at time of crash.
+
+**Add-on data**: Crash reports include a list of all add-ons that you were using at the time of the crash, and the time since: the start-up of the program, the last crash, and the last install.
+
+**Technical data**: Crash reports include data on why Thunderbird crashed and the state of device memory and execution during the crash. When Thunderbird sends technical data to us, your IP address is temporarily collected as part of our server logs.
+
+**Email address**: If you choose, crash reports include your email address.
+
+Read the full documentation [here](https://support.mozilla.org/kb/mozilla-crash-reporter-tb).
+
+#### Thunderbird Mobile
+
+Crash reports and related analytics may be collected by app store providers for apps distributed through their platforms.
+This data collection is carried out by the platform providers and may be shared with us subject to their terms.
+We do not control or manage the data collection practices of these third parties.
+To adjust your data preferences, please refer to the privacy settings and documentation provided by your app store provider.
+
+### Improve Security for Our Users Everywhere
+
+**Technical data for updates**: To ensure you have the most up-to-date version of the product, Thunderbird Desktop checks for updates by periodically connecting to Thunderbird’s servers. Your application version, language, and device operating system are used to apply the correct updates. [Learn more](https://support.mozilla.org/kb/thunderbird-makes-unrequested-connections#w_auto-update-checking).
+
+**Technical data for add-ons blocklist**: To help to protect you from any malicious add-ons, Thunderbird Desktop periodically checks for blocklisted add-ons. Your Thunderbird version and language, device operating system, and list of installed add-ons are needed to apply and update the add-ons blocklist. [Learn more](https://support.mozilla.org/kb/thunderbird-makes-unrequested-connections#w_extension-blocklist-updating).
+
+### Install and Update Add-Ons (Desktop Only)
+
+You can install add-ons for Thunderbird Desktop from addons.thunderbird.net or from the Thunderbird Add-ons Manager, which is accessible by clicking on Tools > Add-ons.
+To keep your installed add-ons up to date—like add-on descriptions, download counts, and ratings—the Thunderbird application periodically connects to our servers to install any updates.
+
+**Search queries**: If you enter keywords into the search field for the Add-ons Manager, those keywords will be sent to Thunderbird to perform the search.
+
+**Interaction data**: We receive aggregate data about visits to the Thunderbird website and the Add-ons Manager in Thunderbird, as well as interactions with content on those pages. Read about data practices on [Mozilla websites](/privacy/websites/).
+
+**Technical data for updates**: Thunderbird periodically connects to our server to install updates to add-ons. Your installed add-ons, application version, language, and device operating system are used to apply the correct updates. When Thunderbird sends technical data to us, your IP address is temporarily collected as part of our server logs.
+
+## Use of OAuth Information
+
+OAuth is a secure authorization protocol that allows third-party applications to access resources without sharing login credentials.
+Thunderbird uses OAuth to connect with certain email or calendar providers that mandate or prefer its use, such as Google, Yahoo and Microsoft.
+
+OAuth authentication and user data synchronization occur directly between Thunderbird and the respective service provider over an encrypted connection, without involving any Mozilla-operated services.
+Mozilla does not collect, access, retain, or store any sensitive information exchanged during this process.
+
+Data protection on your device:
+
+- Login credentials are not stored on your device; instead, they are exchanged for OAuth tokens. These tokens, along with your email and calendar data, are secured within the application sandbox (on Android), the secure key storage (on iOS), or confined within your user profile (on Desktop). Additional security measures such as operating system level full disk encryption increase the security of your data.
+
+- Email and calendar data reside solely on your device for the duration required to operate Thunderbird. This includes sensitive user data associated with your Apple Calendar, Microsoft 365 or Google Calendar.
+
+- Thunderbird does not share OAuth tokens, email contents, calendar events, contact lists, or account details with third parties, except as necessary to provide the services requested by the user (e.g., sending an email or scheduling a calendar event).
+
+Retention and deletion:
+
+- OAuth tokens are stored only as long as necessary to maintain the authorized connection.
+
+- When you remove an account, all associated sensitive user data and OAuth tokens are immediately deleted from your device.
+
+- On Thunderbird Desktop, the OAuth tokens are retained until manually deleted in the password manager.
+
+- If you revoke Thunderbird’s access to your account via your OAuth provider’s account settings (e.g., Google security settings), Thunderbird will be unable to refresh the connection. Locally stored data will remain on your device until you remove the account from Thunderbird.
+
+## Thunderbird May Disclose Information To:
+
+**Mozilla Affiliates**: Thunderbird is a project of MZLA Technologies Corporation, a subsidiary of Mozilla Foundation and an affiliate of Mozilla Corporation, and as such, shares some of the same infrastructure. This means that, from time to time, your data (e.g., crash reports, and technical and interaction data) may be disclosed to Mozilla Corporation and Mozilla Foundation. If so, it will be maintained in accordance with the commitments we make in this Privacy Notice.
+
+**DNS servers, Standard Autoconfiguration URIs, and Mozilla's Configuration Database**: To simplify the email set-up process, Thunderbird tries to determine the correct settings for your account by contacting Mozilla’s configuration database as well as external servers. These include DNS servers and standard autoconfiguration URIs. During this process, your email domain may be sent to Mozilla's configuration database, and your email address may be disclosed to your network administrators.
+
+**Amazon Web Services**: Thunderbird uses Amazon Web Services (AWS) to host its servers and as a content delivery network. Your device’s IP address is collected as part of AWS’s server logs.
+
+**Email address providers (Desktop Only Legacy)**: Prior to version 128, Thunderbird partnered with Gandi.net and Mailfence to allow you to create a new email address through Thunderbird. If you choose to use this feature, your email address search terms are sent to Gandi.net and Mailfence to return available addresses. In addition, your country location is also shared to provide the correct prices. You can learn more about [Gandi.net’s](https://contract.gandi.net/v5/contracts/14420/Privacy_Policy_US_2.0_en.pdf) and [Mailfence’s](https://mailfence.com/en/privacy.jsp) data practices by reading their privacy notices.
+
+## Contact Us
+
+If you want to make a correction to your information, or you have any questions about our privacy policies, please get in touch with:
+
+**MZLA Technologies Corporation** Attn: Mozilla - Privacy 447 Sutter Street, Suite 405 San Francisco, CA 94108 USA compliance@mozilla.com
+
+[See here for Data Subject Access Requests](https://privacyportal.onetrust.com/webform/1350748f-7139-405c-8188-22740b3b5587/4ba08202-2ede-4934-a89e-f0b0870f95f0). If you are under 13, we don’t want your personal information, and you must not provide it to us.
+If you are a parent and believe that your child who is under 13 has provided us with personal information, please contact us to have your child’s information removed.
+
+For product support requests, please [visit our forums](https://support.mozilla.org/).
+
+== doc: tos-account ==
+title: Mozilla Accounts Terms of Service
+--
+# Mozilla Accounts Terms of Service
+
+Last Updated September 16, 2026
+
+## Summary
+
+This top section summarizes the terms below.
+This summary is provided to help your understanding of the terms, but be sure to read the entire document, because when you agree to it, you are indicating you accept all of the terms, not just this summary.
+
+- Mozilla accounts (the "Services") include your account and the suite of services provided to you by Mozilla using that account.
+
+- The Services are provided "as is" and there are no warranties of any kind. There are significant limits on Mozilla's liability for any damages arising from your use of the Services.
+
+## Terms of Service
+
+1. Introduction These Terms of Service ("Terms") govern your use of Mozilla accounts, a suite of online services provided by Mozilla (the "Services").
+
+2. Mozilla Accounts In order to use some of the Services, you'll need to create a Mozilla account. You must be 13 years old or older to create a Mozilla account. During registration, you will be asked to set a password. You are responsible for keeping your password confidential and for the activity that happens through your Mozilla account. Mozilla is not responsible for any losses arising out of unauthorized use of your Mozilla account.
+
+3. Services (a) Mozilla VPN is a Virtual Private Network in partnership with [Mullvad](https://mullvad.net/). A Mozilla account is required. (b) Firefox Relay allows you to keep your primary email address safe and private from online services by making unique, alias email addresses that allow you to send and receive emails without revealing your primary email address. A Mozilla account is required. (c) Firefox Monitor is an informational service to promote online security by informing you of public data breaches. You can scan email addresses on our website to see most publicly known breaches. If you subscribe with a Mozilla account, you will receive: It is your responsibility to protect your online accounts using strong and different passwords, security questions, two-factor authentication, password managers, and other safety measures. Although Firefox Monitor and [Have I Been Pwned?](https://haveibeenpwned.com/) strive to have current data, there is no guarantee that either will have complete or timely records of all public data breaches. (d) Firefox Notes lets you take notes in Firefox. A Mozilla account is required to view, edit, and delete your Notes across devices. (e) Firefox sync lets you access information stored in Firefox across devices, including your tabs, awesome bar, passwords, bookmarks, and browser preferences. You can enable and disable Firefox sync through the Settings section of Firefox. A Mozilla account is required. (f) Pocket helps you discover great content that’s personalized to your interests and save this content so you can return to it later – on any device, at any time.
+
+  - Full Report: This includes a complete list of publicly known hacks, including breaches of sensitive websites, such as those for children or adult and dating sites (these sites are excluded from website scans in order to protect the privacy of those individuals).
+
+  - Breach Alerts: This notifies you if your email address appears in a new data breach.
+
+  - Safety Tips: This sends you occasional online safety tips from Mozilla.
+
+4. Privacy Policy We use the information we receive through the Services as described in our [Mozilla accounts Privacy Notice](https://www.mozilla.org/privacy/mozilla-accounts/). Our Privacy Notices describe in more detail the data we receive from each service:
+
+  - [Firefox Monitor](https://www.mozilla.org/privacy/firefox-monitor/)
+
+  - [Firefox Notes](https://addons.mozilla.org/firefox/addon/notes-by-firefox/)
+
+  - [Firefox sync](https://www.mozilla.org/privacy/firefox/#sync)
+
+  - [Firefox Relay](https://www.mozilla.org/privacy/firefox-relay/)
+
+  - [Mozilla VPN](https://www.mozilla.org/privacy/mozilla-vpn/)
+
+  - [Pocket](https://getpocket.com/privacy/)
+
+  - [MDN Plus](https://www.mozilla.org/privacy/mdn-plus/)
+
+5. Communications We send periodic messages to help you get the most from your Mozilla account. You may receive these in-product or to the address you signed-up with; they cover onboarding, different Mozilla account services, and related offers and surveys. You may also choose to receive other types of email messages. You can change your email subscriptions with Mozilla from our emails (click the link at the bottom) or from the browser (visit Firefox / Preferences / Sync / Manage account / Email Preferences). We may also send you important account information such as updates to legal or privacy terms, or security messages like password resets, email verification, and linked devices. These are necessary to our services and cannot be unsubscribed from. You can contact Mozilla at *Mozilla Corporation Attn: Mozilla – Legal Notices 1875 Mission Street, Suite 103, San Francisco, CA 94103 or legal-notices@mozilla.com* Please note that we do not accept information requests from government agencies at the above address. See our [Transparency Page](https://www.mozilla.org/about/policy/transparency/) for details about how to submit such requests.
+
+6. Your Content in Our Services You may upload content to Mozilla as part of the features of the Services. By uploading content, you hereby grant us a nonexclusive, royalty-free, worldwide license to use your content to provide the Services. You hereby represent and warrant that your content will not infringe the rights of any third party and will comply with any content guidelines presented by Mozilla. See here [to report claims of copyright or trademark infringement](https://www.mozilla.org/about/legal/report-infringement/).
+
+7. Mozilla's Proprietary Rights Mozilla does not grant you any intellectual property rights in the Services that are not specifically stated in these Terms. For example, these Terms do not provide the right to use any of Mozilla's copyrights, trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+
+8. Term; Termination These Terms will continue to apply until ended by either you or Mozilla. You can choose to end them at any time for any reason by deleting your Mozilla account, discontinuing your use of the Services, and if applicable, unsubscribing from our emails. We may suspend or terminate your access to the Services at any time for any reason, including, but not limited to, if we reasonably believe: (i) you have violated these Terms, (ii) you create risk or possible legal exposure for us; or (iii) our provision of the Services to you is no longer commercially viable. We will make reasonable efforts to notify you by the email address associated with your Mozilla account or the next time you attempt to access the Services. In all such cases, these Terms shall terminate, including, without limitation, your license to use the Services, except that the following sections shall continue to apply: Indemnification, Disclaimer; Limitation of Liability, Miscellaneous.
+
+9. Indemnification You agree to defend, indemnify and hold harmless Mozilla, its contractors, contributors, licensors, and partners, and their respective directors, officers, employees and agents ("Indemnified Parties") from and against any and all third party claims and expenses, including attorneys' fees, arising out of or related to your use of the Services (including, but not limited to, from any content uploaded by you).
+
+10. Disclaimer; Limitation of Liability THE SERVICES ARE PROVIDED "AS IS" WITH ALL FAULTS. TO THE EXTENT PERMITTED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES HEREBY DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES THAT THE SERVICES ARE FREE OF DEFECTS, MERCHANTABLE, FIT FOR A PARTICULAR PURPOSE, AND NON-INFRINGING. YOU BEAR THE ENTIRE RISK AS TO SELECTING THE SERVICES FOR YOUR PURPOSES AND AS TO THE QUALITY AND PERFORMANCE OF THE SERVICES, INCLUDING WITHOUT LIMITATION THE RISK THAT YOUR CONTENT IS DELETED OR CORRUPTED OR THAT SOMEONE ELSE ACCESSES YOUR ONLINE ACCOUNTS. THIS LIMITATION WILL APPLY NOTWITHSTANDING THE FAILURE OF ESSENTIAL PURPOSE OF ANY REMEDY. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF IMPLIED WARRANTIES, SO THIS DISCLAIMER MAY NOT APPLY TO YOU. EXCEPT AS REQUIRED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN ANY WAY RELATING TO THESE TERMS OR THE USE OF OR INABILITY TO USE THE SERVICES, INCLUDING WITHOUT LIMITATION DIRECT AND INDIRECT DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, LOST PROFITS, LOSS OF DATA, AND COMPUTER FAILURE OR MALFUNCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY (CONTRACT, TORT, OR OTHERWISE) UPON WHICH SUCH CLAIM IS BASED. THE COLLECTIVE LIABILITY OF MOZILLA AND THE INDEMNIFIED PARTIES UNDER THIS AGREEMENT WILL NOT EXCEED $500 (FIVE HUNDRED DOLLARS). SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL, CONSEQUENTIAL, OR SPECIAL DAMAGES, SO THIS EXCLUSION AND LIMITATION MAY NOT APPLY TO YOU.
+
+11. Modifications to these Terms Mozilla may update these Terms from time to time to address a new Service, feature of the Services, or to clarify a provision. The updated Terms will be posted online. If the changes are substantive, we will announce the update through Mozilla's usual channels for such announcements such as blog posts and forums. Your continued use of the Services after the effective date of such changes constitutes your acceptance of such changes. To make your review more convenient, we will post an effective date at the top of this page.
+
+12. Miscellaneous These Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions. If any portion of these Terms is held to be invalid or unenforceable, the remaining portions will remain in full force and effect. In the event of a conflict between a translated version of these terms and the English language version, the English language version shall control.
+
+== doc: tos-firefox ==
+title: Firefox Terms of Use
+--
+# Firefox Terms of Use
+
+Firefox is free and open source web browser software, built by a community of thousands from all over the world.
+
+Please read these Terms of Use (“Terms”) carefully because they explain important information about using your copy of the Firefox software.
+These Terms are a binding agreement between Mozilla Corporation (“Mozilla”) and You.
+For details about Firefox privacy practices, please read the [Firefox Privacy Notice](https://www.mozilla.org/privacy/firefox/#notice).
+
+## Mozilla Gives You Certain Rights and Permissions
+
+Mozilla grants you a personal, non-exclusive license to install and use the “Executable Code" version of the Firefox web browser, which is the ready-to-run version of Firefox from an authorized source that you can open and use right away.
+
+### Firefox is Open Source Software
+
+We make the source code for Firefox available to you under the terms of various open source licenses, including the [Mozilla Public License](https://www.mozilla.org/MPL/). This means you may use, copy, modify, and distribute Firefox to others, as long as you follow the open source licenses and the [Mozilla Trademark Guidelines](https://www.mozilla.org/foundation/trademarks/policy/). These Terms only apply to the Executable Code version of Firefox, not the Firefox source code.
+
+In order to play certain types of video, Firefox may download content decryption modules from third parties which may not be open source.
+
+### Mozilla’s Intellectual Property
+
+Mozilla does not grant you any intellectual property rights in Firefox that are not specifically stated in these Terms.
+For example, these Terms do not give you rights to use any copyrights, trademarks, or other distinctive brand features of Mozilla or its licensors.
+
+## You Give Mozilla Certain Rights and Permissions
+
+You give Mozilla the rights necessary to operate Firefox.
+This includes processing your data as we describe in the [Firefox Privacy Notice](https://www.mozilla.org/privacy/firefox/#notice).
+
+### Your Feedback and Suggestions
+
+If you give Mozilla any ideas, suggestions, or feedback about the Services, you give Mozilla permission to use them for free and without any additional obligations.
+
+## If You Use Certain Optional Firefox Features or Services, There are Additional Terms
+
+### Some Services in Firefox Require a Mozilla Account
+
+If you want to use certain services like sync, you’ll need a Mozilla account.
+To create a Mozilla account, you will also need to agree to the [Terms of Service](https://www.mozilla.org/about/legal/terms/services/) and [Privacy Notice](https://www.mozilla.org/privacy/mozilla-accounts/) for Mozilla accounts.
+
+### Other Optional Services
+
+Some features in Firefox require you to opt in to them specifically.
+In order to use them, you will need to agree to the specific Terms and Privacy Notice for each service you use.
+
+## Mozilla Can Update or Terminate This Agreement
+
+### Mozilla Can Update These Terms
+
+Every once in a while, Mozilla may decide to update these Terms.
+We will post the updated Terms online.
+We will take your continued use of Firefox as acceptance of such changes.
+We will post an effective date at the top of this page to make it clear when we made our most recent update.
+
+### Termination
+
+These Terms apply until either you or Mozilla decide to end them.
+You can choose to end them at any time for any reason by stopping your use of Firefox.
+Mozilla can suspend or end anyone’s access to Firefox at any time for any reason, including if Mozilla decides not to offer Firefox anymore.
+If we decide to suspend or end your access, we will try to notify you at the email address associated with your account or the next time you attempt to access your account.
+
+## You Are Responsible for the Consequences of Your Use of Firefox
+
+You agree that you will not use Firefox to infringe anyone’s rights or violate any applicable laws or regulations.
+
+You will not do anything that interferes with or disrupts Mozilla’s services or products (or the servers and networks which are connected to Mozilla’s services).
+
+## You Won’t Claim Mozilla is Responsible for Your Use of Firefox (Indemnification)
+
+**You agree to indemnify and hold Mozilla and its affiliates harmless for any liability or claim from your use of Firefox, to the extent permitted by applicable law.**
+
+## There are Some Important Limitations on Mozilla’s Liability
+
+**To the extent permitted by applicable law, you agree that Mozilla will not be liable in any way for any inability to use Firefox or for any limitations of Firefox. Mozilla specifically disclaims the following: Indirect, special, incidental, consequential, or exemplary damages, direct or indirect damages for loss of goodwill, business interruption, lost profits, loss of data, or computer malfunction. Any liability for Mozilla under this agreement is limited to $500.**
+
+You may have other rights under your own country’s laws.
+Nothing in these Terms is intended to affect those rights, if they apply.
+
+## Firefox is Provided “As is” (Warranty Disclaimer)
+
+**Mozilla provides Firefox “as is.” To the extent applicable law allows, Mozilla and its affiliates specifically disclaim any legal guarantees or warranties such as “merchantability,” “fitness for a particular purpose,” “non-infringement,” and warranties arising out of a course of dealing, usage, or trade.**
+
+## Other Things You Should Know
+
+### Choice of Law
+
+California law applies to this contract, except for California’s conflict of law.
+
+If there is any conflict between this English version of these Terms and a translation, this English version applies.
+
+### You can contact Mozilla at:
+
+Mozilla Corporation 
+ Attn: Mozilla – Legal Notices 
+ 1875 Mission Street, Suite 103 
+ San Francisco, CA 94103
+
+legal-notices@mozilla.com
+
+Please note that we do not accept information requests from government agencies at the above address.
+See our [Transparency Page](https://www.mozilla.org/about/policy/transparency/) for details about how to submit such requests.
+
+== doc: tos-mdn-plus ==
+title: MDN Plus Terms of Service
+--
+# MDN Plus Terms of Service
+
+Version 1.3, Effective September 16, 2026
+
+MDN Plus is a subscription service providing premium functionality, including MDN offline, collections, themes, and updates.
+(the “Service”). Please read these Terms of Service carefully because they explain important information about your use of the Service.
+
+## You Must Be Eligible to Use the Service
+
+You must be in a country where the Service is available.
+Currently, the Service is available in the United States, Canada, the United Kingdom, Germany, France, Italy, Spain, Belgium, Austria, Switzerland, the Netherlands, Ireland, Malaysia, New Zealand, and Singapore.
+A Mozilla account is required to use the Service.
+
+To create a Mozilla account, you will also need to agree to the [Terms of Service](https://www.mozilla.org/about/legal/terms/services/) and [Privacy Notice](https://www.mozilla.org/privacy/mozilla-accounts/) for your Mozilla account.
+
+## Your Privacy
+
+**Your Privacy.** The [MDN Plus Privacy Notice](https://www.mozilla.org/privacy/mdn-plus/) explains what information is sent when you use the Service and how we handle and share that information.
+
+Mozilla is a global organization and our computers and service providers’ computers may be in various countries around the world, including the United States.
+This means that your information might be processed on servers located outside of the country where you live, and that country may have a different level of data protection regulation than yours.
+By giving us information, you consent to this kind of transfer of your information.
+
+## Permissions Necessary to Provide the Service
+
+**Your Use of the Service.** Mozilla gives you permission to use the MDN Plus Service according to these Terms of Service. This permission is only for your personal use. You may not transfer, sublicense, resell, or commercially exploit the service.
+
+You give Mozilla all rights necessary to operate the Service, including processing the data you upload to or access through the Service including any notes you make or contributions to the website.
+This also includes sending you notifications and processing and storing your information such as saved pages and labels.
+You can find more information about the data Mozilla processes in the [MDN Plus Privacy Notice](https://www.mozilla.org/privacy/mdn-plus/). You also agree that your use of the Service will comply with Mozilla’s [Acceptable Use Policy](https://www.mozilla.org/about/legal/acceptable-use/). You are solely responsible for the content you transmit and the consequences.
+
+**Your Feedback and Suggestions.** If you give Mozilla any ideas, suggestions, or feedback about MDN Plus or the services you use with MDN Plus, you give Mozilla permission to use them for free and without any additional obligations.
+
+**Mozilla’s Intellectual Property.** Neither Mozilla nor its licensors grant you any intellectual property rights in the Service that are not specifically stated in these Terms. For example, these Terms do not provide the right to use any copyrights, trademarks, or other distinctive brand features of Mozilla or its licensors. The Mozilla software is distributed under and subject to the current version of the Mozilla Public License, or other similarly permissive licenses.
+
+To learn more about how MDN Plus works, you can see the source code that powers the service, [yari](https://github.com/mdn/yari), [kuma](https://github.com/mdn/kuma), and [infra](https://github.com/mdn/infra).
+
+## Your Payment
+
+**Payment.** We offer MDN Plus as an automatically renewing subscription service. When you sign up, you authorize us to charge the payment method you provide for the subscription fees for the first term of the Service. Your plan renews automatically at the end of each term, and you authorize us to charge the subscription fees each term. If you stop paying, we will immediately suspend your account, and we may delete it after 2 months of not paying.
+
+**30-Day Refund Policy.** The first time you subscribe to MDN Plus through Mozilla's website, if you cancel your account within the first 30 days, you may request a refund and Mozilla will refund your first subscription term. This offer only applies the first time you subscribe. This is in addition to any rights you may have under your country’s consumer laws.
+
+## You May Cancel Your Subscription at Any Time
+
+**Cancellation.** You may cancel your subscription to MDN Plus at any time. You can do this by clicking the “Cancel Subscription” link in any email that we send you or by going to the [Paid Subscriptions](https://subscriptions.firefox.com) section of your Mozilla account and clicking “Cancel” on your MDN Plus subscription. If you choose to cancel, auto-renewal will stop, we will not charge you for any future payment periods, and you will lose access to the service at the end of the current billing cycle.
+
+## You Are Responsible For the Consequences of Your Use of the Service
+
+- You assure Mozilla that you will not use the Service to infringe anyone’s rights or violate any law.
+
+- To the extent permitted by applicable law, you agree that Mozilla will not be liable in any way for any inability to use the Service, for any limitations of the service, or for any claim arising out of these terms. Mozilla specifically disclaims the following: indirect, special, incidental, consequential, or exemplary damages, direct or indirect damages for loss of goodwill, work stoppage, lost profits, loss of data, or computer malfunction. Any liability for Mozilla under this agreement is limited to $500.
+
+- You agree to indemnify and hold Mozilla harmless for any liability or claim that results from your participation in MDN Plus, to the extent permitted by applicable law.
+
+- Mozilla provides the service “as is.” To the extent permitted by applicable law, Mozilla specifically disclaims any legal guarantees or warranties such as “merchantability,” “fitness for a particular purpose,” “non-infringement,” and warranties arising out of a course of dealing, usage, or trade.
+
+- You may have other rights under your own country’s laws. Nothing in these Terms of Service is intended to affect those rights, if they apply.
+
+## Updating or Ending These Terms
+
+- **Mozilla Can Update These Terms.** Every once in a while, Mozilla may decide to update these Terms. We will post the updated Terms online. We will take your continued use of the Service as acceptance of such changes. We will post an effective date at the top of this page to make it clear when we made our most recent update.
+
+- **Termination.** These Terms apply until either you or Mozilla decide to end them. You can choose to end them at any time for any reason by stopping your use of the Service and deleting MDN Plus. Mozilla can suspend or end anyone’s access to the Service at any time for any reason, including if Mozilla decides to end the Service. If we decide to suspend or end your access, we will try to notify you at the email address associated with your account or the next time you attempt to access your account.
+
+If we terminate your access to the Service without specific cause, you will continue to have access to the Service for the current billing period or we will refund the current month.
+However, we reserve the right to terminate your use of the Service immediately if we reasonably believe you have violated the Conditions of Use, or have otherwise violated these Terms.
+
+- **Choice of Law.** California law applies to this contract, except for California’s conflict of law. If there is any conflict between this English version of the contract and a translation, this English version applies.
+
+## Contact Mozilla:
+
+Mozilla Corporation
+ Attn: Mozilla – Legal Notices
+ 1875 Mission Street, Suite 103
+ San Francisco, CA 94103
+
+legal-notices@mozilla.com
+
+Please note that we do not accept information requests from government agencies at the above address.
+See our [Transparency Page](https://www.mozilla.org/about/policy/transparency/) for details about how to submit such requests.
+
+== doc: tos-smart-window ==
+title: Smart Window Terms of Use
+--
+# Smart Window Terms of Use
+
+April 21, 2026
+
+To enable Smart Window, you must accept these additional terms, and the accompanying Smart Window Privacy Notice, which supplement the following Firefox and [Mozilla accounts](https://www.mozilla.org/account/) Terms and Privacy Notices that you have already accepted:
+
+- [Firefox Terms of Use](https://www.mozilla.org/about/legal/terms/firefox/)
+
+- [Firefox Privacy Notice](https://www.mozilla.org/privacy/firefox/)
+
+- [Mozilla accounts Terms of Use](https://www.mozilla.org/about/legal/terms/services/)
+
+- [Mozilla accounts Privacy Notice](https://www.mozilla.org/privacy/mozilla-accounts/)
+
+The above Terms and Notices are cumulative and complementary, so that all may be applied at once depending on the data in question and the related circumstances.
+In the event of a conflict, the Smart Window Terms and Privacy Notice will govern.
+
+## Age Restriction
+
+To use Smart Window, you must be at least 18 years old.
+By agreeing to these terms of use, you confirm that you meet this requirement, and that you are consenting to these terms on your own behalf.
+
+## License
+
+Subject to the terms below, Mozilla grants you a personal, non-exclusive license to install and use the Smart Window feature within the Firefox web browser.
+Mozilla may revoke this license or discontinue the feature at any time.
+If the feature is discontinued or your access is revoked, Mozilla will notify you through appropriate channels.
+
+## Compliance With Laws and Mozilla Policies
+
+Your use of Smart Window must comply with all applicable laws, as well as applicable guidelines or policies published by Mozilla.
+You are responsible for all activities that occur in Smart Window using your account.
+
+You may not use Smart Window or its Outputs for any illegal, harmful, or abusive activity, or to violate Mozilla’s [Acceptable Use Policy](https://www.mozilla.org/about/legal/acceptable-use/). You also may not use the Smart Window in a way that interrupts or interferes with Mozilla’s business or its services, including but not limited to Smart Window itself.
+
+## Rate Limit
+
+Your use of certain Smart Window features may be subject to rate limits.
+If a rate limit is instituted or modified, you will receive notice of that change.
+
+## Inputs and Outputs
+
+The Smart Window assistant’s outputs (the “Outputs”) are based on the inputs provided or selected by you (the “Inputs”).
+
+You are responsible for all of the Inputs that you provide, and you represent and warrant that you have all rights, licenses, and permissions necessary to allow Smart Window to use them to provide the Outputs.
+
+With respect to Mozilla, you retain ownership of any Inputs that you provide to Smart Window.
+By providing such Inputs, you grant Mozilla a perpetual, irrevocable, worldwide license to use, modify, adapt, or share those Inputs, solely as necessary to respond to your query and provide the Outputs.
+
+By using our services, you represent that you understand that:
+
+- Outputs may contain hallucinations or inaccurate material. You should not rely solely on the Outputs as a source of factual information, or of specific expertise.
+
+- Outputs may contain abusive, dangerous, or offensive material, as well as information that has not been screened by Mozilla. The Outputs do not represent Mozilla’s views, and do not indicate an endorsement of a particular opinion, idea, or result. An Output’s reference to third party products or services does not indicate any affiliation between that product or service and Mozilla, unless specifically stated.
+
+- Smart Window is based on software which uses computer-generated predictive text technology. It does not have feelings and is not sentient. Interactions with it are not equivalent to interactions with a human.
+
+- Smart Window does not have judgment or specific expertise, and the Outputs should not be used as a substitute for professional advice.
+
+You should review any Outputs to assess appropriateness for your use case.
+If you choose to share the Outputs with any third party, you do so at your own risk, and on your own behalf.
+
+As between you and Mozilla, we hereby assign to you any rights, title, and interest in the Outputs.
+Mozilla retains a perpetual, irrevocable license to such Outputs so that it can continue providing you with Smart Window.
+
+== doc: tos-subscription-services ==
+title: Mozilla Subscription Services | Terms of Service
+--
+# Mozilla Subscription Services | Terms of Service
+
+Effective September 16, 2026
+
+Mozilla Corporation offers various services to improve your privacy and security online, including Mozilla VPN and Firefox Relay (the “Services”).
+
+**Mozilla VPN** is a Virtual Private Network in partnership with [Mullvad](https://mullvad.net). It keeps your internet traffic private from your internet service provider by encrypting and routing it through our partner’s networks instead. It will also replace your actual IP address to keep your personal IP address private from others, such as the websites you visit.
+
+**Firefox Relay** allows you to keep your primary email address and phone number safe and private by making masks for your email address and phone number that allow you to send and receive emails, calls, and texts without revealing your actual contact information.
+
+**Mozilla Monitor** scans to see if your passwords, phone numbers, or other personal information have been leaked in any known data breaches.
+
+Please read these Terms of Service carefully because they explain important information about your use of the Services.
+
+## Subscribing to Mozilla Services
+
+### You’ll Need A Mozilla Account
+
+A Mozilla account is required to use the Services.
+To create a Mozilla account, you will also need to agree to the [Terms of Service](https://www.mozilla.org/about/legal/terms/services/) and [Privacy Notice](https://www.mozilla.org/privacy/mozilla-accounts/) for your Mozilla account.
+
+### Your Privacy
+
+The [Mozilla Subscription Services Privacy Notice](https://www.mozilla.org/privacy/subscription-services) explains what information is sent when you use the Services and how we handle and share that information.
+
+Mozilla is a global organization, and our computers and service providers’ computers may be in various countries around the world, including the United States.
+This means that your information might be processed on servers located outside of the country where you live, and that country may have a different level of data protection regulation than yours.
+By giving us information, you consent to this kind of transfer of your information.
+
+### Your Payment
+
+**Payment.** We offer the Services as automatically renewing subscription services. When you sign up for the paid version of one of the Services, you authorize us to charge the payment method you provide for the subscription fees for the first term of the Service(s) you sign up for. Your plan renews automatically at the end of each term, and you authorize us to charge the subscription fees each term. If you stop paying, we will immediately suspend your account, and we may delete it after 2 months of not paying.
+
+**30-Day Refund Policy.** The first time you subscribe to the Services through Mozilla’s website, if you cancel your account within the first 30 days, you may request a refund and Mozilla will refund your first subscription term. This offer only applies the first time you subscribe. This is in addition to any rights you may have under your country’s consumer laws.
+
+**Purchasing through Apple or Google App Stores.** If you purchased your subscription through in-app purchase from the Apple App Store or the Google Play Store, your payment is subject to the terms and conditions of the applicable app store. You must direct any billing and refund inquiries for such purchases to Apple or Google, as appropriate.
+
+### You May Cancel Your Subscription at Any Time
+
+You may cancel your subscription to the Services at any time.
+You can do this by clicking the “Cancel Subscription” link in any email that we send you about the Services or by going to the [Subscriptions & Payments](https://accounts.firefox.com/subscriptions/) section of your Mozilla account and clicking “Cancel.” If you choose to cancel, auto-renewal will stop, we will not charge you for any future payment periods, and you will lose access to the Services at the end of the current billing cycle.
+
+## Mozilla VPN
+
+We only offer Mozilla VPN as a paid subscription service.
+
+### You Must Be Eligible
+
+You must be in a country where the Service is available to download Mozilla VPN and use the Service.
+Currently, the Service is available in Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, Canada, Chile, Colombia, Croatia, Cyprus, Czech Republic, Denmark, Egypt, Estonia, Finland, France, Germany, Greece, Hungary, India, Indonesia, Ireland, Italy, Kenya, Latvia, Lithuania, Luxembourg, Malaysia, Malta, Mexico, Morocco, the Netherlands, New Zealand, Nigeria, Norway, Poland, Portugal, Romania, Saudi Arabia, Senegal, Slovakia, Slovenia, Singapore, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Thailand, Türkiye, Uganda, Ukraine, the United Kingdom, the United States, and Vietnam.
+
+### Permissions Necessary to Provide Mozilla VPN
+
+Mozilla VPN is a Virtual Private Network in partnership with Mullvad.
+To learn more about how the Service works, you can see Mozilla’s source code for the VPN program.
+
+**Your Use of the Service.** If you have a current, paid subscription to Mozilla VPN, Mozilla gives you permission to use the Mozilla VPN according to these Terms of Service. This permission is only for your personal use. You may not transfer, sublicense, resell, or commercially exploit the service.
+
+You give Mozilla and Mullvad all rights necessary to operate the Service, including processing the data you upload to or access through Mozilla VPN.
+You can find more information about the data Mozilla and Mullvad process in the Mozilla Subscription Services Privacy Notice.
+
+**Device Limit.** When your subscription is active, you can connect up to 5 devices to Mozilla VPN.
+
+Your License to Use the Software.
+The Mozilla VPN software is made available to you under the terms of various open source licenses, including the Mozilla Public License.
+
+## Firefox Relay
+
+We offer Firefox Relay as either a free service or a paid subscription service.
+The phone number masking service is a partnership with Twilio.
+
+### You Must Be Eligible
+
+To use the paid subscription service, you must be in a country where Firefox Relay is available.
+
+- Currently, the phone number masking service is only available in the United States and Canada.
+
+- The email masking service is available in Austria, Belgium, Canada, Finland, France, Germany, Ireland, Italy, Malaysia, the Netherlands, New Zealand, Singapore, Spain, Sweden, Switzerland, the United Kingdom, and the United States.
+
+### Permissions Necessary to Provide Firefox Relay
+
+**Your Use of Relay.** If you have a current, paid subscription to Firefox Relay, Mozilla gives you permission to use it according to these Terms of Service. This permission is only for your personal use. You may not transfer, sublicense, resell, or commercially exploit Firefox Relay. You are solely responsible for the Content you transmit and the consequences.
+
+You give Mozilla and Twilio all rights necessary to operate Firefox Relay, including processing your email address and phone number as well as sending and receiving the emails, phone calls, and text messages sent to and from the masks you create.
+In the event that an email cannot be delivered to you, we will keep it on our servers and delete it after it has been delivered (in no event will we hold onto it for more than three days).
+
+We store a log of the phone numbers you’ve contacted through Relay in order to show your call and text logs, send text replies and block phone numbers.
+Mozilla has set the Twilio service to delete its records of the text messages you send and receive through Firefox Relay after 7 days.
+We do not monitor or store the content of phone calls you make through Firefox Relay.
+
+We do not read or store the content of any of your email messages for longer than it takes to deliver them to you.
+If you use the feature to block promotional emails, the Service will check email headers to determine whether the email should be blocked.
+
+**Limits and Customization.** With the free service, you can create up to 50 random email masks and no phone number masks. With the paid subscription, you can create one phone number mask, an unlimited number of email masks, and you have the option to create a custom subdomain for your email masks.
+
+Firefox Relay allows up to 50 minutes of phone calls and up to 75 SMS text messages (including sent and received) per month.
+Any further text messages will be deleted and any further phone calls will not go through.
+Firefox Relay does not support MMS messages.
+You may be charged your carrier’s normal rates for phone minutes and text messages.
+
+Once you choose a phone number mask, you cannot change it.
+Because you can only choose one phone number mask, you can only respond to the last text message you have received.
+Firefox Relay does not support sending text messages other than replying to the last text message you received.
+
+Firefox Relay will only send email attachments up to 10 megabytes.
+Larger emails are deleted.
+
+To learn more about how Firefox Relay works and the data that Mozilla and Twilio process, you can see Mozilla’s [source code](https://github.com/mozilla/fx-private-relay) and the [Mozilla Subscription Services Privacy Notice](https://www.mozilla.org/privacy/subscription-services).
+
+## Mozilla Monitor
+
+We offer Mozilla Monitor as a free service, in partnership with Have I Been Pwned (“HIBP”). This service is available to users worldwide.
+
+### Permissions Necessary to Provide Mozilla Monitor
+
+**Your Use of Monitor.** If you have a current subscription to Mozilla Monitor, Mozilla gives you permission to use it according to these Terms of Service. This permission is only for your personal use. You may not transfer, sublicense, or commercially exploit Mozilla Monitor. You are solely responsible for the Content you transmit and the consequences.
+
+You give Mozilla and HIBP all rights necessary to operate Mozilla Monitor, including the right to:
+
+- Use the information you have provided to us, including personally identifying information, to perform the Services;
+
+- To perform scans of publicly known data breaches for the personal information you have provided to us for that purpose.
+
+You agree and assure Mozilla that:
+
+- All information you provided will be accurate and truthful;
+
+- You will not use or provide any fraudulent, misleading or inaccurate information;
+
+- You will not impersonate any person nor misrepresent your identity or your affiliation with any person;
+
+- Your use of the Services will comply with Mozilla’s [Acceptable Use Policy](https://www.mozilla.org/about/legal/acceptable-use/).
+
+- You will not use the Services to infringe anyone’s rights or violate any law.
+
+Please note that it may take up to 2 months starting from receipt by us of complete information required to provide the Services for opt-out requests to be handled by Data Broker Sites.
+
+**Limits.** You understand that the results of the Services are in direct correlation with the promptness and completeness of information provided by you to us. Although Mozilla Monitor and [Have I Been Pwned](https://haveibeenpwned.com/) strive to have current data, there is no guarantee that either will have complete or timely records of all public data breaches.
+
+To learn more about the data that Mozilla and HIBP process, you can see the [Mozilla Subscription Services Privacy Notice](https://www.mozilla.org/privacy/subscription-services).
+
+## Other Important Things to Know
+
+**Your Feedback and Suggestions.** If you give Mozilla any ideas, suggestions, or feedback about the Services, you give Mozilla permission to use them for free and without any additional obligations.
+
+**Mozilla’s Intellectual Property.** Neither Mozilla nor its licensors grant you any intellectual property rights in the Services that are not specifically stated in these Terms. For example, these Terms do not provide the right to use any copyrights, trademarks, or other distinctive brand features of Mozilla or its licensors.
+
+### You Are Responsible For the Consequences of Your Use of the Service
+
+- You also agree that your use of the Services will comply with Mozilla’s [Acceptable Use Policy](https://www.mozilla.org/about/legal/acceptable-use/).
+
+- You assure Mozilla that you will not use the Services to infringe anyone’s rights or violate any law.
+
+- To the extent permitted by applicable law, you agree that Mozilla will not be liable in any way for any inability to use the Services, for any limitations of the service, or for any claim arising out of these terms. Mozilla specifically disclaims the following: Indirect, special, incidental, consequential, or exemplary damages, direct or indirect damages for loss of goodwill, work stoppage, lost profits, loss of data, or computer malfunction. Any liability for Mozilla under this agreement is limited to $500.
+
+- You agree to indemnify and hold Mozilla harmless for any liability or claim that results from your participation in the Services, to the extent permitted by applicable law.
+
+- Mozilla provides the Services “as is.” To the extent permitted by applicable law, Mozilla specifically disclaims any legal guarantees or warranties such as “merchantability,” “fitness for a particular purpose,” “non-infringement,” and warranties arising out of a course of dealing, usage, or trade.
+
+- You may have other rights under your own country’s laws. Nothing in these Terms of Service is intended to affect those rights, if they apply.
+
+#### Updating or Ending These Terms
+
+- **Mozilla Can Update These Terms.** Every once in a while, Mozilla may decide to update these Terms. We will post the updated Terms online. We will take your continued use of the Services as acceptance of such changes. We will post an effective date at the top of this page to make it clear when we made our most recent update.
+
+- **Termination.** These Terms apply until either you or Mozilla decide to end them. You can choose to end them at any time for any reason by stopping your use of the Services and canceling your subscription. Mozilla can suspend or end anyone’s access to the Services at any time for any reason, including if Mozilla decides to end the Services. If we decide to suspend or end your access, we will try to notify you at the email address associated with your account or the next time you attempt to access your account.
+
+If we terminate your access to the Services without specific cause, you will continue to have access to the Service for the current billing period or we will refund the current month.
+However, we reserve the right to terminate your use of the Service immediately if we reasonably believe you have violated the Conditions of Use, or have otherwise violated these Terms.
+
+**Choice of Law.** California law applies to this contract, except for California’s conflict of law. If there is any conflict between this English version of the contract and a translation, this English version applies.
+
+## Contact Mozilla
+
+Mozilla Corporation
+ Attn: Mozilla – Legal Notices
+ 1875 Mission Street, Suite 103
+ San Francisco, CA 94103
+
+legal-notices@mozilla.com
+
+Please note that we do not accept information requests from government agencies at the above address.
+See our [Transparency Page](https://www.mozilla.org/about/policy/transparency/) for details about how to submit such requests.
+
+== doc: tos-thunderbird ==
+title: About Your Rights
+--
+# About Your Rights
+
+Mozilla Thunderbird is free and open source software, built by a community of thousands from all over the world.
+There are a few things you should know:
+
+- Thunderbird is made available to you under the terms of the [Mozilla Public License](https://www.mozilla.org/MPL/). This means you may use, copy and distribute Thunderbird to others. You are also welcome to modify the source code of Thunderbird as you want to meet your needs. The Mozilla Public License also gives you the right to distribute your modified versions.
+
+- You can read the Thunderbird Privacy Policy at https://www.mozilla.org/thunderbird/legal/privacy/
+
+== doc: tos-website ==
+title: Websites & Communications Terms of Use
+--
+# Websites & Communications Terms of Use
+
+September 16, 2026
+
+### Terms of Use
+
+#### 1. Introduction
+
+Please read the terms of this entire document (“Terms”) carefully because it explains your rights and responsibilities when you visit any of Mozilla’s websites (“Websites”), or related feeds, social media, newsletters, source code repositories, and emails (together with Websites, these are collectively referred to as “Communications”). By accessing or signing up to receive Communications, you agree to be bound by these Terms.
+
+Our Websites include multiple domains such as mozilla.org, mozillians.org, firefox.com, mozillafestival.org, openstandard.com, openbadges.org and webmaker.org.
+You may also recognize our Websites by nicknames such as Bugzilla@Mozilla, BMO, MozWiki, MoPad, MozReps, MDN, Marketplace, One and Done, SUMO, and AMO.
+Some of our Websites connect you with links, apps or add-ons that are provided by other parties and are subject to separate Terms.
+
+#### 2. Account Registration
+
+Some Websites require you to register for an account in order to access additional features of a Website or another Mozilla service.
+If applicable, additional terms will be presented to you.
+You are responsible for all activities under your account.
+
+Some Websites allow you to create a username during registration.
+Your use of a username must comply with our [Acceptable Use Policy](https://www.mozilla.org/about/legal/acceptable-use/).
+
+#### 3. Content Licensing
+
+Our Communications include content such as articles, images, photographs, comments, software code, audio and video clips, and other materials (collectively, “Content”). Content is authored by Mozilla, contributors to Mozilla projects, and other sources.
+
+Content authored by Mozilla is generally made available for public sharing and reuse through open licenses such as Creative Commons (for expressive material) or the Mozilla Public License (for software code). In most cases we ask Mozilla contributors to release Content under open licenses.
+
+Some Content in our Communications is acquired from sources that prohibit further use of their Content without advance permission.
+Where possible, the Content or Website footer will display a notice with the applicable license.
+You agree to abide by such notices.
+Note the following specifics:
+
+- Some Content expressly indicates that the author does not intend for an open license to apply. You should contact the author or author’s agent for permission to use such Content. Questions on Mozilla authored content can be sent to: licensing@mozilla.org.
+
+- Some Content contains trademarks, trade dress, logos and brand assets of Mozilla and other parties (“Trademarks”). Except for a few limited circumstances, Trademarks cannot be used without advance written permission of the owner of the Trademark. [Learn more on Mozilla trademarks.](https://www.mozilla.org/foundation/trademarks/policy/)
+
+- Software used by our Websites is licensed under the MPL or similarly permissive open source licenses. For more information on the specific license, please see the applicable source code or GitHub repository.
+
+#### 4. Content Submissions
+
+You may contribute Content when interacting with our Communications, including but not limited to commenting on an article, blogging, contributing code, or contributing graphics or written material (each a “Submission”). Unless your Submission is made under a separate agreement with Mozilla, in which case that agreement will govern, then
+
+For Submissions to Mozilla's open source projects:
+
+- You agree to license your Submission under the terms of the corresponding license of the particular open source project to which you are contributing. For more information on the specific license, please see the applicable source code or GitHub repository.
+
+For all other Submissions, you agree to the following in connection with each:
+
+- You represent and warrant that your Submission will comply with these Terms, the Mozilla [Acceptable Use Policy](https://www.mozilla.org/about/legal/acceptable-use/), and any additional terms that may govern your Submission.
+
+- You hereby grant us a nonexclusive, royalty-free, worldwide, sublicensable (to those we work with) license to use your Submission in connection with the Communications and online and offline promotion of Mozilla’s mission, products and services.
+
+- You acknowledge that your Submissions may be accessible by other registered users of the applicable service or the public.
+
+- If your Submission contains expressive material or software code, you agree to license it in a manner that is compatible with the particular Website you are making a Submission to.
+
+- You represent and warrant that you have the rights necessary to grant the rights granted herein, and further, that the uses contemplated under these Terms will not infringe the proprietary or intellectual property rights of any third party.
+
+- You understand and agree that Mozilla reserves the right, at its discretion, to review, modify, or remove any Submission that it deems is objectionable or in violation of these Terms.
+
+#### 5. Privacy Policy & Cookies
+
+The [Mozilla Websites, Communications & Cookies Privacy Notice](https://www.mozilla.org/privacy/websites/) describes how we handle information that we receive from you in connection with our Communications.
+The Privacy Notice explains, for example, that we place certain cookies on our Websites and how you can opt-out.
+
+#### 6. Communications and Events
+
+If you subscribe to receive our newsletters or register for an account in connection with any of our Websites, you may receive transactional emails from us in connection with your account (for example, legal, privacy, and security updates).
+
+Some of our Websites have online tools that allow you to send emails to others.
+For example, you can invite your contacts to events on Mozillians.
+You agree not to misuse others’ email addresses (for example, by spamming them).
+
+Other Websites, like MozReps, provide tools that enable users to arrange physical events for anyone to attend.
+Please exercise caution and good judgment when attending events.
+
+#### 7. Notice of Claimed Infringement
+
+For more information on how to report claims of copyright or trademark infringement, please see: [https://www.mozilla.org/about/legal/report-infringement/](https://www.mozilla.org/about/legal/report-infringement/).
+
+#### 8. Term; Termination
+
+These Terms will continue to apply until ended by either you or Mozilla.
+You can choose to end them at any time for any reason by discontinuing your use of our Communications and, if applicable, deleting your account.
+
+We may suspend or terminate your access to our Communications at any time for any reason, including, but not limited to, if we reasonably believe: (i) you have violated these Terms, our Acceptable Use Policy, or other relevant policy; (ii) you create risk or possible legal exposure for us; or (iii) our provision of the Communications to you is no longer commercially viable.
+
+In all such cases, these Terms shall terminate, except that the following sections shall continue to apply: Indemnification, Disclaimer; Limitation of Liability, Miscellaneous.
+
+#### 9. Indemnification
+
+You agree to defend, indemnify and hold harmless Mozilla, its contractors, contributors, licensors, and partners; and the respective directors, officers, employees and agents of the foregoing ("Indemnified Parties") from and against any and all third party claims and expenses, including attorneys' fees, arising out of or related to your use of our Communications (including, but not limited to, from your Submissions or from your violation of any these Terms).
+
+#### 10. Disclaimer; Limitation of Liability
+
+THE COMMUNICATIONS ARE PROVIDED "AS IS" WITH ALL FAULTS.
+TO THE EXTENT PERMITTED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES HEREBY DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES THAT THE COMMUNICATIONS ARE FREE OF DEFECTS, MERCHANTABLE, FIT FOR A PARTICULAR PURPOSE, AND NON-INFRINGING.
+YOU BEAR THE ENTIRE RISK AS TO USING THE COMMUNICATIONS FOR YOUR PURPOSES AND AS TO THE QUALITY AND PERFORMANCE OF THE COMMUNICATIONS, INCLUDING WITHOUT LIMITATION THE RISK THAT YOUR HARDWARE, SOFTWARE, OR CONTENT IS DELETED OR CORRUPTED, THAT SOMEONE ELSE GAINS UNAUTHORIZED ACCESS TO YOUR INFORMATION, OR THAT ANOTHER USER MISUSES OR MISAPPROPRIATES YOUR SUBMISSION.
+THIS LIMITATION WILL APPLY NOTWITHSTANDING THE FAILURE OF ESSENTIAL PURPOSE OF ANY REMEDY.
+SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF IMPLIED WARRANTIES, SO THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+EXCEPT AS REQUIRED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN ANY WAY RELATING TO THESE TERMS OR THE USE OF OR INABILITY TO USE THE COMMUNICATIONS, INCLUDING WITHOUT LIMITATION DIRECT AND INDIRECT DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, LOST PROFITS, LOSS OF DATA, AND COMPUTER FAILURE OR MALFUNCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY (CONTRACT, TORT, OR OTHERWISE) UPON WHICH SUCH CLAIM IS BASED.
+THE COLLECTIVE LIABILITY OF MOZILLA AND THE INDEMNIFIED PARTIES UNDER THIS AGREEMENT WILL NOT EXCEED $500 (FIVE HUNDRED DOLLARS). SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL, CONSEQUENTIAL, OR SPECIAL DAMAGES, SO THIS EXCLUSION AND LIMITATION MAY NOT APPLY TO YOU.
+
+#### 11. Modifications to these Terms
+
+We may update these Terms from time to time to address a new feature of the Communications or to clarify a provision.
+The updated Terms will be posted online.
+If the changes are substantive, we will announce the update through our usual channels for such announcements such as blog posts, banners, emails, or forums.
+Your continued use of our Communications after the effective date of such changes constitutes your acceptance of such changes.
+To make your review more convenient, we will post an effective date at the top of this page.
+
+#### 12. Miscellaneous
+
+These Terms constitute the entire agreement between you and Mozilla concerning our Communications and supersede any prior versions of these Terms.
+The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.
+All claims and disputes arising out of the Communications or these Terms shall be brought exclusively in the courts of Santa Clara County, California, and you consent to personal jurisdiction in those courts.
+If any portion of these Terms is held to be invalid or unenforceable, the remaining portions will remain in full force and effect.
+In the event of a conflict between a translated version of these Terms and the English language version, the English language version shall control.
+In the event of a conflict between these Terms and relevant additional terms, the additional terms shall control.
+
+#### 13. Contact Us
+
+Mozilla 
+ Attn: Mozilla – Legal Notices
+ 1875 Mission Street, Suite 103
+ San Francisco, CA 94103
+ USA
+ Telephone: 650-903-0800
+ Fax: 650-903-0875
+ Legal-notices at mozilla.com
+
+Please note that we do not accept information requests from government agencies at the above address.
+See our [Transparency Page](https://www.mozilla.org/about/policy/transparency/) for details about how to submit such requests.
+
