@@ -35,10 +35,6 @@ has_legaltxt = false
 # nodeId will stay constant.
 # tos = "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM"
 
-[com.avigilon]
-has_legaltxt = false
-tos = "https://www.avigilon.com/terms-of-service"
-
 [com.discord]
 # Note: the following developer guidelines are currently missing from here!
 # - Discord Social SDK Terms
