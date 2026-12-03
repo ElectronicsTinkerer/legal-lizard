@@ -36,11 +36,13 @@ def build_legaltxt(docs: dict[str, str]) -> str:
     for key, body in docs.items():
         # Doc keys already use hyphens (domains.toml bare keys), matching the
         # legal.txt spec variant suffixes directly (e.g. tos-corporate).
+        # The whole file is CRLF per the spec, so normalize body line endings.
+        body_crlf = body.replace("\r\n", "\n").replace("\n", "\r\n").rstrip("\r\n")
         lines += [
             f"== doc: {key} ==",
             f"title: {_title_for(key, body)}",
             "--",
-            body.rstrip("\n"),
+            body_crlf,
             "",
         ]
     return "\r\n".join(lines) + "\r\n"

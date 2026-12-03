@@ -11,8 +11,11 @@ def write_if_changed(path: str | Path, content: str) -> bool:
     so git history only records real changes.
     """
     path = Path(path)
-    if path.exists() and path.read_text(encoding="utf-8") == content:
+    # newline="" disables CRLF->LF translation on both read and write, so
+    # legal.txt (CRLF per spec) compares byte-stable and is not rewritten
+    # on every run.
+    if path.exists() and path.read_text(encoding="utf-8", newline="") == content:
         return False
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(content, encoding="utf-8")
+    path.write_text(content, encoding="utf-8", newline="")
     return True

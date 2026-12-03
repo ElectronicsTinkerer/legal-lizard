@@ -74,7 +74,11 @@ def looks_like_html(text: str, content_type: str = "") -> bool:
     if ct.startswith("text/plain"):
         return False
     sample = text[:500].lstrip().lower()
-    return sample.startswith("<!doctype") or "<html" in sample or "<body" in sample
+    if sample.startswith("<!doctype") or any(t in sample for t in ("<html", "<head", "<body")):
+        return True
+    # Doctype-less fragments that still open with a tag and close one (e.g. a
+    # page served without <html>/<head> wrappers but starting at <head>).
+    return bool(re.match(r"<[a-z][\w-]*(?:\s|>)", sample)) and bool(re.search(r"</[a-z]", sample))
 
 
 @dataclass

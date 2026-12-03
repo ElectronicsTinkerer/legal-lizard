@@ -1,3 +1,4 @@
+import re
 import sys
 from pathlib import Path
 
@@ -123,7 +124,11 @@ def test_html_to_text_keeps_inline_links_on_one_line():
 
 def test_looks_like_html():
     assert looks_like_html("<html><body>x</body></html>")
+    # Grubhub serves pages with no <!doctype>/<html> wrapper, starting at <head>.
+    assert looks_like_html('<head><meta charset="utf-8"><title>t</title></head><body>x</body>')
     assert not looks_like_html("plain text, no markup")
+    assert not looks_like_html("== doc: tos ==\r\ntitle: Terms\r\n")
+    assert not looks_like_html('{"json": "api response"}')
     assert not looks_like_html("plain", content_type="text/plain; charset=utf-8")
 
 
@@ -426,6 +431,8 @@ def test_build_legaltxt_roundtrip():
             "pp": "# Privacy Policy\nWe collect data. We protect it.\n"}
     lt = build_legaltxt(docs)
     assert "\r\n" in lt
+    # Spec: the whole file is CRLF — no bare LF may remain inside bodies.
+    assert not re.search(r"(?<!\r)\n", lt)
     parsed = parse_legaltxt(lt)
     assert parsed.version == "1.0.0"
     assert parsed.standard_date == "20261127"
