@@ -2,7 +2,7 @@
 
 DuckDuckGo (officially, Duck Duck Go, Inc.) has been an independent company since its founding in 2008.
 
-We offer an [all-in-one privacy product](https://duckduckgo.com/app?origin=funnel_app) to help protect your everyday online activities.
+We offer an [all-in-one privacy product](https://duckduckgo.com/app?origin=funnel_browser) to help protect your everyday online activities.
 While we started as a search engine, our apps and extensions now offer protection well beyond search, including when [browsing websites](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections/), [reading email](https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/), and even [using other apps](https://spreadprivacy.com/app-tracking-protection-open-beta/).
 
 These Terms of Service describe the terms and conditions (“Terms”) that apply to all of the services DuckDuckGo and its subsidiaries offer, including but not limited to our search engine, apps, and browser extensions, as well as all of their associated features (“Services”). By using our Services, you agree to these Terms.
