@@ -64,7 +64,7 @@ tos = "https://duckduckgo.com/terms"
 aup = "https://duckduckgo.com/acceptable-use"
 pp = "https://duckduckgo.com/privacy"
 
-[com.facebook]
+#[com.facebook]
 # Note: Facebook/Meta has a ton of "Community Standards" that I'm not sure
 # are or are not legally binding and each has its own link. As such, I have
 # not added them (yet) as it seems that directly linking to each section
@@ -76,6 +76,17 @@ pp = "https://duckduckgo.com/privacy"
 # robots_override = true
 # pp = "https://www.facebook.com/privacy/policy/"
 # top = "https://www.facebook.com/legal/terms"
+
+# [com.firstpromoter]
+# # Note: this website pulls from a JSON endpoint and has some magic numbers in the URL
+# # so I'm assuming that they are unstable, so leaving this commented out.
+# has_legaltxt = false
+# # robots.txt does not have a rule against these pages as of 2026-12-02.
+# # It seems that user agent filtering is being applied in fetching the
+# # robots.txt file and this is returning a 401/403 error for LegalLizard.
+# robots_override = true
+# pp = "https://firstpromoter.com/privacy"
+# tos = "https://firstpromoter.com/terms"
 
 [com.github]
 has_legaltxt = false
@@ -159,7 +170,6 @@ has_legaltxt = false
 robots_override = true
 tos-perks-loyalty = "https://lp.grubhub.com/legal/perks-loyalty/"
 
-
 [com.linkedin]
 has_legaltxt = false
 # copyright-policy = "https://www.linkedin.com/legal/copyright-policy"
@@ -183,6 +193,25 @@ community-guidelines-games = "https://help.netflix.com/legal/gamescommunityguide
 pp = "https://help.netflix.com/legal/privacy"
 personal-information-international-transfers = "https://help.netflix.com/legal/personal-information-international-transfers"
 tos = "https://help.netflix.com/en/legal/termsofuse"
+
+[com.noip]
+has_legaltxt = false
+domain-registration-agreement = "https://www.noip.com/legal/domain-registration-agreement"
+domain-renew-delete-agreement = "https://www.noip.com/legal/domain-renew-delete-agreement"
+domain-transfer-agreement = "https://www.noip.com/legal/domain-transfer-agreement"
+pp = "https://www.noip.com/legal/privacy"
+tos = "https://www.noip.com/legal/tos"
+tos-referral = "https://www.noip.com/legal/referral-program"
+
+# Shopify just returns a 401/403 on robots.txt
+# [com.shop]
+# Confusingly, shopify has their PP on a different domain than the TOS.
+# has_legaltxt = false
+# pp = "https://www.shopify.com/legal/privacy/app-users"
+#
+# [com.shopify]
+# has_legaltxt = false
+# tos = "https://www.shopify.com/legal/terms"
 
 [com.spotify]
 has_legaltxt = false
@@ -254,6 +283,12 @@ tos-copyright = "https://info.arxiv.org/help/copyright.html"
 tos-identity-affiliation = "https://info.arxiv.org/help/policies/identity_and_affiliation.html"
 tos-moderation = "https://info.arxiv.org/help/moderation/index.html"
 tos-submittal-agreement = "https://info.arxiv.org/help/policies/submission_agreement.html"
+
+[org.duckdns]
+has_legaltxt = false
+extract = { drop = ".outer-container" }
+pp = "https://www.duckdns.org/pp.jsp"
+tos = "https://www.duckdns.org/tac.jsp"
 
 # [org.ieee]
 # Unfortunately, a bunch of these policies are in PDF form, so are not (yet) added.
