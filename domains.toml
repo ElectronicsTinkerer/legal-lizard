@@ -147,6 +147,19 @@ pp = "https://policies.google.com/privacy"
 tos = "https://policies.google.com/terms"
 tos-gai = "https://policies.google.com/terms/generative-ai/use-policy?"
 
+[com.grubhub]
+has_legaltxt = false
+extract = { keep = "div.s-container", drop = "head" }
+pp = "https://www.grubhub.com/legal/privacy-policy"
+tos = "https://www.grubhub.com/legal/terms-of-use"
+
+[com.grubhub.lp]
+has_legaltxt = false
+# Needed for lp.grubhub.com
+robots_override = true
+tos-perks-loyalty = "https://lp.grubhub.com/legal/perks-loyalty/"
+
+
 [com.linkedin]
 has_legaltxt = false
 # copyright-policy = "https://www.linkedin.com/legal/copyright-policy"
