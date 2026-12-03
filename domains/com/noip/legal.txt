@@ -1,0 +1,916 @@
+== doc: legal-txt ==
+title: legal.txt
+standard: 1.0.0/20261127
+--
+
+== doc: domain-registration-agreement ==
+title: Domain Registration Agreement
+--
+### Domain Registration Agreement
+
+This Domain Name Registration Agreement ("Agreement")is made by and between No-IP, Inc. ("No-IP"), a Nevada corporation, and you, your heirs, agents, successors and assigns (collectively, "You"), and is made effective as of the date of electronic execution.
+This Agreement sets forth the terms and conditions of Your use of No-IP's Domain Name Registration and represents the entire agreement between You and No-IP.
+By participating in this transaction, You acknowledge that You have read, understand and agree to be bound by all the terms and conditions of this Agreement, and the ICANN Transfer Dispute Resolution Policy[http://www.icann.org/transfers/dispute-policy-12jul04.htm](http://www.icann.org/transfers/dispute-policy-12jul04.htm&sa=D&ust=1557185954688000) along with any new, different or additional terms, conditions or policies, including the Universal Terms of Service which No-IP may establish from time to time.
+Such terms, conditions or policies may be found [here](https://www.noip.com/legal/tos).
+
+You also agree to be bound by the terms of this agreement for transactions entered into on Your behalf by anyone acting as Your agent, and transactions entered into by anyone who uses the account You have established with No-IP, whether or not the transactions were on Your behalf.
+You acknowledge that No-IP's acceptance of any application made by You for services provided by No-IP will take place at the Internet Corporation for Assigned Names and Numbers ("ICANN") accredited registrar's offices located in Reno, Nevada, USA.
+
+You acknowledge that No-IP is a registrar bound by an agreement between No-IP and ICANN.
+You agree that No-IP may modify this agreement in order to comply with applicable law and the terms and conditions set forth by ICANN and/or the Registry Administrator chosen by ICANN, as well as any registration rules or policies that may be published from time to time by No-IP.
+
+### 1. Fees
+
+In consideration for the services and products ("Service" or "Services") purchased by You and provided to You by No-IP, You agree to pay No-IP at the time service is provided.
+Payment is to be made by You by providing either a valid credit card, an online check, or using PayPal to establish a cash reserve for charge by No-IP (collectively, the "Payment Method"). All personal checks will be delayed fourteen (14) days until the money is credited, which may delay Your usage of the Service, and any check that bounces will result in a $25 bounced check fee.
+If You purchase an automatically renewing Service by personal check, it is Your responsibility to arrange for each renewal payment.
+You understand that ICANN requires No-IP to collect a small registration fee when you purchase your domain name registration.
+You agree to pay such fees.
+Payments are non-refundable.
+If for any reason No-IP is unable to charge Your Payment Method for the full amount owed No-IP for the service provided, or if No-IP is charged a penalty for any fee it previously charged to your Payment Method, You agree that No-IP may pursue all available remedies in order to obtain payment.
+You agree that the remedies No-IP may pursue in order to effect payment include, but will not be limited to, immediate cancellation without notice to You of any domain names registered or renewed on Your behalf.
+No-IP reserves the right to charge a reasonable service fee for administrative tasks outside the scope of its regular services.
+These include, but are not limited to, customer service issues that cannot be handled via email but require personal service, and disputes that require legal services.
+These charges will be billed to the Payment Method we have on file for You.
+You may change your Payment Method at any time by logging into Your [Account Manager](https://www.noip.com/login).
+
+Current fees can be found [here](https://www.noip.com/pricing).
+
+### 2. Domain Name Renewals
+
+When You register a domain name, your domain name will be automatically renewed on the expiration date.
+The renewal term will be for one year and will continue to renew at that interval until you cancel the service.
+No-IP will automatically renew any domain name that is active and not canceled at the end of the service term, and will take payment from the Payment Method You have on file with No-IP, at No-IP's then current rates.
+If a payment method is not on file, renewal notifications will be sent via email to the email address on file prior to the next billing date.. If for any reason No-IP is not able to take the payment from the Payment Method You have on file, and You fail to pay Your invoice, Your domain name registration will expire.
+Notices of expiration will be sent via email to the email address on file on the day of expiration.
+Additionally, Past Due notices are sent via emailafter the expiration date.
+It is Your responsibility to keep current Your Payment Method information, which includes the expiration date if You are using a credit card.You agree that No-IP will not be responsible for cancelled domain names that You fail to renew.
+In any case, if You fail to renew Your domain name in a timely fashion, additional charges may apply.
+If You signed up for domain masking, domain forwarding, or any other similar service, with Your domain registration, these services may be automatically renewed when Your domain registration is up for renewal, and You may incur an additional renewal fee unless You cancel in advance.
+
+If you fail to renew your domain name, you agree that No-IP may, at its sole discretion, renew your expired domain name on your behalf.
+If No-IP decides to renew your expired domain name on your behalf you will have a Renewal Grace Period during which you may reimburse No-IP for the renewal and keep your domain name.
+The Renewal Grace Period is currently 30 days but subject to change under the terms of Section 3 of this Agreement.
+If you do not reimburse No-IP for the renewal during the Renewal Grace Period, then your domain name will be placed on Hold and flagged for deletion.
+At that point, you will have a 30 day period during which you may pay No-IP a Redemption fee and redeem your domain name.
+The Redemption fee is currently $150 USD.
+If you do not redeem your domain name prior to the end of the 30 day redemption period, No-IP may, at its sole discretion, delete your domain name or transfer it to another registrant on your behalf.
+
+If your domain is deleted, the Registry also provides a 30 day Redemption Grace Period during which you may pay No-IP a redemption fee and redeem your domain name.
+The redemption fee is currently $150. If you do not redeem your domain name prior to the end of the Registry's Redemption Grace Period, then the Registry will release your name and it will become available for registration on a first-come-first-served basis.
+
+Current renewal fees can be found [here](https://www.noip.com/pricing).
+
+### 3. Term of Agreement and Modifications
+
+The term of this agreement shall continue in full force and effect as long as You have any domain name registered through No-IP.
+You agree that You will not transfer any domain name registered through No-IP to another domain name registrar during the first sixty (60) days from its initial registration date.
+You further agree that No-IP may charge You a small fee if You cancel Your domain within the five (5) day grace period after registering Your domain with No-IP.
+No-IP will not charge You a fee if No-IP cancels Your domain name during this period because of fraud.
+
+You agree that No-IP may modify this agreement from time to time.
+No-IP may also discontinue services it provides under this agreement.
+You agree to be bound by any changes No-IP may reasonably make to this agreement when such changes become effective.
+Should You elect to cancel Your agreement with No-IP, You will not receive a refund for any fees You may have paid to No-IP.
+
+You agree that No-IP shall not be bound by any representations made by third parties who You may use to purchase services from No-IP, and that any statements of a general nature, posted on our web site or contained in No-IP's promotional materials, will not be deemed to modify this Agreement or to bind No-IP.
+
+Modifications to your service can be made at any time during your term.
+Upgrade charges will be pro-rated based on the number of days remaining on your current term.
+Upgrades will take effect upon successful payment.
+
+### 4. Use and Updating of Your Information
+
+You agree to notify No-IP within five (5) business days when any of the information You provided as part of this application and registration process changes.
+It is Your responsibility to keep this information in a current and accurate status.
+Failure by You, for whatever reason, to provide No-IP with accurate and reliable information on an initial and continual basis shall be considered to be a material breach of this agreement.
+Failure by You, for whatever reason, to respond within five (5) business days to any inquiries made by No-IP to determine the validity of information provided by You shall also be considered to be a material breach of this agreement.
+You should be sure to print out and retain a copy of the receipt for the purchase of Your domain name(s).
+
+You agree that for each domain name registered by You, the following contact data is required: postal address, email address, telephone number and, if available, a facsimile number for the registered name holder.
+The same contact information is required for a technical contact, an administrative contact and a billing contact, if they are different from the registered name holder.
+You acknowledge and agree that domain name registration process requires that this contact information be shared with the registry operator.
+As required by ICANN, this information must also be made publicly available by means of Whois, and the registry operator may also be required to make this information publicly available by Whois.
+Both No-IP and the registry operator may be required to archive this information with a third party escrow service.
+You hereby consent and give permission for all such requirements and disclosures.
+Further, You represent and warrant that, if You are providing information about a third party, You have notified the third party of the disclosure and the purpose for the disclosure and You have obtained the third party's consent to such disclosure.
+
+You agree that for each domain name registered by You the following information will be made publicly available in the Whois directory and may be sold in bulk as set forth in the ICANN agreement:
+
+- The domain name
+
+- Your name and postal address
+
+- The email address, postal address, voice and fax numbers for technical and administrative contacts
+
+- The Internet protocol numbers for the primary and secondary name servers
+
+- The corresponding names of the name servers
+
+- The original date of registration and expiration date
+
+You agree that, to the extent permitted by ICANN, No-IP may make use of the publicly available information You provided during the registration process.
+If You engage in the reselling of domain names, You agree to provide to any individuals whose personal information You have obtained information about the possible uses of their personal information pursuant to ICANN policy.
+You also agree to obtain consent, and evidence of consent, from such individuals for such use of the personal information they provide.
+
+### 5. Dispute Resolution Policy
+
+You agree to be bound by our current Dispute Resolution Policy and the ICANN the Uniform Domain Name Dispute Resolution Policy (ÒUDRPÓ). Our DRP and the UDRP are incorporated herein and made a part of this Agreement.
+You can view our DRP and the UDRP online.
+You agree that No-IP may from time to time modify its Dispute Resolution Policy.
+No-IP will post any changes to its Dispute Resolution Policy at least 30 days before they become effective.
+You agree that by maintaining Your domain name registrations with No-IP after the updated policy becomes effective You agree to the Dispute Resolution Policy as amended.
+You agree to review No-IP's web site periodically to determine if changes have been made to the Dispute Resolution Policy.
+If You cancel Your agreement with No-IP as a result of the modified Dispute Resolution Policy, no fees will be refunded to You.
+
+You agree that if a dispute arises as a result of one or more domain names You have registered using No-IP, You will indemnify, defend and hold No-IP harmless as provided for in this agreement.
+You also agree that if No-IP is notified that a complaint has been filed with a governmental, administrative or judicial body, regarding a domain name registered by You using No-IP, No-IP, in its sole discretion, may take whatever action No-IP deems necessary regarding further modification, assignment of and/or control of the domain name deemed necessary to comply with the actions or requirements of the governmental, administrative or judicial body until such time as the dispute is settled.
+In this event, You agree to hold No-IP harmless for any action taken by No-IP.
+
+### 6. Sale and Transfer of Domain Names
+
+If You transfer any domain name, You agree to provide the information required by, and to abide by, the procedures and conditions set forth in our Domain Transfer Agreement [http://no-ip.com/legal/domain-transfer-agreement.php](https://www.noip.com/legal/domain-transfer-agreement). In order to further protect Your domain, any domain registered with No-IP or transferred to No-IP shall be placed on lock status.
+The domain must be placed on unlock status in order to modify any of the Whois information (including the name servers) or initiate a transfer of the domain name away from No-IP to a new Registrar.
+You may log into Your account with No-IP at any time after Your domain name has been successfully transferred to No-IP, and change the status to unlock.
+
+In the event You are purchasing a domain name on behalf of a third party customer, You agree to inform any such customer that they are in fact registering their domain name through No-IP and that No-IP is an accredited registrar with ICANN.
+You agree to provide complete, accurate and current data for each such registrant to be added to a registry in accordance with ICANN requirements for inclusion in the Whois database.
+You agree not to represent that You are an ICANN accredited registrar or that You are in any way providing superior access to the ICANN Domain Name Registry.
+You also agree not to use the ICANN trademark logo in any of Your promotional materials, including Your web site.
+
+You agree to obtain from each of Your customers written acceptance of No-IP's then current Domain Registration Agreement, and to retain evidence of their acceptance for a period of not less than three (3) years.
+Should You require that Your customers accept additional terms and conditions beyond those required by No-IP, You agree that such additional terms and conditions shall not conflict with No-IP's Domain Registration Agreement or any of the policies and business procedures adopted by ICANN.
+
+You agree that No-IP is not lending You access to its registrar connections or its registry access, nor will You be deemed to be a registrar in Your own right by reason of this Agreement.
+Furthermore, You agree that You will not attempt to gain access to No-IP's registrar connections or registry access.
+
+You agree to provide Your customers with adequate customer support, and to maintain contact with them with to provide a means for them to communicate changes in the information they provided as part of the domain name registration process.
+Upon receiving corrected or updated information from them, You will provide such information to No-IP within 5 business days so No-IP may update its registration records.
+You will retain copies of all communications between You and Your customers and will upon request provide No-IP copies of same.
+
+### 7. Remedies for Breach of Agreement
+
+You agree that, in addition to other remedies set forth in this agreement, (i) Your ability to use any of the Services provided by No-IP is subject to cancellation or suspension in the event there is an unresolved breach of this agreement and/or suspension or cancellation is required by any policy now in effect or adopted later by ICANN, and (ii) Your registration of any domain names shall be subject to suspension, cancellation or transfer pursuant to any ICANN adopted specification or policy, or pursuant to any No-IP procedure not inconsistent with an ICANN adopted specification or policy, (1) in order to correct mistakes by No-IP or the registry operator in registering any domain name or (2) for the resolution of disputes concerning any domain name.
+
+You agree that Your failure to comply completely with the terms and conditions of this agreement and any No-IP rule or policy may be considered by No-IP to be a material breach of this agreement and that No-IP may provide You with notice of such breach in writing, including electronically (i.e., by email). In the event You do not provide No-IP within ten (10) business days with evidence that You have not breached this Agreement or Your obligations to No-IP, No-IP may terminate its relationship with You and take any remedial action available to No-IP under applicable law.
+Such remedial action may be implemented without notice to You and may include, but is not limited to, canceling the registration of any of Your domain names and discontinuing any services provided by No-IP to You.
+No fees will be refunded to You should Your agreement be cancelled or services be discontinued because of a breach.
+
+No-IP's failure to act upon or notify You of any event that may constitute a breach shall not relieve You from or excuse the fact that You have committed a breach.
+
+### 8. Restrictions on Use of Services and Refusal to Register Domain
+
+You agree not to use or to allow or enable others to use the Services for the purposes of:
+
+- The transmission of unsolicited email (Spam).
+
+- Repetitive, high volume inquires into any of the Services (i.e. domain name availability, etc.).
+
+If You are hosting Your domain's domain name servers ("DNS") on No-IP's servers, or are using our systems to forward a domain, URL, or otherwise to a system or site hosted elsewhere, or if You have your domain name registered with No-IP, You are responsible for ensuring that there is no excessive overloading on No-IP's DNS systems.
+You may not use No-IP's servers or Your domain as a source, intermediary, reply to address, or destination address for mail bombs, Internet packet flooding, packet corruption, or other abusive attack.
+Server hacking or other perpetration of security breaches is prohibited.
+You agree that No-IP reserves the right to deactivate Your domain name from its DNS system if No-IP deems it is the recipient of activities caused by Your site that threaten the stability of the No-IP network.
+
+No-IP expressly reserves the right to deny, cancel or transfer any registration that it deems necessary, in its discretion, to protect the integrity and stability of the registry, to comply with any applicable laws, government rules or requirements, requests of law enforcement, in compliance with any dispute resolution process, or to avoid any liability, civil or criminal, on the part of No-IP, as well as its affiliates, subsidiaries, officers, directors and employees.
+No-IP also reserves the right to freeze a domain name during resolution of a dispute.
+
+You agree that No-IP, in its sole discretion and without liability to You, may refuse to accept the registration of any domain name.
+No-IP also may in its sole discretion and without liability to You delete the registration of any domain name during the first thirty (30) days after registration has taken place.
+No-IP may also cancel the registration of a domain name, after thirty (30) days, if that name is being used, as determined by No-IP in its sole discretion, in association with spam or morally objectionable activities.
+Morally objectionable activities will include, but not be limited to: activities designed to defame, embarrass, harm, abuse, threaten, slander or harass third parties; activities prohibited by the laws of the United States and/or foreign territories in which we or You conduct business; activities designed to encourage unlawful behavior by others, such as hate crimes, terrorism and child pornography; activities that are tortious, obscene, invasive of the privacy of a third party, or racially, ethnically, or otherwise objectionable; activities designed to impersonate the identity of a third party; and activities designed to harm or use unethically minors in any way.
+In the event No-IP refuses a registration or deletes an existing registration during the first thirty (30) days after registration, You will receive a refund of any fees paid to No-IP in connection with the registration either being canceled or refused.
+In the event No-IP deletes the registration of a domain name being used in association with spam or morally objectionable activities, no refund will be issued.
+
+### 9. Limitation of Liability
+
+No-IP's entire liability to you under this agreement, and your only remedy in connection with any Service and for any breach of this agreement by No-IP, shall be limited to the fees you paid to No-IP for the particular Service in contention.
+No-IP and its agents and contractors shall not be liable for any direct, indirect incidental, special, or consequential damages resulting from the use of or inability to use any of No-IP's services or for the cost of obtaining substitute services.
+In those states that do not permit the limitation or elimination of liability for certain types of damage, No-IP's liability shall be limited to the smallest amount permitted by law.
+No-IP specifically disclaims any liability resulting from:
+
+1. access delays or interruptions to our web site or domain name registration system
+
+2. data non-delivery or mis-delivery between You and No-IP
+
+3. events beyond our control (i.e. acts of God)
+
+4. the loss of registration or processing of a domain name or the use of a domain name
+
+5. the failure for whatever reason to renew a domain name registration
+
+6. the unauthorized use of Your account with No-IP or any of Services provided to You by No-IP
+
+7. errors, omissions or misstatements
+
+8. deletion of, failure to store, or failure to process or act upon email messages
+
+9. processing of updated information to Your registration record
+
+10. development or interruption of Your web site
+
+11. errors taking place with regard to the processing of Your application
+
+12. application of No-IP's Dispute Resolution Policy
+
+13. any act or omission caused by You or Your agent (whether authorized by You or not)
+
+### 10. Indemnity
+
+You agree to release, defend, indemnify and hold harmless No-IP and its contractors, agents, employees, offices, directors, shareholders and affiliates from and against any losses, damages or costs, including reasonable attorney's fees, resulting from any claim, action, proceeding suit or demand arising out of or related to the use by You (including Your agents, affiliates or anyone using Your account with No-IP, whether or not with Your permission) of the Services.
+Should No-IP be notified of a pending law suit, or receive notice of the filing of a law suit, No-IP may seek a written confirmation from You concerning Your obligation to indemnify No-IP.
+Your failure to provide such a confirmation may be considered a breach of this agreement.
+
+### 11. Representations and Warranties
+
+You warrant that all information provided by You as part of the registration process is complete and accurate.
+You also warrant that each registration You make is made in good faith and that You have no knowledge of it infringing upon or conflicting with the legal rights of a third party, including any party's service mark registration, trademark or trade name.
+You also warrant that the domain name being registered will not be used in connection with any illegal activity.
+
+You agree that No-IP makes no representations or warranties of any kind in connection with this Agreement, and specifically that it makes no guaranty to You against the possibility of objection to, or challenge of, the registration or use of any domain name You register with No-IP.
+
+### 12. Disclaimer of Warranties
+
+No-IP expressly disclaims all warranties of any kind, whether express or implied, including, but not limited to, the implied warranties of merchantability, fitness for a particular purpose and non-infringement.
+No-IP makes no warranty that its Service(s) will meet your requirements, or that the Service(s) will be uninterrupted, timely, secure, or error free, or that defects will be corrected.
+No-IP does not warrant, nor make any representations regarding the use, or results of, any of the services it provides, in terms of their correctness, accuracy, reliability, or otherwise.
+
+### 13. Severability and Completeness
+
+You agree that the terms of this Agreement are severable.
+If any part of this Agreement is determined to be unenforceable or invalid, that part of the agreement will be interpreted in accordance with applicable law as closely as possible, in line with the original intention of both parties to the Agreement.
+The remaining terms and conditions of the Agreement will remain in full force and effect.
+You agree that this agreement including the policies it refers to (i.e. our Dispute Resolution Policy, etc.) constitute the complete and only agreement between You and No-IP regarding the services contemplated herein.
+
+### 14. Venue and Waiver of Jury Trial
+
+Disputes arising under this Agreement (other than those subject to the UDRP) shall be governed by the laws of the state of Nevada without regard to the conflicts of laws provisions thereof.
+By executing this Agreement, You agree that all disputes arising hereunder shall be decided by the state or federal courts of the state of Nevada, and You consent to the personal jurisdiction of such courts.
+You also agree to waive the right to trial by jury in any proceeding that takes pace relating to or arising out of this agreement.
+
+### 15. Notices
+
+You agree that all notices (except for notices concerning breach of this Agreement) from No-IP to You may be posted on our web site and will be deemed delivered within thirty (30) days after posting.
+Notices concerning breach will be sent either to the email address You have on file with us or mailed first class postage to the postal address You have on file with us.
+In both cases, delivery shall be deemed to have been made five (5) days after the date sent.
+Notices from You to us shall be made by email to the address we provide on our web site.
+Delivery shall be deemed to occur five (5) days after the date sent.
+
+### 16. Provisions Applicable to All Registrations
+
+You agree to be bound by the rules, policies, and agreements of each Registry from which You purchase a domain registration, including, but are not limited to, Top Level Domain Registries and Second Level Domain Registries.
+
+### 17. Provisions specific to .COM, .NET, AND .CC registrations
+
+#### * Indemnification *
+
+You agree to indemnify, defend and hold harmless the .COM, .NET, and .CC Registry Operator, VeriSign, Inc., and its directors, officers, employees, agents, and affiliates from and against any and all claims, damages, liabilities, costs and expenses, including reasonable legal fees and expenses, arising out of or relating to Your domain name registration(s). This indemnification requirement shall survive the termination or expiration of the registration agreement.
+
+### 18. Provisions Specific to .ORG Registrants
+
+#### * Indemnification *
+
+You agree to indemnify, defend and hold harmless the .ORG Registry Operator, Public Interest Registry, and its subcontractors, shareholders, directors, officers, employees, agents, and affiliates from and against any and all claims, damages, liabilities, costs and expenses, including reasonable legal fees and expenses arising out of or relating to Your domain name registration(s). This indemnification requirement shall survive the termination or expiration of the registration agreement.
+
+### 19. Provisions Specific to .INFO Registrants
+
+#### * Indemnification *
+
+You agree to indemnify, defend and hold harmless the .INFO Registry Operator, Afilias Limited, and its subcontractors, shareholders, directors, officers, employees, agents, and affiliates from and against any and all claims, damages, liabilities, costs and expenses, including reasonable legal fees and expenses arising out of or relating to your domain name registration.
+This indemnification requirement shall survive the termination or expiration of the registration agreement.
+
+### 20. Additional Provisions Applicable to .INFO Registrants
+
+If You are registering a .INFO domain name, You also hereby agree to:
+
+1. consent to the use, copying, distribution, publication, modification and other processing of Your personal data by the .info Registry Operator and its designees and agents;
+
+2. submit to proceedings commenced under ICANN's UDRP and the Sunrise Dispute Resolution Policy ("SDRP");
+
+3. immediately correct and update the registration information for the Registered Name during the registration term for the Registered Name; and
+
+4. acknowledge that the Registry Operator will have no liability of any kind for any loss or liability resulting from the proceedings and processes relating to the Sunrise Period or the Land Rush Period, including, without limitation: (a) the ability or inability of a registrant to obtain a Registered Name during these periods, and (b) the results of any dispute over a Sunrise Registration.
+
+### 21. Additional Provisions Applicable To .BIZ Registrants
+
+#### * .BIZ Restrictions *
+
+Registrations in the .BIZ TLD must be used or intended to be used primarily for bona fide business or commercial purposes.
+For purposes of the .BIZ Registration Restrictions ("Restrictions"), "bona fide business or commercial use" shall mean the bona fide use or bona fide intent to use the domain name or any content, software, materials, graphics or other information thereon, to permit Internet users to access one or more host computers through the DNS:
+
+1. To exchange goods, services, or property of any kind;
+
+2. In the ordinary course of trade or business; or
+
+3. To facilitate (i) the exchange of goods, services, information, or property of any kind; or, (ii) the ordinary course of trade or business. Registering a domain name solely for the purposes of (1) selling, trading or leasing the domain name for compensation, or (2) the unsolicited offering to sell, trade or lease the domain name for compensation shall not constitute a "bona fide business or commercial use" of that domain name.
+
+#### * .BIZ Certification *
+
+As a .BIZ domain name registrant, You hereby certify to the best of Your knowledge that:
+
+1. The registered domain name will be used primarily for bona fide business or commercial purposes and not (i) exclusively for personal use; or (ii) solely for the purposes of (1) selling, trading or leasing the domain name for compensation, or (2) the unsolicited offering to sell, trade or lease the domain name for compensation. More information on the .BIZ restrictions, which are incorporated herein by reference, are available online .
+
+2. You have the authority to enter into the registration agreement; and
+
+3. The registered domain name is reasonably related to Your business or intended commercial purpose at the time of registration.
+
+#### * Domain Name Dispute Policy *
+
+If You reserved or registered a .BIZ domain name through us, You agree to be bound by our current domain name dispute policy that is incorporated herein and made a part of this Agreement by reference.
+Please take the time to familiarize Yourself with that policy.
+In addition, You hereby acknowledge that You have read and understood and agree to be bound by the terms and conditions of the following documents, as they may be amended from time to time, which are hereby incorporated and made an integral part of this Agreement:
+
+1. The Uniform Domain Name Dispute Policy;
+
+2. The Start-up Trademark Opposition Policy ("STOP")[http://www.neulevel.biz/ardp/docs/stop.html](http://www.neulevel.biz/ardp/docs/stop.html&sa=D&ust=1557185954708000); and
+
+3. The .BIZ Restrictions Dispute Resolution Criteria and Rules [http://www.neulevel.biz/ardp/docs/rdrp.html](http://www.neulevel.biz/ardp/docs/rdrp.html&sa=D&ust=1557185954708000)>.
+
+The STOP sets forth the terms and conditions in connection with a dispute between a registrant of a .BIZ domain name ("Registrant") with any third party (other than Registry Operator or Registrar) over the registration or use of a .BIZ domain name registered by Registrant that is subject to the Intellectual Property Claim Service.
+The Intellectual Property Claim Service, a service introduced by Registry Operator to notify a trademark or service mark holder ("Claimant") that a second-level domain name has been registered in which that Claimant claims intellectual property rights.
+In accordance with the STOP and its associated Rules, those Claimants will have the right to challenge registrations through independent ICANN-accredited dispute resolution providers.
+
+The UDRP sets forth the terms and conditions in connection with a dispute between a Registrant and any party other than the Registry Operator or Registrar over the registration and use of an Internet domain name registered by Registrant.
+
+The RDRP sets forth the terms under which any allegation that a domain name is not used primarily for business or commercial purposes shall be enforced on a case-by-case, fact specific basis by an independent ICANN-accredited dispute provider.
+None of the Restrictions will be enforced directly by or through the Registry Operator.
+The Registry Operator will not review, monitor, or otherwise verify that any particular domain name is being used primarily for business or commercial purposes or that a domain name is being used in compliance with the SUDRP or UDRP processes.
+
+#### * Domain Name Disputes *
+
+You agree that, if Your use of our domain name registration services is challenged by a third party, You will be subject to the provisions specified in our dispute policy in effect at the time of the dispute.
+You agree that in the event a domain name dispute arises with any third party, You will indemnify and hold us harmless pursuant to the terms and conditions set forth below in this Agreement.
+If we are notified that a complaint has been filed with a judicial or administrative body regarding Your use of our domain name registration services, You agree not to make any changes to Your domain name record without our prior approval.
+We may not allow You to make changes to such domain name record until (i) we are directed to do so by the judicial or administrative body, or (ii) we receive notification by You and the other party contesting Your registration and use of our domain name registration services that the dispute has been settled.
+Furthermore, You agree that if You are subject to litigation regarding Your registration and use of our domain name registration services, we may deposit control of Your domain name record into the registry of the judicial body by supplying a party with a registrar certificate from us.
+
+#### * Reservation of Rights *
+
+No-IP and the .BIZ Registry Operator, NeuLevel, Inc., expressly reserve the right to deny, cancel or transfer any registration that they deem necessary, in its discretion, to protect the integrity and stability of the registry, to comply with any applicable laws, government rules or requirements, requests of law enforcement, in compliance with any dispute resolution process, or to avoid any liability, civil or criminal, on the part of No-IP and/or NeuLevel, Inc., as well as their affiliates, subsidiaries, officers, directors and employees.
+No-IP and NeuLevel, Inc. also reserve the right to freeze a domain name during resolution of a dispute.
+
+#### * Indemnification *
+
+You agree to indemnify, defend and hold harmless the .BIZ Registry Operator, NeuLevel, Inc., and its directors, officers, employees, agents, and affiliates from and against any and all claims, damages, liabilities, costs and expenses, including reasonable legal fees and expenses arising out of or relating to Your domain name registration.
+This indemnification requirement shall survive the termination or expiration of the registration agreement.
+
+### 22. Provisions Applicable To .US Registrations
+
+You agree to be bound by any registry rules, policies, and agreements for this ccTLD.
+The registration guidelines for this ccTLD are available online [http://www.nic.us/policies/docs/ustld_nexus_requirements.pdf](http://www.nic.us/policies/docs/ustld_nexus_requirements.pdf&sa=D&ust=1557185954711000) and are incorporated herein.
+These policies may prohibit You from changing, transferring, or assigning the name You have submitted as Registrant.
+
+You certify that you meet the following Nexus Requirements to qualify to register and use a .US domain name.
+
+A. You are either:
+
+1. A natural person (i) who is a United States citizen, (ii) who is a permanent resident of the United States of America or any of its possessions or territories, or (ii) whose primary place of domicile is in the United States of America or any of its possessions, or;
+
+2. An entity or organization that is (i) incorporated within one of the fifty (50) U.S. states, the district of Columbia, or any of the United States possessions or territories or (ii) organized or otherwise constituted under the laws of a state of the United States of America, the District of Columbia or any of its possessions (including a federal, state, or local government of the United States, or a political subdivision thereof, and non-commercial organizations based in the United States), or;
+
+3. A foreign entity or organization that has a bona fide presence in the United States of America or any of its possessions or territories that also (i) regularly engages in lawful activities (sales of goods or services or other business, commercial or non-commercial including not-for-profit activities) in the United States, or (ii) maintains an office or other property within the United States.
+
+B. The name servers listed for all .US domain names must be based within the United States of America or any of its possessions or territories.
+
+You further certify that No-IP has requested specific information regarding how You meet the Nexus requirement and that you have willingly volunteered such information.
+You understand and agree that such information will be verified and will be shared with the .US Registry.
+
+You understand and agree that if such information cannot be verified, or if You fail to continue to abide by the Nexus Requirements, the registered domain name shall be subject to immediate cancellation.
+
+#### * Indemnification *
+
+You agree to indemnify and hold harmless the .US Registry Operator, NeuStar, and its directors, officers, employees, representatives, agents, affiliates, and stockholders from and against any and all claims, suits, actions, other proceedings, damages, liabilities, cost and expenses of any kind, including without limitation reasonable legal fees and expenses, arising out of or relating to Your (i) .US domain name registration and (ii) use of any .US registered domain name.
+
+#### * .US Registration Restrictions *
+
+You understand and agree that when You register one of these domains, You are prohibited by the .US policy (available online) [http://www.neustar.us/policies/docs/registration_review_policy.pdf](http://www.neustar.us/policies/docs/registration_review_policy.pdf&sa=D&ust=1557185954713000) from using in the domain name any variation of any of the "seven words" identified in the U.S. Supreme Court decision FCC v.
+Pacifica Foundation.
+
+Further, You acknowledge and agree that You are not permitted to purchase private or proxy .US registrations.
+You shall register for any and all .US registrations using Your personal information, which information You represent and warrant is current, accurate and complete.
+
+### 23. Provisions Specific To .WS Registrations
+
+#### * Indemnification *
+
+You agree to indemnify, defend and hold harmless the .WS Registry Operator, Global Domains International, Inc., and its directors, officers, employees, agents, and affiliates from and against any and all claims, damages, liabilities, costs and expenses, including reasonable legal fees and expenses arising out of or relating to Your domain name registration(s).
+
+You agree to be bound by any registry rules, policies, and agreements for this ccTLD.
+The registration policies for this ccTLD are available online and are incorporated herein.
+
+== doc: domain-renew-delete-agreement ==
+title: Domain Registration Auto-Renewal
+--
+### Domain Registration Auto-Renewal
+
+At No-IP.com, domain names are registered for fixed periods and will be automatically renewed for one year 30 days before the expiration date of the service.
+Renewals will continue at this interval until You cancel the service.
+No-IP will automatically renew any domain name that is up for renewal, and will take payment from the Payment Method You have on file with No-IP, at No-IP's then current rates.
+
+### Domain Registration Renewal Reminders & Deletion Grace Period
+
+Renewal notifications will be sent via email to the email address on file 30, 14, 7, 3, 1 and 0 days prior the the domain expiration date.
+If for any reason No-IP is not able to take the payment from the Payment Method You have on file, and You fail to respond to our notices, Your domain name registration will expire.
+Notices of expiration will be sent via email to the email address on file on the day of expiration.
+Additionally, Past Due notices are sent via email 1, 3 and 30 days after the expiration date.
+It is Your responsibility to keep current Your Payment Method information, which includes the expiration date if You are using a credit card.It is important that all of our email addresses are white listed and protected from spam or junk mail blocking and that there is a valid and working email address on file with No-IP.com so that customers can receive these types of communications.
+
+### Redemption Grace Period
+
+If an expired domain name registration is not renewed as outlined above, absent extenuating circumstances, we will delete the domain name registration.
+Registry Operators may provide registrars with the ability to "redeem" a deleted domain name registration for a customer, and we in turn may (but are not obligated to) provide customers with an ability to redeem a particular domain name registration.
+Such a Redemption Grace Period (RGP) is not guaranteed and customers should renew their domain name registration services in advance of the domain name registration expiration date(s) to avoid deletion of domain name registration services.
+Currently, the Registry Operators provide an RGP for 30 days from the date of deletion.
+If we decide to provide the redemption service to a customer, we charge a fee of $150.00 US to redeem plus a renewal fee to renew a domain name registration during the RGP.
+If the domain name registration is not redeemed by the expiration of the RGP, it is then placed on "Pending Delete" status for five additional days, after which it is deleted and the domain name character string is then once again available for registration.
+In the event that a domain name registration is the subject of a Uniform Domain Name Dispute Resolution Policy (UDRP) proceeding and expires or is deleted during the course of the dispute, the party that filed the UDRP proceeding has the option to renew or restore the domain name registration under the same commercial terms as the original customer.
+If the case ultimately is terminated or the arbitrator finds against the filing party, the name may be deleted within 45 days or renewed by No-IP.com or by the customer within the grace period described above.
+
+== doc: domain-transfer-agreement ==
+title: Domain Name Transfer Agreement
+--
+### Domain Name Transfer Agreement
+
+This Domain Name Transfer Agreement ("Agreement") is by and between Vitalwerks Internet Solutions, LLC. ("No-IP") a/an Nevada limited liability corporation and You, Your heirs, agents, successors and assigns ("You"), and is made effective as of the date of electronic execution.
+This Agreement sets forth the terms and conditions of Your use of No-IP's Domain Name Transfer and represents the entire agreement between You and No-IP.
+This Agreement sets forth the terms and conditions of transferring a registered domain name from any other Registrar TO No-IP (as "Registrar"). By participating in this transaction, You acknowledge that You have read, understand and agree to be bound by all the terms and conditions of this Agreement, including our dispute policy, along with any new, different or additional terms, conditions or policies including the Universal Terms of Service which No-IP may establish from time to time.
+Such Agreements may be found in the [No-IP Terms of Service](https://www.noip.com/legal/tos).
+
+In addition to transactions entered into by You on Your behalf, You also agree to be bound by the terms of this agreement for transactions entered into on Your behalf by anyone acting as Your Agent, and transactions entered into by anyone who uses the account You've established with No-IP, whether or not the transactions were in Your behalf.
+You acknowledge that No-IP's acceptance of any application made by You for services provided by No-IP will take place at the Internet Corporation for Assigned Names and Numbers ("ICANN") accredited registrar's offices located in Reno, Nevada, USA.
+
+You acknowledge that No-IP or its licensor is a registrar bound by an agreement between No-IP or its licensor and the Internet Corporation for Assigned Names and Numbers ("ICANN"). You agree that No-IP or its licensor may modify this agreement in order to comply with applicable law and the terms and conditions set forth by the Internet ICANN and/or the Registry Administrator chosen by ICANN, as well as any registration rules or policies that may be published from time to time by No-IP or its licensor.
+
+This Document will be effective upon acceptance of the Registration and Transfer agreements in Step 3 of the Online Transfer Application process.
+
+### Steps for Transferring Your Domain Name Registration
+
+NOTE: Once the transfer is complete, you will be able to RENEW, MODIFY DNS, and perform other functions by logging into Your Account Manager.
+Complete all required information requested through the online transfer application, i.e. contact information, nameserver information, etc. Proceed through to the shopping cart and pay for your transfer(s). Update your Registrant and Administrative contact's email address at your current registrar.
+We will be contacting the Registrant's email address, or if not provided by the registrar, the Administrative contact's email address for transfer approval.
+The transfer will only be initiated upon approval from your Registrant or Administrative contact.
+Once initiated, a transfer will be accepted or denied by the losing registrar within 7 days.
+
+### Failed or Rejected Transfer Requests
+
+No-IP may elect to accept or reject your domain name transfer application for any reason at its sole discretion.
+Rejections may include, but are not limited to: The current Registrar rejected the transfer.
+The original registration took place less than sixty (60) days prior to the transfer request.
+The domain name has been placed in a locked status by either the Registry or by the losing registrar.
+The domain was transferred to No-IP less than sixty (60) days prior to the transfer request.
+The domain name expired but was not renewed.
+The domain name expired and was renewed during the forty-five (45) day grace period, and the forty-five (45) day grace period has not yet passed.
+The Domain Name Registrant was changed less than sixty (60) days prior to the transfer request.
+Any pending bankruptcy of the current domain name holder.
+Any dispute over the identity of the domain name holder.
+Any situation described in the Dispute Policy.
+Transfer orders over thirty (30) days old.
+
+### Terms for Transferring Domain Names
+
+Upon successful transfer, No-IP.com shall become the Registrar of Record.
+You will still be the Registrant of the domain -- No-IP will become the Registrar of the domain name.
+Your registration will be automatically extended by one year.
+Domain name registration transfers may only be initiated once acceptance of the transfer agreement is recorded, payment is made and the Administrative contact has responded positively to our email message asking for Permission to Transfer.
+The email message asking for Permission to Transfer will be sent to the Domain Name(s) Administrative contact as identified in the previous Registrar's WHO-IS database.
+You agree to retain a copy for Your own records of the receipt for purchase of Your domain name.
+The Administrative contact will be acting on behalf of the Registrant and has legal authority to initiate this transfer request.
+You are responsible for updating the Administrative contact's email as identified in the previous Registrar's WHO-IS database.
+
+### Transfers of Recently Renewed Domain Names
+
+You understand that if you are transferring a domain name that has been recently renewed there is the potential that the renewal year will be lost.
+The renewal year will be lost if: the domain name was renewed during the forty-five (45) day grace period after the expiration date had passed; and forty-five (45) days have not yet passed since that expiration date.
+You understand and agree that No-IP is not responsible for this lost year and that No-IP will not credit that year to your domain.
+You will need to review the registration agreement you have with your previous registrar to determine if you are due a refund or credit for the lost year.
+Please contact your previous registrar if you have any questions about the lost year.
+You understand and agree that No-IP will not intervene in the recovery of any such lost registration years that occur during the transfer of your domain name.
+
+### Limitation of Liability
+
+YOU AGREE THAT No-IP WILL NOT BE LIABLE FOR: ANY SUSPENSION OR LOSS OF THE DOMAIN NAME REGISTRATION IN YOUR NAME USE OF YOUR DOMAIN NAME REGISTRATION BY YOU OR OTHERS, WHETHER OR NOT AUTHORIZED BY YOU TO HAVE SUCH USE INTERRUPTION OF BUSINESS ACCESS DELAYS OR ACCESS INTERRUPTIONS TO THIS SITE OR THE WEB SITE(S) YOU ACCESS BY THE DOMAIN NAME REGISTERED IN YOUR NAME DATA NON-DELIVER, MIS-DELIVERY, CORRUPTION, DESTRUCTION OR OTHER MODIFICATION EVENTS BEYOND No-IP'S REASONABLE CONTROL THE PROCESSING OF THIS APPLICATION OF THE DISPUTE POLICY No-IP WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY KIND (INCLUDING LOST PROFITS) REGARDLESS OF THE FORM OF ACTION WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), BREACH OF WARRANTIES, EITHER EXPRESS OR IMPLIED, OR OTHERWISE, EVEN IF No-IP ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+SOME STATES MAY NOT ALLOW SUCH A BROAD EXCLUSION OR LIMITATION OF LIABILITY FOR DAMAGES, AS CONTAINED HEREIN; IN SUCH STATES, OUR LIABILITY IS LIMITED TO THE FULL EXTENT PERMITTED BY LAW.
+IN NO EVENT SHALL No-IP MAXIMUM AGGREGATE LIABILITY EXCEED THE TOTAL AMOUNT PAID BY YOU FOR REGISTRATION OF A DOMAIN NAME.
+
+### Indemnification
+
+You agree to defend, indemnify, and hold harmless No-IP for any loss, damages, or costs, including reasonable attorneys' fees, resulting from any third party claim, action, or demand related to the registration or use of the domain name registered in your name.
+This indemnification is in addition to any indemnification required of you under the Dispute Policy.
+
+### Data for Domain Transfer
+
+You understand that this is a request for a domain name transfer of registrars.
+By acceptance of this Transfer Agreement, you are requesting that the domain name registration be transferred from the current registrar to No-IP.
+As the current authorized Registrant of the domain name(s), you agree to authorize this transfer by notifying your Administrative contact of his/her responsibilities with respect to this transfer.
+You acknowledge that you or the new registrant and No-IP have entered into a [Domain Name Registration Agreement](https://www.noip.com/legal/domain-registration-agreement) (hereinafter referred to as "Registration Agreement"). You have read, understood, and agree to be legally bound by the agreements that govern all domain names registered through No-IP as found on the legal agreements page, including the [Domain Name Registration Agreement](https://www.noip.com/legal/domain-registration-agreement); the dispute policy; this Agreement; any No-IP policies and procedures that are or may be published from time to time by No-IP, ICANN, and/or the Registry Administrator chosen by ICANN.
+
+### Other Venue
+
+Agreement shall be governed by, and construed and enforced in accordance with, the internal laws of the State of Nevada applicable to contracts made and to be performed wholly therein, without regard to principles of conflicts of laws.
+Venue for any dispute shall be in Reno, Nevada and each party expressly consents in the jurisdiction of the federal and state courts located in Washoe County, Nevada.
+
+### Notices
+
+All notices and other communications under this Agreement shall be in writing to Domain Transfer Dept, 425 Maestro Dr. Second Floor Reno, NV 89511 USA.
+
+### Entire Agreement
+
+This Agreement, together with all Exhibits hereto, constitutes the entire understanding and agreement of the parties with respect to its subject matter, and supersedes all prior understandings and agreements, whether written or oral, with respect to such subject matter.
+No waiver, modification or amendment of any provision of this Agreement will be effective unless it is in writing and signed by the parties without limiting the foregoing, no waiver shall be implied by or deemed to have occurred on account of any course of conduct or dealing.
+No additional or different terms provided in any purchase order or acceptance or similar document shall be binding unless executed by authorized representatives of both parties
+
+== doc: pp ==
+title: Privacy Policy
+--
+## Privacy Policy
+
+No-IP.com takes your privacy seriously.
+By visiting No-IP.com or using our Service, you are consenting to the practices described in this Privacy Policy (this "Policy").
+
+## What Does This Policy Cover?
+
+This Policy covers how No-IP.com treats personal information that No-IP.com collects and receives, including via www.No-IP.com, all related websites, networks, embeddable widgets, downloadable software, mobile applications (including tablet applications), DNS Hosting, dynamic DNS, URL Redirection, email hosting, domain name registration, server monitoring, SSL certificates and software utilities provided by us and on which a link to this Policy is displayed (each a "Service" and collectively "Services"). This includes information related to your use of No-IP.com products and services, and information about you that is personally identifiable - such as your name, address, email address, IP address and phone number.
+
+The website contains links to other sites.
+No-IP.com is not responsible for the content or privacy practices of these sites and this Policy does not apply to the practices of those companies that are not affiliated with No-IP.com.
+
+## What Information Do We Collect?
+
+### Information You Provide
+
+When you register for or use the Service, No-IP.com collects what is generally called "personally identifiable information," "personal information," or "personal data." All these terms refer to information that specifically relates to or identifies a particular individual.
+Personal information also includes information that when linked to other information identifies a specific individual.
+Our site's registration area requires customers to supply contact information, such as name and email address, and demographic information, such as your ZIP code.
+No-IP.com also collects information about your transactions with us, including information about your use of our Service.
+When you place an order, No-IP.com requests additional personal data, such as credit card number.
+Your financial data is used for the sole purpose of billing you for products and services.
+To participate in our online surveys and contests, you will also be required to supply contact and demographic information.
+
+### "Cookies" Information
+
+When you use the Service, we may send one or more cookies – small text files containing a string of alphanumeric characters – to your device.
+We may use both session cookies and persistent cookies.
+A session cookie disappears after you close your browser.
+A persistent cookie remains after you close your browser and may be used by your browser on subsequent visits to the Service.
+Consult your device's web browser "Help" file to learn the proper way to modify your cookie settings.
+Please note that if you delete, or choose not to accept, cookies from the Service, you may not be able to utilize the features of the Service to their fullest potential.
+
+### "Automatically Collected" Information
+
+When you use the Service, we automatically record certain information about your requests and interactions with the Service, including information from your device, by using various types of technology, including "clear gifs" or "web beacons" or APIs.
+This "automatically collected" information may include your IP address or other device address or ID, web browser and/or device type, the web pages or sites that you visit just before or just after you use the Service, the pages or other content you view or otherwise interact with on the Service, and the dates and times that you visit, access, or use the Service.
+We also may use these technologies to collect information regarding your interaction with email messages we send you, such as whether you opened, clicked on, or forwarded a message.
+This information is gathered from all users.
+
+### Location Information
+
+If you use our Service, we may receive your generic location (such as city or country) or, with your consent, precise geographic location data from your mobile device when the app is running and when it is not running.
+We use geoip database lookups to determine the country you are located in or to deliver content in the local language.
+
+### Integrated Services
+
+You may be given the option to access or register for the Service through the use of your user name and passwords for certain services provided by third parties (each, an "Integrated Service"), such as through the use of your Google or Facebook credentials, or otherwise have the option to authorize an Integrated Service to provide personal information or other information to us.
+By authorizing us to connect with an Integrated Service, you authorize us to access and store your personal information that the Integrated Service makes available to us, including your name and email address, and to use and disclose such information in accordance with this Policy.
+You should check your privacy settings on each Integrated Service to understand and change the information sent to us through each Integrated Service.
+Please review each Integrated Service’s terms and privacy policies carefully before using their services and connecting to our Service.
+
+### Information from Other Sources
+
+We may obtain information, including personal information, from third parties and sources other than the Service, such as our partners, advertisers, customers, and Integrated Services.
+If we combine or associate information from other sources with personal information that we collect through the Service, we will treat the combined information as personal information in accordance with this Policy.
+
+## How Do We Use the Information We Collect?
+
+We use the information we collect in a variety of ways in providing the Service and operating our business, including the following: We use the information that we collect to operate, maintain, enhance and provide all features of the Service, to provide services and information that you request, to respond to comments and questions and otherwise to provide support to users, and to process and deliver entries and rewards in connection with promotions that may be offered from time to time on the Service.
+We use the information that we collect to understand and analyze the usage trends and preferences of our users, to improve the Service, and to develop new products, services, feature, and functionality.
+We may use your email address or other information we collect (i) to contact you for administrative purposes such as customer service, to address intellectual property infringement or other claimed violations of our terms of use or (ii) to send communications, including updates on promotions and events, relating to products and services offered by us and by third parties we work with that are related to the Service.
+You have the ability to opt-out of receiving any future promotional communications as described below under "Your Choices." We may use "cookies" information and "automatically collected" information to: (i) personalize our services, such as remembering your information so that you will not have to re-enter it during your visit or the next time you visit the Service; (ii) provide customized advertisements, content, and information; (iii) monitor and analyze the effectiveness of the Service and third party marketing activities; (iv) monitor aggregate Service, mobile app and website usage metrics such as total number of visitors and pages viewed; and (v) track your entries, submissions, and status in any promotions or other activities on the Service.
+
+## Sharing Or Disclosing Information
+
+Information about our customers is not an important part of our business.
+We share or disclose customer information only as described below.
+We do not sell your personal data to unaffiliated third parties for marketing or promotional use.
+Except as described in this Policy, we will not disclose your information that we collect on the Service to third parties without your consent.
+We may disclose information to third parties if you consent to us doing so, as well as in the following circumstances: We work with third party service providers that provide website, application development, maintenance, hosting, data transmission, data processing, and other services for us.
+These third parties may have access to or process your information as part of providing those services for us.
+However, we limit the information provided to these service providers to that which is reasonably necessary for them to perform their functions.
+In addition, they agree by contract to maintain the confidentiality of such information.
+We may make certain automatically-collected, aggregated, or non-personally-identifiable information available to third parties for various purposes, including (i) to monitor network traffic or activity in order to detect malware, botnets, hacking and other threats to the Internet or to protect you, ourselves or others from unlawful uses or other illegal activity, (ii) compliance with legal reporting obligations; (iii) for business or marketing purposes; or (iv) to assist third party partners in understanding our users’ interests, habits, and usage patterns for certain programs, content, services, advertisements, promotions, or functionality available through the Service.
+We do not disclose personally identifiable data to such third parties for use under (iii) or (iv). We may disclose your information if required to do so by law or in the good-faith belief that such action is necessary to comply with state or federal laws (such as U.S. copyright law), in response to a court order, judicial or other government subpoena or warrant, or to otherwise cooperate with law enforcement or other governmental agencies.
+We also reserve the right to disclose your information when we believe, in good faith, that disclosure is appropriate or necessary to (i) take precautions against liability, (ii) protect ourselves or others from fraudulent, abusive, or unlawful uses or activity, (iii) investigate and defend ourselves against any third party claims or allegations, (iv) protect the security or integrity of the Service or any facilities or equipment used to make the Service available, or (v) protect our property or legal rights (including, but not limited to, enforcement of our agreements), or the rights, property, or safety of others.
+Information about our users, including personal information, may be disclosed and otherwise transferred to an acquirer of No-IP.com, or to a successor or assignee as part of any merger, acquisition, debt financing, sale of assets, or similar transaction, as well as in the event of an insolvency, bankruptcy, or receivership in which information is transferred to one or more third parties as one of our business assets.
+If No-IP.com is acquired by or merged with another company, the terms of this Policy shall continue to apply.
+The successor entity to No-IP.com will notify you before information about you is transferred and becomes subject to a different privacy policy.
+
+Other than as set out above, you will receive notice when information about you might go to third parties, and you will have an opportunity to choose not to share the information.
+No-IP.com also reserves the right to display targeted advertisements based on personal information.
+
+## Information Retention Policy
+
+Except when we believe we are required to retain your personal information by law, we will only retain your personal information during the period in which you use the Service until the later of May 25, 2020 or two years after you have ceased using the service.
+However, we may not know if you have stopped using the Service so we encourage you to contact us if you are no longer using the Service.
+
+We may retain information that is encrypted or otherwise not personally identifiable for backups, archiving, prevention of fraud and abuse, analytics, or where we otherwise reasonably believe that we have a legitimate reason to do so.
+
+## Your Choices
+
+If you are in the European Union, you may have the legal right to erasure of your personal data.
+To exercise that right, you may contact us at [privacy@noip.com](mailto:privacy@noip.com). Whether or not you are in the EU, if you wish to access, change or delete personal information we hold about you, you may contact us at [privacy@noip.com](mailto:privacy@noip.com). If we change or delete your personal data or if you decline to share certain personal data with us, we may not be able to provide to you the Service or some of the features and functionality of the Service.
+
+In addition, you may contact us at [privacy@noip.com](mailto:privacy@noip.com) to request that we not disclose your personal information to third parties (other than those that are acting as our agent to perform tasks on our behalf, such as data processors).
+
+If you receive commercial email from us, you may unsubscribe at any time by following the instructions contained within the email.
+You may also opt-out from receiving commercial email from us, and any other promotional communications that we may send to you from time to time, by clicking on the URL in the email, by sending your request to us by email at [privacy@noip.com](mailto:privacy@noip.com), or by writing to us at the address given at the end of this Policy.
+
+Please be aware that if you opt-out of receiving commercial email from us or otherwise modify the nature or frequency of promotional communications you receive from us, it may take up to ten business days for us to process your request, and you may receive promotional communications from us that you have opted-out from during that period.
+Additionally, even after you opt-out from receiving commercial messages from us, you will continue to receive administrative messages from us regarding the Service.
+
+## Third Party Services
+
+The Service may contain features or links to websites and services provided by third parties.
+Any information you provide on third party sites or services is provided directly to the operators of such services and is subject to those operators’ policies, if any, governing privacy and security, even if accessed through the Service.
+We are not responsible for the content or privacy and security practices and policies of third party sites or services to which links or access are provided through the Service.
+We encourage you to learn about third parties’ privacy and security policies before providing them with information.
+If you are a user of our domain name registrar services, please read the additional terms [here](https://www.icann.org/en/system/files/files/gtld-registration-data-temp-spec-17may18-en.pdf).
+
+## Children
+
+The Service is for purchase by adults, although they may be used by children.
+If you are under 18, you may use the No-IP.com website only with the involvement of a parent or guardian.
+No-IP.com does not knowingly obtain or retain personal data from children under 18.
+
+## Confidentiality And Security
+
+No-IP.com features security measures including 256-bit SSL encryption to protect against the loss, misuse or alteration of information placed under our control.
+No-IP.com limits internal access to your personal information to employees who we reasonably believe require this information in order to do their jobs or to provide products and services to you.
+We use reasonable and appropriate measures to help protect the integrity and security of personal information that we collect and maintain.
+We cannot, however, ensure or warrant the security of any information you transmit to us or store on the Service, and you do so at your own risk.
+We also cannot guarantee that such information may not be accessed, disclosed, altered, or destroyed by breach of any of our physical, technical, or managerial safeguards.
+If we learn of a security systems breach, then we may attempt to notify you electronically so that you can take appropriate protective steps.
+We may also post a notice through the Service if a security breach occurs.
+Depending on where you live, you may have a legal right to receive notice of a security breach in writing.
+
+## International Users and Data Transfers
+
+The Service is hosted in the United States and is intended for users located both within and outside the United States.
+If you choose to use the Service from the European Economic Area (EEA) or other countries that have laws governing data collection and use that may differ from U.S. law, note that you are transferring your personal information outside of those regions to the United States for storage and processing.
+By providing any information, including personal information, on or to the Service, you consent to such transfer, storage, and processing.
+Note that there are risks to permitting such transfers, as the laws of the U.S. or other jurisdictions may not provide you with privacy guarantees, remedies, or other protection equivalent to those of the EEA or the country where you are located.
+
+## Notice for California Users
+
+Under Cal.
+Civ.
+Code § 1798.80, a user residing in the State of California has the right to request from us a list of all third parties to which we have disclosed personal information during the preceding year for direct marketing purposes.
+We do not disclose such information for direct marketing purposes, and so no such list exists.
+For questions about this policy, please contact us at support@noip.com.
+We do not obey Do Not Track signals from a user’s Internet browser.
+We make no representations concerning third parties that do not collect personal information directly through the website.
+These disclosures are made under Cal.
+Bus.
+& Prof. Code § 22575.
+
+## Public Forums Guidelines
+
+No-IP.com may offer chat rooms and bulletin boards.
+Please note that information that is disclosed in these arenas becomes public.
+Use caution in disclosing any personal information.
+
+## Modification Of This Policy
+
+No-IP.com may amend or modify this privacy policy at any time upon written notice from No-IP.com to customers.
+In the event of an amendment, No-Ip.com will provide an opportunity for customers to opt into the new policy, if required by law.
+If you have further questions or suggestions regarding this Policy, you can contact us at support@noip.com.
+
+== doc: tos ==
+title: 1. Acceptance Of Terms
+--
+## 1. Acceptance Of Terms
+
+No-IP is an Internet-based Web site that offers DNS Hosting, dynamic DNS, URL Redirection, email hosting, domain name registration, server monitoring, SSL certificates and software utilities (each a "Service" and collectively "Services"). Vitalwerks Internet Solutions, LLC, doing business as No-IP, (hereafter "No-IP" or "Vitalwerks"), provides the Services subject to the terms and conditions set forth in this Terms Of Service ("TOS"). By completing the registration process and clicking the "accept" button, you ("Customer" or "you") are indicating your agreement to be bound by all of the terms and conditions of the TOS.
+
+## 2. Use Of Customer Information And Privacy Policy
+
+No personally identifiable information or personal data that you provide to No-IP or information regarding the manner in which you use No-IP will be disclosed by No-IP except as permitted by this TOS and our Privacy Policy.
+By becoming a customer, you agree that No-IP may share with other parties both aggregate information and personal information gathered during your use of No-IP.
+"Aggregate information" is information that describes the habits, usage patterns and/or demographics of all or a subset of our customers as a group but does not indicate the identity of any particular customer.
+See our Privacy Policy for complete information on Vitalwerks' policies regarding personal information.
+
+## 3. Ownership Of Site Content
+
+Vitalwerks and/or its suppliers wholly own all articles, illustrations, programs, Services, processes, designs, software, technologies, trademarks, trade names, inventions, and materials comprising No-IP.
+
+## 4. Acceptable Use
+
+- If an individual customer certifies that he or she is at least 18 years of age.
+
+- Customer is solely responsible for his/her/its usage of the Services. Each Customer is responsible for ensuring that all authorized users of its system or network are aware of and follow this TOS. Customer's use of the Services is subject to, and Customer agrees to comply with, all applicable local, state, national, and international laws and regulations, including but not limited to (1) U.S. law regarding the transmission of technical data exported from the United States, (2) European Union law regarding the export of data to the United States, and (2) Internet regulations, policies, and procedures.
+
+- Customer may use the Service for any lawful purpose so long as he, she or it does not (i) abuse or fraudulently use the Service, (ii) use the Service in a manner that causes interference to or tampers with another subscriber's or authorized user's use of No-IP Services, or (iii) otherwise use the Service in a manner that violates this TOS.
+
+- Customer may only use the No-IP Free Service for personal use.
+
+### Prohibited Activities Include, But Are Not Limited To, The Following:
+
+- transmitting Unsolicited Commercial Email (UCE)
+
+- transmitting bulk email
+
+- posting bulk Usenet articles
+
+- Denial of Service attacks of any kind
+
+- copyright infringement
+
+- failure to provide legitimate contact information
+
+- misrepresentation of No-IP's Services
+
+- reselling or attempting to resell No-IP's Services without the permission of Vitalwerks
+
+- unlawful or illegal activities of any kind
+
+- use of web redirects for distributed file sharing software and networks
+
+- pointing No-IP hostnames to a public IRC network
+
+- pointing hostnames on No-IP owned domains to an IRC server
+
+- causing lossage or creating Service degradation for other No-IP Users, whether intentional or inadvertent
+
+- causing or attempting to cause harm to another computer or network
+
+- violating any applicable law or regulation
+
+- utilizing the No-IP Free Service under more than one account
+
+- utilizing the No-IP Free for commercial use
+
+- search engine spamming
+
+- distributing or promoting pornography utilizing the No-IP Free or Enhanced Dynamic DNS Services
+
+## 5. Termination Of Service
+
+No-IP may suspend or terminate your account or access rights to Services at any time, without notice, for conduct that No-IP reasonably believes violates this TOS or any other applicable policies or guidelines that No-IP has posted on the No-IP Web site.
+In addition to restricting or terminating Customer's access to the Service, No-IP may remove any materials that we have reasonable grounds to believe are in violation of the copyright laws of the United States or may be otherwise illegal, may subject us to liability or that violate this TOS.
+No-IP may also cooperate with legal authorities and/or third parties in the investigation of any suspected criminal activity.
+
+## 6. Indemnification
+
+Customer agrees to hold No-IP harmless from any claims, whether brought by Customer or by a third party, and expenses, including reasonable attorney's fees and court costs, related to or arising from Customer's breach or violation of any of the terms of this TOS, or from any information, software or content placed by Customer on a server accessible through a Service.
+
+## 7. Choice Of Law
+
+This TOS shall be construed and controlled by the laws of the United States and the State of Nevada.
+Any dispute arising from Customer’s use of the Service or a breach of this TOS will be governed by the laws of Nevada without regard to the conflicts of laws provisions thereof, and shall be brought in a state or federal court in Nevada.
+Customer agrees to submit to the personal jurisdiction of any of those courts.
+
+## 8. Entire Agreement
+
+This TOS constitutes the entire agreement between the parties with respect to the subject matter contained herein and supersedes all previous and contemporaneous agreements, proposals and communications, written or oral between No-IP representatives and Customer.
+No-IP may amend or modify this TOS or impose new conditions at any time upon written notice from No-IP to Customer, either by email or by publication on the No-IP Web site.
+Any use of the Service by Customer after such notice shall be deemed to constitute acceptance by Customer of such amendments, modifications or new conditions.
+
+## 9. No Resale Of This Service
+
+Customer's right to use the Service is personal to Customer.
+Customer agrees not to resell the Service without the express written consent of Vitalwerks, and all resellers and resales shall be subject the Additional Terms
+
+## 10. Disclaimer Of Responsibility For Third Party Content
+
+Vitalwerks assumes no responsibility for the content of any material located on third party servers outside its control, including all servers accessed through the Service.
+Vitalwerks has no control over Web sites or other material hosted on such external servers.
+Vitalwerks retains the right, in its sole discretion, to terminate Services pursuant to Section 7 above if a Customer's conduct in hosting such content violates the TOS.
+
+## 11. Limitation Of Liability And Warranty
+
+CUSTOMER AGREES THAT USE OF THE SERVICES IS ENTIRELY AT CUSTOMER'S OWN RISK.
+No-IP'S SERVICES ARE PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION ANY WARRANTY FOR INFORMATION, SERVICES, UNINTERRUPTED ACCESS, OR PRODUCTS PROVIDED THROUGH OR IN CONNECTION WITH THE SERVICE, INCLUDING WITHOUT LIMITATION THE No-IP SOFTWARE LICENSED TO THE CUSTOMER AND THE RESULTS OBTAINED THROUGH THE SERVICE.
+No-IP SPECIFICALLY DISCLAIMS ANY AND ALL WARRANTIES RELATED TO THE SERVICES, INCLUDING WITHOUT LIMITATION: 1) ANY WARRANTIES CONCERNING THE AVAILABILITY, ACCURACY OR CONTENT OF INFORMATION, PRODUCTS OR SERVICES; AND 2) ANY WARRANTIES OF TITLE OR WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+THIS DISCLAIMER OF LIABILITY APPLIES TO ANY DAMAGES OR INJURY CAUSED BY ANY FAILURE OF PERFORMANCE, ERROR, OMISSION, INTERRUPTION, DELETION, DEFECT, DELAY IN OPERATION OR TRANSMISSION, COMPUTER VIRUS, COMMUNICATION LINE FAILURE, THEFT OR DESTRUCTION OR UNAUTHORIZED ACCESS TO, ALTERATION OF, OR USE OF RECORD, WHETHER FOR BREACH OF CONTRACT, TORTIOUS BEHAVIOR, NEGLIGENCE, OR UNDER ANY OTHER CAUSE OF ACTION.
+CUSTOMER SPECIFICALLY ACKNOWLEDGES THAT No-IP IS NOT LIABLE FOR THE DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER CUSTOMERS OR THIRD PARTIES AND THAT THE RISK OF INJURY FROM THE FOREGOING RESTS ENTIRELY WITH CUSTOMER.
+
+NEITHER No-IP NOR ANY OF ITS AGENTS, AFFILIATES OR CONTENT PROVIDERS SHALL BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF USE OF THE SERVICES OR INABILITY TO GAIN ACCESS TO OR USE THE SERVICES OR OUT OF ANY BREACH OF ANY WARRANTY.
+CUSTOMER HEREBY ACKNOWLEDGES THAT THE PROVISIONS OF THIS SECTION SHALL APPLY TO ALL CONTENT ON OR ACCESSED THROUGH THE SERVICES.
+CUSTOMER AGREES THAT No-IP WILL NOT BE LIABLE FOR ANY LOSS OF OR USE OF CUSTOMER'S DOMAIN NAME, OR FOR INTERRUPTION OF BUSINESS, OR ANY INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OR ANY KIND (INCLUDING LOST PROFITS) REGARDLESS OF THE FORM OF ACTION WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, AND REGARDLESS OF WHETHER No-IP OR VITALWERKS HAS BEEN NOTIFIED OF THE POSSIBILITY OF ANY SUCH DAMAGES.
+
+## 12. Fees, Payment And Billing Cycle
+
+As consideration for the Services you have selected, you agree to pay Vitalwerks the applicable Service(s) fees set forth on our Web site at the time of your selection.
+All fees are due immediately and are non-refundable.
+Vitalwerks may take all remedies available to collect fees owed.
+Unless otherwise specified, each Service will be charged on a monthly or yearly basis based on your selection.
+Renewal charges for monthly services will occur on the calendar day corresponding to the commencement of the paying portion of your Service.
+Annual services will be charged 30 days prior to the commencement of the paying portion of your Service.
+All services will be automatically charged upon renewal until your Service is canceled.
+No-IP will automatically bill and charge for any service that is active and not canceled as of the end of the current billing cycle, and will take payment from the Payment Method You have on file with No-IP, at No-IP's current price for the service.
+We may authorize your Payment Method in anticipation of service-related charges.
+In some instances, your available balance or credit limit may be reduced to reflect the authorization.
+Additionally, iIf a payment method is not on file, notifications will be sent via email to the email address on file prior to your next billing date.
+If for any reason No-IP is not able to take the payment from the Payment Method You have on file, and You fail to pay the amount due on the invoice for the service, Your service will expire.
+Notices of expiration will be sent via email to the email address on file on the day of expiration.
+Additionally, past due notices are sent via email a minimum of 3 times after the expiration date.
+It is Your responsibility to keep current Your Payment Method information, which includes the expiration date if You are using a credit card.
+
+Vitalwerks may participate in recurring billing and/or updater services offered by your credit card provider.
+If we are unable to successfully collect payment from the existing payment method on file, your credit card provider may notify us of updates to your credit card number and/or expiration date.
+In some cases, your credit card provider may automatically charge your new credit card on our behalf without notifying you.
+In accordance with recurring billing program requirements, in the event that we are notified of an update to your credit card number and/or expiration date, we will automatically update your payment profile on your behalf.
+We make no guarantees that we will request or receive updated credit card information.
+It is your sole responsibility to modify and maintain your account settings, including but not limited to (i) canceling products and (ii) ensuring your associated payment method(s) are current and valid.
+Failure to do so may result in the interruption or loss of services, and we shall not be liable to you or any third party regarding the same.
+
+Modifications to your service can be made at any time during your term.
+Upgrade and downgrade charges will be pro-rated based on the number of days remaining on your current term.
+Upgrades will take effect upon successful payment.
+No-IP account credit is issued on any downgraded services.
+
+You can cancel your services at any time, and you will continue to have access to the No-IP services through the end of your billing period.
+If you cancel your service, your services will automatically terminate at the end of your current billing period.
+
+## 13. Customer Domain Modifications
+
+Customer understands that the domain for which a particular Service is purchased may be substituted only once during the term for which the particular Service fee has been paid, and that any additional substitutions will result in a fee being charged.
+Customer also understands that there is no domain substitution in the case of domain name registration Service.
+No-IP reserves the right to seek remedy in the event of fraudulent payment, chargeback or otherwise uncollectible fees, including, but not limited to, suspending all Services rendered on said domain name or commencing litigation.
+
+Additional Terms Applicable to Resale of Services
+
+## 14. Ability to Resell
+
+You may not resell any Services to any individual or entity for use or further resale without the written permission of Vitalwerks.
+Each individual or entity to which you resell Services is referred to as a "Resold Customer." The Additional Terms Applicable to Resale of Services shall apply to all resales of Services, whether or not approved in writing by No-IP.
+In these additional terms, you may also be referred to as "Reseller."
+
+## 15. Reseller Warrantees
+
+Reseller represents and warrants that
+
+(a) It is licensed and at all times it is reselling Services will continue to be licensed to resell the Services in each jurisdiction where it resells Services and where such licensing is necessary.
+
+(b) It is paying and at all times it is reselling Services will continue to pay in each jurisdiction where it resells Services all applicable federal, state and local taxes arising out of its activities under this contract, and any other taxes or business license fees as required.
+
+(c) It is authorized by each Resold Customer to purchase Services for and to provide information to NO-IP on behalf of Such Resold Customer.
+
+(d) It will notify each resold Customer of this TOS and No-IP’s privacy policy, and of any future charges made thereto by No-IP.
+
+(e) It has provided complete and accurate identification and payment information to No-IP and at all times it is reselling Services will continue to ensure the completeness and accuracy of such information.
+
+## 16. Our Relationship
+
+No-IP and Reseller are independent contractors.
+Nothing in this TOS or in the course of its performance will create any other relationship, including but not limited to those of principal and agent, employer and employee, partners or joint venturers.
+Neither party will represent to any third party that it is the partner, agent or employee of the other.
+
+## 17. Additional Indemnification By Reseller
+
+In addition to the indemnification provided for in Section 6 above, you agree to indemnify and hold No-IP harmless from any claims and expenses ( including reasonable attorney's fees and court costs), whether brought by you, a Resold Customer or any other third party, related to or arising from your resale of any Services (including any dispute under Section 19 below), your breach of any of the terms of this TOS or any agreement between you and such third party, any data security breach or privacy violation, or the ownership or control of any software, content or data placed or maintained by a Resold Customer or any authorized end user of a Resold Customer on a server accessible through a Service.
+
+## 18. Customer Service
+
+The customer Service offered by No-IP is provided only to you and your employees, and No-IP has no obligation to, and will not, make it available to Resold Customers
+
+## 19. Rights of Domain Owners
+
+Consistent with its obligations as an ICANN domain registrar, Vitalwerks recognizes the right of a domain owner to control all facets of the operation of its own domain.
+Our policy is that content transmitted to or from a domain or stored under a domain is the sole and exclusive property of the domain owner, even if that owner is a Resold Customer or the authorized user of a Resold Customer.
+You acknowledge that in the event of a dispute between you and a domain owner using Services resold by you, Vitalwerks will recognize the right of the domain owner to control the domain, including the data (including emails) and infrastructure Services associated with the domain, notwithstanding any claims to the contrary based on contracts between the domain owner and either you or a third party.
+
+== doc: tos-referral ==
+title: Acceptance of Terms
+--
+### Acceptance of Terms
+
+No-IP’s referral program is powered by First Promoter.
+By creating this account, you are agreeing to FirstPromoter’s [Terms of Service](https://firstpromoter.com/terms) in addition to the following No-IP Terms of Service.
+
+### Acceptable Use of Referral Program
+
+You will only create one No-IP Referral Program account.
+We reserve the right to ban fraudulent or abusive accounts.
+Self-referrals are considered abusive and will be subject to removal from the referral program.
+
+### Referral Credit Tracking
+
+Referrals are tracked when someone visits noip.com by clicking on your unique referral link which sets a browser cookie.
+The referral cookie life is 60 days.
+If a user subscribes to a No-IP service within 60 days, the referral will be credited to your account.
+Any referred customer that subscribes to a paid service after 60 days since the first referred visit, will not be credited.
+If the user switches browsers or devices during the visit to sign up, clears or blocks their cookies, or uses an Incognito Browser, the signup will not be tracked, and can not be added to your referral account.
+If the customer signs up without using the referral link, the referral will not be tracked.
+
+Credits will be added to your referral account 30 days after someone you refer becomes a paid No-IP subscriber.
+If the referred customer cancels and receives a refund for their No-IP subscription, you will not be eligible to receive the referral credit.
+
+### Redeeming Referral Credits
+
+Your No-IP account must be active and in good standing in order to redeem referral credits.
+If your referral becomes a paying customer after you have canceled your account, you will not be eligible to redeem the referral credit.
+
+In order to redeem your Referral credits, you must open a No-IP [Customer Support ticket](https://www.noip.com/ticket). Our team will exchange your referral rewards for No-IP account credit.
+
+The value of Referral Credits is defined on your referral dashboard.
+No-IP Referral Credits have no monetary value and cannot be transferred to cash.
+
