@@ -2,9 +2,15 @@
 
 ## [Privacy & Terms](/)
 
+Note: We are updating the Generative AI Prohibited Use Policy on January 5, 2027. See a
+
+preview of the updated policy
+
+.
+
 # Generative AI Prohibited Use Policy
 
-Last Modified: December 17, 2024
+Last Modified: December 17, 2024 | [Archived versions](/terms/generative-ai/use-policy/archive)
 
 Generative AI models can help you explore, learn, and create.
 We expect you to engage with them in a responsible, legal, and safe manner.
