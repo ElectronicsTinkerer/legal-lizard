@@ -54,6 +54,13 @@ REPO=$(readlink -f "$REPO")
 [[ -d "$REPO/.git" ]] || { echo "error: $REPO is not a git repository" >&2; exit 1; }
 PYTHON=${PYTHON:-$(command -v python3)}
 [[ -x "$PYTHON" ]] || { echo "error: python not found at $PYTHON" >&2; exit 1; }
+# The scraper needs Python >= 3.13 (Path.read_text/write_text newline= support).
+PY_VER=$("$PYTHON" -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')
+PY_MAJOR=${PY_VER%%.*}; PY_MINOR=${PY_VER##*.}
+if [[ "$PY_MAJOR" -lt 3 ]] || { [[ "$PY_MAJOR" -eq 3 ]] && [[ "$PY_MINOR" -lt 13 ]]; }; then
+    echo "error: $PYTHON is $PY_VER, but Legal Lizard requires Python >= 3.13" >&2
+    exit 1
+fi
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 

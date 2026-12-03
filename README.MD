@@ -11,6 +11,8 @@ The plan is to have a script run once a day and pull down a copy of the terms fo
 
 ## Running the scraper
 
+Requires **Python >= 3.13** (the writer uses `Path.read_text/newline=`, added in 3.13).
+
 ```sh
 pip install -r scripts/requirements.txt
 python3 scripts/scrape.py                 # scrape all orgs in domains.toml
