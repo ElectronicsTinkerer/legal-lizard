@@ -43,6 +43,21 @@ tos = "https://www.apple.com/legal/internet-services/terms/site.html"
 tos-ip-guidelines = "https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html"
 tos-unsolicited-ideas = "https://www.apple.com/legal/intellectual-property/policies/ideas.html"
 
+# TODO: nothing is parsed here.
+# [com.crunchyroll]
+# has_legaltxt = false
+# # pp = # This is Sony Pictures
+# tos = "https://www.crunchyroll.com/tos/"
+# tos-games = "https://www.crunchyroll.com/games/terms"
+# tos-gift-cards = "https://www.crunchyroll.com/giftcard-terms/"
+
+# [com.digikey]
+# Digikey gives a 403 on all URLs 2026-12-05
+# has_legaltxt = false
+# cp = "https://www.digikey.com/en/help/policies/cookie-notice"
+# pp = "https://www.digikey.com/en/help/Privacy"
+# tos = "https://www.digikey.com/en/terms-and-conditions"
+
 [com.discord]
 # Note: the following developer guidelines are currently missing from here!
 # - Discord Social SDK Terms
@@ -60,9 +75,9 @@ tos-paid-services = "https://discord.com/terms/paid-services-terms"
 
 [com.duckduckgo]
 has_legaltxt = false
-tos = "https://duckduckgo.com/terms"
 aup = "https://duckduckgo.com/acceptable-use"
 pp = "https://duckduckgo.com/privacy"
+tos = "https://duckduckgo.com/terms"
 
 #[com.facebook]
 # Note: Facebook/Meta has a ton of "Community Standards" that I'm not sure
@@ -212,6 +227,12 @@ tos-referral = "https://www.noip.com/legal/referral-program"
 # [com.shopify]
 # has_legaltxt = false
 # tos = "https://www.shopify.com/legal/terms"
+
+# TODO: nothing is parsed here.
+# [com.sonypictures]
+# has_legaltxt = false
+# pp-us = "https://www.sonypictures.com/corp/privacy.html"
+# tos = "https://www.sonypictures.com/corp/tos.html"
 
 [com.spotify]
 has_legaltxt = false
