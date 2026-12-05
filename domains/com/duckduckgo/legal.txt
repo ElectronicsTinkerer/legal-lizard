@@ -10,7 +10,7 @@ title: DuckDuckGo Terms of Service
 
 DuckDuckGo (officially, Duck Duck Go, Inc.) has been an independent company since its founding in 2008.
 
-We offer an [all-in-one privacy product](https://duckduckgo.com/app?origin=funnel_browser) to help protect your everyday online activities.
+We offer an [all-in-one privacy product](https://duckduckgo.com/app?origin=funnel_app) to help protect your everyday online activities.
 While we started as a search engine, our apps and extensions now offer protection well beyond search, including when [browsing websites](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections/), [reading email](https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/), and even [using other apps](https://spreadprivacy.com/app-tracking-protection-open-beta/).
 
 These Terms of Service describe the terms and conditions (“Terms”) that apply to all of the services DuckDuckGo and its subsidiaries offer, including but not limited to our search engine, apps, and browser extensions, as well as all of their associated features (“Services”). By using our Services, you agree to these Terms.
@@ -137,13 +137,13 @@ Privacy Policy
 
 That’s our Privacy Policy in a nutshell.
 
-DuckDuckGo (officially, Duck Duck Go, Inc.) has been an independent company since our founding in 2008. While we started as a search engine, [our apps and extensions](https://duckduckgo.com/app?origin=funnel_browser) now offer protection well beyond search, including when [browsing the web](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections/), [reading email](https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/), [using chatbots](https://spreadprivacy.com/ai-feature-upgrade/), and even [using other apps](https://spreadprivacy.com/app-tracking-protection-open-beta/).
+DuckDuckGo (officially, Duck Duck Go, Inc.) has been an independent company since our founding in 2008. While we started as a search engine, [our apps and extensions](https://duckduckgo.com/app?origin=funnel_app) now offer protection well beyond search, including when [browsing the web](https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections/), [reading email](https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/), [using chatbots](https://spreadprivacy.com/ai-feature-upgrade/), and even [using other apps](https://spreadprivacy.com/app-tracking-protection-open-beta/).
 
 Trackers lurk nearly everywhere online, trying to scoop up your search history, browsing history, location history, and more.
 Even everyday online activities like purchasing groceries or looking up the local weather can result in dozens of companies tracking you.
 
 Other companies track your data — like your search, chat, and browsing history — to create detailed profiles about you, and then use those profiles to follow you around with ads so creepy it can seem like your devices are listening in on you (even when they aren’t). These profiles are also used by companies to influence what you see online, which can lead to manipulation and discrimination.
-That’s why we offer an [all-in-one privacy product](https://duckduckgo.com/app?origin=funnel_browser) as a privacy preserving alternative to products like Google Search, Google Gemini, and Google Chrome, to help protect your everyday online activities.
+That’s why we offer an [all-in-one privacy product](https://duckduckgo.com/app?origin=funnel_app) as a privacy preserving alternative to products like Google Search, Google Gemini, and Google Chrome, to help protect your everyday online activities.
 
 ### We don’t track you. That’s our Privacy Policy in a nutshell.
 
