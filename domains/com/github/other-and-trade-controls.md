@@ -10,7 +10,7 @@ This also means GitHub will advocate for developers in sanctioned regions to enj
 As a result of our advocacy and hard work with U.S. regulators, GitHub previously secured a license from the U.S. Treasury Department’s Office of Foreign Assets Control (OFAC) to restore our cloud services to developers in Iran.
 And we continue to work with U.S. regulators to secure similar licenses to offer collaboration services to developers in other sanctioned regions.
 We are committed to advocating for the broadest possible developer access, as we believe offering code collaboration services for developers in sanctioned regions makes the global developer community stronger, advances human progress, and supports the enduring U.S. foreign policy of promoting free speech and the free flow of information.
-For information about the license we secured for developers in Iran, read [the blog post](https://github.blog/2021-01-05-advancing-developer-freedom-github-is-fully-available-in-iran).
+For information about the license we secured for developers in Iran, read [the blog post](https://blog.github.com/2021-01-05-advancing-developer-freedom-github-is-fully-available-in-iran).
 
 Although we've provided the following information below for your convenience, it is ultimately your responsibility to ensure that your use of GitHub's products and services complies with all applicable laws and regulations, including U.S. export control laws.
 
