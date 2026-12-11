@@ -827,6 +827,16 @@ If you have any questions about these Terms, please contact [us](https://help.x.
 == doc: tos-developer-ads-api ==
 title: Ads API Agreement
 --
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages.
+Results are returned in Markdown.
+
+  endpoint: https://docs.x.com/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
 > ## Documentation Index
 > Fetch the complete documentation index at: https://docs.x.com/llms.txt
 > Use this file to discover all available pages before exploring further.
@@ -1313,6 +1323,16 @@ If Company has any questions about usage of the Badges, please contact [trademar
 == doc: tos-developer-agreement ==
 title: X Developer Agreement
 --
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages.
+Results are returned in Markdown.
+
+  endpoint: https://docs.x.com/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
 > ## Documentation Index
 > Fetch the complete documentation index at: https://docs.x.com/llms.txt
 > Use this file to discover all available pages before exploring further.
@@ -1530,6 +1550,16 @@ For such U.S. federal government entities, this Agreement and any action related
 == doc: tos-developer-policy ==
 title: X Developer Policy
 --
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages.
+Results are returned in Markdown.
+
+  endpoint: https://docs.x.com/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
 > ## Documentation Index
 > Fetch the complete documentation index at: https://docs.x.com/llms.txt
 > Use this file to discover all available pages before exploring further.
@@ -1812,6 +1842,16 @@ If your application allows people to post with their location you must comply wi
 == doc: tos-developer-ppu ==
 title: X Developer PPU Agreement
 --
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages.
+Results are returned in Markdown.
+
+  endpoint: https://docs.x.com/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
 > ## Documentation Index
 > Fetch the complete documentation index at: https://docs.x.com/llms.txt
 > Use this file to discover all available pages before exploring further.
@@ -2075,6 +2115,16 @@ FOLLOW [**@XDEVELOPERS**](https://x.com/XDevelopers)
 == doc: tos-developer-restricted-use-cases ==
 title: Restricted uses of the X API
 --
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages.
+Results are returned in Markdown.
+
+  endpoint: https://docs.x.com/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
 > ## Documentation Index
 > Fetch the complete documentation index at: https://docs.x.com/llms.txt
 > Use this file to discover all available pages before exploring further.
