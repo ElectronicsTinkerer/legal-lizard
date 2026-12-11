@@ -23,7 +23,7 @@ Looking to change your privacy settings?
 
 [Take the Privacy Checkup](https://myaccount.google.com/privacycheckup?utm_source=pp&utm_medium=Promo-in-product&utm_campaign=pp_intro)
 
-Effective November 30, 2026
+Effective December 10, 2026
 
 |
 
@@ -163,7 +163,7 @@ Learn more about [how we use location information](/technologies/location-data).
 ---
 
 In some circumstances, Google also collects information about you from [publicly accessible sources](/privacy#footnote-sources). For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name.
-We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to [protect against abuse](/privacy#footnote-against-abuse). We also receive information from partners to provide [advertising and research services on their behalf](/privacy#footnote-ad-services).
+We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to [protect against abuse](/privacy#footnote-against-abuse). We also receive information from partners to provide [advertising and research services on their behalf](/privacy#footnote-ad-services). We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.
 
 We use various technologies to collect and store information, including [cookies](/privacy#footnote-cookies), [pixel tags](/privacy#footnote-pixel), local storage, such as [browser web storage](/privacy#footnote-browser-storage) or [application data caches](/privacy#footnote-application-data-cache), databases, and [server logs](/privacy#footnote-server-logs).
 
@@ -176,7 +176,8 @@ We use the information we collect from all our services for the following purpos
 ### Provide our services
 
 We use your information to [deliver our services](/privacy#footnote-deliver-services), like processing the terms you search for in order to return results or helping you share content by suggesting recipients from your contacts.Maintain & improve our servicesWe also use your information to [ensure our services are working as intended](/privacy#footnote-ensure-working), such as tracking outages or troubleshooting issues that you report to us.
-And we use your information to [make improvements](/privacy#footnote-make-improvements) to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services.Develop new servicesWe use the information we collect in existing services to help us develop new ones.
+And we use your information to [make improvements](/privacy#footnote-make-improvements) to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services.
+Where possible, we anonymize your information before using it for these purposes.Develop new servicesWe use the information we collect in existing services to help us develop new ones.
 For example, understanding how people organized their photos in Picasa, Google’s first photos app, helped us design and launch Google Photos.Provide personalized services, including content and adsWe use the information we collect to tailor our services for you, including providing customized and personalized experiences and recommendations, including things like content and [search results](/privacy#footnote-customized-search). For example, [Security Checkup](https://myaccount.google.com/security-checkup?utm_source=pp) provides security tips adapted to how you use Google products.
 And, depending on your available settings, Google Play could use information like apps you’ve already installed and videos you’ve watched on YouTube to suggest new apps you might like.
 You may choose to allow certain Google services, including services like Search or Gemini Apps, to access data from other Google services you use, such as Google Photos and Workspace apps like Gmail and Drive, in order to provide you with a more personalized experience, subject to the policies and settings of the accessing service.
@@ -190,7 +191,7 @@ When you visit sites or use apps that use Google’s ad or analytics services, t
 For example, we may send you a notification if we detect suspicious activity, like an attempt to sign in to your Google Account from an unusual location.
 Or we may let you know about upcoming changes or improvements to our services.
 And if you contact Google, we’ll keep a record of your request in order to help solve any issues you might be facing.Protect Google, our users, and the publicWe use information to help improve the [safety and reliability](/privacy#footnote-safety-reliability) of our services.
-This includes detecting, preventing, and responding to fraud, abuse, security risks, and technical issues that could harm Google, our users, or [the public](/privacy#footnote-the-public).We use different technologies to process your information for these purposes.
+This includes detecting, preventing, and responding to fraud, abuse, security risks, and technical issues that could harm Google, our [users](/privacy#footnote-our-users), or [the public](/privacy#footnote-the-public).We use different technologies to process your information for these purposes.
 We use automated systems that analyze your content to provide you with things like tailored search results, personalized ads, or other features tailored to how you use our services.
 And we analyze your content to help us [detect abuse](/privacy#footnote-detect-abuse) such as spam, malware, and illegal content.
 We also use [algorithms](/privacy#footnote-algorithm) to recognize patterns in data.
@@ -333,7 +334,8 @@ We do not share your personal information with companies, organizations, or indi
 
 We’ll share personal information outside of Google when we have your consent.
 For example, if you [use Google Home to make a reservation](https://support.google.com/googlehome?p=privpol_homedata) through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant.
-We also provide you with controls to [review and manage third party apps and sites](https://myaccount.google.com/permissions) you have given access to data in your Google Account.
+Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising.
+We provide you with controls to [review and manage third party apps and sites](https://myaccount.google.com/permissions) you have given access to data in your Google Account.
 We’ll ask for your explicit consent to share any [sensitive personal information](/privacy#footnote-sensitive-info).
 
 ### With domain administrators
@@ -365,11 +367,11 @@ We will share personal information outside of Google if we have a good-faith bel
 
 - Respond to any applicable law, regulation,[legal process, or enforceable governmental request](/privacy#footnote-legal). We share information about the number and type of requests we receive from governments in our [Transparency Report](https://transparencyreport.google.com/user-data/overview).
 
-- Enforce applicable Terms of Service, including investigation of potential violations.
+- Enforce applicable Terms of Service, including investigation of potential [violations](/privacy#footnote-violations).
 
 - Detect, prevent, or otherwise address fraud, security, or technical issues.
 
-- Protect against harm to the rights, property or safety of Google, our [users](/privacy#footnote-our-users), or the public.
+- Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public.
 
 We may share [non-personally identifiable information](/privacy#footnote-info) publicly and with our partners — like publishers, advertisers, developers, or rights holders.
 For example, we share information publicly to [show trends](/privacy#footnote-trends) about the general use of our services.
@@ -491,7 +493,7 @@ This table uses these categories to organize the information in this Privacy Pol
 
 **Biometric information** if you choose to provide it, such as fingerprints in Google’s product development studies.
 
-**Internet, network, and other activity information** such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in [My Activity](https://myactivity.google.com/myactivity?utm_source=pp).
+**Internet, network, and other activity information** such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity or other unique identifiers); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in [My Activity](https://myactivity.google.com/myactivity?utm_source=pp).
 
 **Geolocation data**, such as may be determined by GPS, IP address, and other data from sensors on or around your device, depending in part on your device and account settings. Depending on these settings, this may include **precise location data**, for example GPS data for Android features like navigation or finding your phone. Learn more about [Google’s use of location information](/technologies/location-data).
 
@@ -527,7 +529,7 @@ This table uses these categories to organize the information in this Privacy Pol
 
 **Other people with whom you choose to share your information**, like docs or photos, videos or comments on YouTube, or health information through Fitbit’s social features and third party applications.
 
-**Third parties with your consent**, such as services that integrate with Google’s services. You can [review and manage third party apps and sites](https://myaccount.google.com/permissions) with access to data in your Google Account. See more details about [when Google shares your information](/privacy#infosharing).
+**Third parties with your consent**, such as services that integrate with Google’s services, or for advertising on certain YouTube content where you direct us. You can [review and manage third party apps and sites](https://myaccount.google.com/permissions) with access to data in your Google Account. See more details about [when Google shares your information](/privacy#infosharing).
 
 **Service providers**, trusted businesses, or persons that process information on Google’s behalf, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.
 
@@ -560,6 +562,8 @@ If changes are significant, we’ll provide a more prominent notice (including, 
 ## Specific Google services
 
 The following privacy notices provide additional information about some Google services:
+
+- [Consumer Health Privacy Notice](/privacy/consumer-health)
 
 - [Payments](https://payments.google.com/legaldocument?family=0.privacynotice&hl=en)
 
@@ -790,8 +794,7 @@ You can use your device settings to enable Google Location services.
 
 Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data.
 Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests.
-Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or doesn’t follow the correct process.
-Learn more in our [Transparency Report](https://transparencyreport.google.com/user-data/overview).
+For more information about how Google responds to such requests, see our [data disclosure policies](/terms/information-requests).
 
 ### make improvements
 
@@ -1005,6 +1008,10 @@ These laws include:
 
 - Rhode Island Data Transparency and Privacy Protection Act (RIDTPPA)
 
+- Louisiana Data Privacy Act
+
+- Oklahoma Senate Bill 546
+
 ### use the information we collect across our services
 
 Depending on your available settings, some examples of how we use the information we collect across our services include:
@@ -1023,6 +1030,10 @@ Depending on your available settings, some examples of how we use the informatio
 
 For example, we collect information about views and interactions with ads so we can provide aggregated reports to advertisers, like telling them whether we served their ad on a page and whether the ad was likely seen by a viewer.
 We may also measure other interactions, such as how you move your mouse over an ad or if you interact with the page on which the ad appears.
+
+### violations
+
+This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material.
 
 ### your activity on other sites and apps
 
