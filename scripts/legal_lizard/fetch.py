@@ -8,6 +8,10 @@ from urllib.parse import unquote, urlparse, urlunparse
 
 import requests
 
+# Permissive Accept header used for the single 406 retry: ask for anything
+# reasonable instead of whatever the session default happens to send.
+BROAD_ACCEPT = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+
 USER_AGENT = (
     "LegalLizard/1.0 (+https://github.com/ElectronicsTinkerer/legal-lizard; "
     "tracks changes to public legal documents)"
@@ -18,6 +22,32 @@ TIMEOUT = 30
 
 class FetchError(Exception):
     """Raised when a document cannot be fetched or is disallowed."""
+
+
+class FetchHTTPError(FetchError):
+    """An HTTP response carried an error status (4xx/5xx).
+
+    Carries the status code and the Retry-After hint (seconds, or None) so the
+    caller can decide whether to requeue the request.
+    """
+
+    def __init__(self, url: str, status_code: int, retry_after: float | None = None):
+        self.url = url
+        self.status_code = status_code
+        self.retry_after = retry_after
+        hint = f" (Retry-After: {retry_after:g}s)" if retry_after is not None else ""
+        super().__init__(f"HTTP {status_code} for {url}{hint}")
+
+
+def _parse_retry_after(value: str | None) -> float | None:
+    """Parse a Retry-After header value into seconds (delta-seconds form only)."""
+    if value is None:
+        return None
+    value = value.strip()
+    try:
+        return max(0.0, float(value))
+    except ValueError:
+        return None  # HTTP-date form: not worth parsing; caller uses the default wait
 
 
 _CHARSET_RE = re.compile(rb'charset\s*=\s*["\']?\s*([a-zA-Z0-9_.:-]+)', re.IGNORECASE)
@@ -129,20 +159,19 @@ class PoliteFetcher:
                 reason = f"Disallow: {line.path} (User-agent: {agents})"
         return reason
 
-    def fetch(self, url: str, ignore_robots: bool = False) -> str:
-        if not ignore_robots:
-            reason = self.disallow_reason(url)
-            if reason is not None:
-                raise FetchError(f"robots.txt disallows fetching {url}: {reason}")
+    def _request(self, url: str, headers: dict | None = None) -> str:
+        """Rate-limited GET; raises FetchHTTPError on 4xx/5xx, FetchError otherwise."""
         wait = self.delay - (time.monotonic() - self._last_request)
         if wait > 0:
             time.sleep(wait)
         self._last_request = time.monotonic()
         try:
-            resp = self.session.get(url, timeout=TIMEOUT)
-            resp.raise_for_status()
+            resp = self.session.get(url, timeout=TIMEOUT, headers=headers)
         except requests.RequestException as e:
             raise FetchError(f"failed to fetch {url}: {e}") from e
+        if resp.status_code >= 400:
+            raise FetchHTTPError(url, resp.status_code,
+                                 _parse_retry_after(resp.headers.get("Retry-After")))
         charset = _detect_charset(resp.content, resp.headers.get("Content-Type"))
         if charset:
             try:
@@ -150,3 +179,32 @@ class PoliteFetcher:
             except (LookupError, UnicodeDecodeError):
                 pass  # unknown/invalid charset name or mismatch -> fall back
         return resp.text
+
+    def fetch(self, url: str, ignore_robots: bool = False) -> str:
+        if not ignore_robots:
+            reason = self.disallow_reason(url)
+            if reason is not None:
+                raise FetchError(f"robots.txt disallows fetching {url}: {reason}")
+        return self._request(url)
+
+    def fetch_with_accept_fallback(self, url: str, ignore_robots: bool = False) -> str:
+        """Fetch, retrying once on 406 with a permissive Accept header.
+
+        Some servers (e.g. uber.com) answer 406 Not Acceptable to our default
+        headers; a single retry asking for any reasonable type usually succeeds.
+        The attempt and its outcome are logged so the run output shows the
+        fallback happened.
+        """
+        try:
+            return self.fetch(url, ignore_robots=ignore_robots)
+        except FetchHTTPError as e:
+            if e.status_code != 406:
+                raise
+        print(f"[406] {url}: retrying once with broad Accept header")
+        try:
+            text = self._request(url, headers={"Accept": BROAD_ACCEPT})
+        except FetchError as e:
+            print(f"[406] {url}: Accept fallback failed: {e}")
+            raise
+        print(f"[406] {url}: Accept fallback succeeded")
+        return text
