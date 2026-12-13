@@ -28,6 +28,11 @@ tos-connectors = "https://legal.mistral.ai/terms/connectors-terms/"
 tos-eea = "https://legal.mistral.ai/terms/eu-consumers-terms-of-service/?lang=en"
 tos-row = "https://legal.mistral.ai/terms/row-consumer-terms/?lang=en"
 
+#[com.adt]
+# Currently gives a 401/403 on robots.txt (2026-12-12)
+#has_legaltxt = false
+#tos-mobile-monitoring = "https://www.adt.com/about-adt/legal/mobile-monitoring-terms"
+
 [com.amazon]
 has_legaltxt = false
 # NOTE: I'm not sure how to handle Amazon since they have a unique "nodeId"
@@ -246,6 +251,24 @@ user-guidelines = "https://www.spotify.com/us/legal/user-guidelines/"
 [com.steampowered]
 has_legaltxt = false
 pp = "https://store.steampowered.com/privacy_agreement/english/"
+
+#[com.uber]
+#has_legaltxt = false
+#copyright-policy = "https://www.uber.com/us/en/legal/report-copyright-infringement/"
+#cp = "https://www.uber.com/global/en/legal/cookie-notice/"
+#pp = "https://www.uber.com/global/en/privacy-notice-riders-order-recipients/"
+#pp-overview = "https://www.uber.com/global/en/privacy/overview/"
+#generative-ai-features = "https://www.uber.com/us/en/legal/generative-ai-features-at-uber/"
+#guidelines-for-third-party-data-requests = "https://www.uber.com/global/en/legal/guidelines-for-third-party-data-requests/"
+#tos = "https://www.uber.com/us/en/legal/general-terms-of-use/"
+#tos-av-guidelines = "https://www.uber.com/global/en/legal/autonomous-vehicle-global-rider-and-eater-guidelines/"
+#tos-community-guidelines = "https://www.uber.com/us/en/legal/general-community-guidelines/"
+#tos-feedback = "https://www.uber.com/global/en/legal/feedback-policy/"
+#tos-referral-program-rules = "https://www.uber.com/us/en/legal/referral-program-rules/"
+#tos-service-animals = "https://www.uber.com/us/en/legal/service-animal-policy/"
+#tos-teens = "https://www.uber.com/us/en/legal/uber-teens-terms-of-use---teens/"
+#tos-user-generated-content = "https://www.uber.com/global/en/legal/user-generated-content-policy/"
+#trademark-policy = "https://www.uber.com/us/en/legal/report-trademark-infringement/"
 
 [com.whatsapp]
 # All the pages are generated via JS. Ugh... Ignoring this one for now.
