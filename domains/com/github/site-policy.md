@@ -139,3 +139,5 @@ Review GitHub's terms of service, acceptable use policies, privacy practices, co
 * [GitHub GPL Cooperation Commitment](/en/site-policy/github-company-policies/github-gpl-cooperation-commitment)
 
 * [GitHub Gifts and Entertainment Policy](/en/site-policy/github-company-policies/github-gifts-and-entertainment-policy)
+
+* [Copilot code review holiday offer: 30% off automatic Adaptive reviews](/en/site-policy/promotional-discount-terms/copilot-code-review-holiday-promotion-2026)
