@@ -15472,31 +15472,9 @@ Notwithstanding Section 15, any arbitration conducted pursuant to the terms of t
 ## Return to Legal Hub
 
 == doc: uber-freight-instant-cashouts-terms ==
-title: **Uber Freight Instant Cashouts Terms and Conditions**
+title: Uber Freight Instant Cashouts Terms
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 8/13/2025
-
-# **Uber Freight Instant Cashouts Terms and Conditions**
-
-Uber Freight Instant Cashouts provides motor carriers (“Carriers”) contracted with Uber Freight LLC or its broker affiliates (“Uber Freight”) with the ability to choose to receive compensation for completed Selected Shipments (defined below) instantly in exchange for agreeing to a discount to the contractually agreed compensation amount (the “Instant Cashout Program”).
-
-By choosing to participate in the Instant Cashout Program, Carrier agrees to the following Instant Cashout Program terms and conditions:
-
-1. Election to Participate in Instant Cashouts. Carrier may indicate in the Uber Freight carrier app, web portal or similar electronic platform where such election is available (the “UF Platform”) if it wishes to select certain completed shipments (the “Selected Shipments”) to participate in the Instant Cashout Program.
-
-2. Discounted Amounts. With respect to Selected Shipments, Uber Freight agrees to pay to Carrier the carrier rate amount confirmed by Uber Freight, less a discount (the “Discounted Amount”) as indicated in the UF Platform. The discount amount is subject to change in Uber Freight’s discretion, and will be displayed in the UF Platform when the Carrier selects the Selected Shipments that will participate in the Instant Cashout Program.
-
-3. Instant Cashouts. Uber Freight will release payment of the Discounted Amount to Carrier immediately following Carrier’s confirmation of the Selected Loads it desires to participate in the Instant Cashout Program. Payment will be issued to the Carrier into the debit card or bank account indicated by the Carrier in the UF Platform.
-
-## Return to Legal Hub
 
 == doc: uber-freight-international-trading-terms ==
 title: UBER FREIGHT INTERNATIONAL INC. (UFI)
@@ -16317,31 +16295,7 @@ In the event of a difference in interpretation between the English version of th
 == doc: uber-freight-shipper-platform-discount-promotion-terms ==
 title: Uber Freight Shipper Platform Discount Promotion Terms
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 8/7/2023
-
-# Uber Freight Shipper Platform Discount Promotion Terms
-
-Qualified Customers will receive a 10% discount on the linehaul rate of that Qualified Customer’s first truckload tendered and delivered on the Uber Freight shipper platform by the Expiration Date displayed on the Uber Freight shipper platform (the “Introductory Discount”). The Introductory Discount will be applied on the invoice for the Qualified Customer’s first load.
-
-A Qualified Customer will not be eligible for the Introductory Discount if, as determined by Uber Freight: (i) it has previously tendered and delivered a load with Uber Freight; (ii) it did not complete all the actions required to earn the Introductory Discount; (iii) it is reasonably suspected by Uber Freight that it committed fraud or otherwise acted in a non−bona fide manner in connection with its participation in this program; or (iv) it violated applicable law or any other agreements with Uber Freight.
-
-A “Qualified Customer” is one that (i) is a new user of the Uber Freight shipper platform and (ii) successfully tenders and has at least one (1) truckload delivered on the Uber Freight shipper platform by the Expiration Date.
-
-This Introductory Discount does not apply to LTL or Ratelock loads.
-The Introductory Discount is non transferable.
-These terms are subject to change at any time and will be effective upon posting of updated terms; refer to this website for current information.
-Continued participation in the program after any update will mean that you have agreed to the update.
-In addition to the terms set forth herein, this program is also subject to the[Uber Freight Shipper Platform Terms and Conditions](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=uber-freight-shipper-dashboard-terms-and-conditions-of-service) as updated from time to time.
-
-## Return to Legal Hub
 
 == doc: uber-freight-shipper-platform-referral-terms ==
 title: Uber Freight Shipping Referral Program Terms and Conditions
