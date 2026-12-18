@@ -277,14 +277,10 @@ services
 
 - your organization’s administrator may assign a Google Account to you. That administrator might require you to follow additional rules and may be able to access or disable your Google Account.
 
-## Service-related communications
-
 To provide you with our services, we sometimes send you service announcements and other information.
 To learn more about how we communicate with you, see Google’s [Privacy Policy](/privacy).
 
 If you choose to give us feedback, such as suggestions to improve our services, we may act on your feedback without obligation to you.
-
-## Cellular, Wi-Fi, and other Network Connection Costs
 
 Google services may frequently use the Internet when you're not actively engaged with the services or your device.
 Google uses the Internet in this way for a wide variety of purposes — for example, to provide software updates and to improve Google's services, security, user experience, and/or Google’s operations, including advertising.
