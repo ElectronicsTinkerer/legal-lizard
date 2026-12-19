@@ -52,7 +52,7 @@ The following terms also govern and apply to your use of the Site, and they are 
 
 - [Rights & Permissions](/legal/contact/rights-permissions.html)
 
-- [Trademarks](../../intellectual-property/)
+- Trademarks
 
 - [Claims of Copyright Infringement](/legal/contact/copyright-infringement.html)
 
@@ -62,7 +62,7 @@ The following terms also govern and apply to your use of the Site, and they are 
 
 - [Apple’s Unsolicited Idea Submission Policy](../../intellectual-property/policies/ideas.html)
 
-- [Software License Information](../../sla/)
+- Software License Information
 
 - [Legal Contacts](/legal/contact/)
 
@@ -80,7 +80,8 @@ Apple cannot and will not be liable for any loss or damage arising from your fai
 ### Privacy
 
 Apple’s Privacy Policy applies to use of this Site, and its terms are made a part of these Terms of Use by this reference.
-To view Apple’s Privacy Policy, [click here](../../privacy/). Additionally, by using the Site, you acknowledge and agree that Internet transmissions are never completely private or secure.
+To view Apple’s Privacy Policy, click here.
+Additionally, by using the Site, you acknowledge and agree that Internet transmissions are never completely private or secure.
 You understand that any message or information you send to the Site may be read or intercepted by others, even if there is a special notice that a particular transmission (for example, credit card information) is encrypted.
 
 ### Links to Other Sites and to the Apple Site
@@ -172,8 +173,6 @@ Any feedback you provide at this site shall be deemed to be non-confidential.
 Apple shall be free to use such information on an unrestricted basis.
 
 *The information contained in this web site is subject to change without notice.
- Copyright © 1997-2009 Apple Inc. All rights reserved.
+ Copyright © 1997-2026 Apple Inc. All rights reserved.
 
  Apple Inc., One Apple Park Way, Cupertino, CA 95014, USA.*
-
-Updated by The Apple Legal Team on Nov. 20, 2009
