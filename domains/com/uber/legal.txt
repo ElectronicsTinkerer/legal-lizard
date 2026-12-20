@@ -3211,7 +3211,7 @@ We may provide a certification from our records custodian but are generally not 
 ## Return to Legal Hub
 
 == doc: home-currency-pricing-terms ==
-title: Return to Legal Hub
+title: **Preferred Currency Pricing**
 --
 Select jurisdiction:
 
@@ -3221,26 +3221,22 @@ Select language:
 
 English
 
-Last modified: 6/10/2026
+Last modified: 12/19/2026
 
-**Preferred Currency Pricing**
+# **Preferred Currency Pricing**
 
 Uber’s Preferred Currency Pricing enables you to pay for charges for transportation services in your home currency when you are traveling abroad.
 
 Uber offers Preferred Currency Pricing in select locations; these terms apply when making use of Preferred Currency Pricing.
 
-When you are traveling in a market where Preferred Currency Pricing is available, Uber may automatically assign your home currency as your 'Preferred Currency' in your wallet.
-**“Preferred Currency”** refers to the currency selected in your wallet as the preferred currency for billing of transportation services offered on the Uber platform.
+When you are traveling in a market where Preferred Currency Pricing is available, Uber may automatically assign your home currency as your 'Preferred Currency' in your wallet.**“Preferred Currency”**refers to the currency selected in your wallet as the preferred currency for billing of transportation services offered on the Uber platform.
 If we are unable to determine your home currency or if you have not designated a Preferred Currency, trip fare prices will be displayed in the Local Currency and you will be charged in that currency.
 “**Local Currency**” refers to the currency of the location where you book the ride.
 You may change your Preferred Currency at any time by logging on to the Uber app and navigating to the ‘Preferred Currency’ settings in your wallet.
 Your updated preferences will apply on subsequent Uber rides.
 
 For all eligible rides, your fare will be displayed in your Preferred Currency.
-Unless otherwise stated herein or you opt out of Preferred Currency Pricing, you will view trip fare prices and will be charged in your Preferred Currency.
-**Use of Preferred Currency Pricing will be subject to a currency conversion fee equal to 1.5% of the Local Currency value of the total trip fare** (including all applicable taxes and fees as required by law and after application of any eligible discounts or promotions) (“**Conversion Fee**”). A lower Conversion Fee may apply in certain markets.This Conversion Fee will not be assessed on any tip payments.
-
-The exchange rate applied to your total amount is based on rates provided by our financial partner.
+Unless otherwise stated herein or you opt out of Preferred Currency Pricing, you will view trip fare prices and will be charged in your Preferred Currency.**Use of Preferred Currency Pricing will be subject to a currency conversion fee equal to 1.5% of the Local Currency value of the total trip fare**(including all applicable taxes and fees as required by law and after application of any eligible discounts or promotions) (“**Conversion Fee**”). A lower Conversion Fee may apply in certain markets.The exchange rate applied to your total amount is based on rates provided by our financial partner.
 Uber does not set the exchange rate.
 The exchange rate will be displayed in the fare breakdown provided to you prior to booking and purchasing your ride.
 Preferred Currency is an optional feature and you always have the ability to opt out of paying in your Preferred Currency at checkout or selecting a different payment profile before booking your ride to avoid the Conversion Fee.
@@ -3261,23 +3257,27 @@ Preferred Currency Pricing is available for select Uber rides only, and cannot b
 Preferred Currency Pricing may not be used with certain selected payment methods, including certain pre-paid travel cards and debit multi-currency cards.
 Uber Cash cannot be used in conjunction with Preferred Currency Pricing.
 
+For eligible business profile trips linked to an organization, the organization’s currency preference will apply.
+If your organization uses Preferred Currency Pricing, a conversion fee may be charged on all portions of the trip, including amounts you pay personally beyond your organization's coverage.
+Check your Wallet's 'Preferred Currency' settings to view details.
+
 Preferred Currency Pricing is offered only in supported countries and currencies.
-If you are booking a ride in a country where Preferred Currency Pricing is not supported, trip fares will be displayed in the Local Currency only (even if a Preferred Currency is designated in your wallet). For more information on Preferred Currency Pricing, visit our [Help Center](https://help.uber.com/riders/article/currency-preferences?nodeId=5516e136-de14-4b09-9db8-97e59c499201).
+If you are booking a ride in a country where Preferred Currency Pricing is not supported, trip fares will be displayed in the Local Currency only (even if a Preferred Currency is designated in your wallet). For more information on Preferred Currency Pricing, visit our[Help Center](https://help.uber.com/riders/article/currency-preferences?nodeId=5516e136-de14-4b09-9db8-97e59c499201).
 
 Uber reserves the right to amend or cancel Preferred Currency Pricing at any time.
 Your continued use of Preferred Currency Pricing will indicate your acceptance of any amendment of these terms.
 
 Preferred Currency Pricing is a service provided by Uber B.V.
-in connection with transactions occurring in the Eurozone, the United Kingdom, and Mexico.
+in connection with transactions occurring in the Eurozone, the United Kingdom, Mexico, Colombia, and United Arab Emirates.
 Preferred Currency Pricing is made available by Uber Technologies Inc. for transactions occurring in the United States, by Uber International Technologies Corporation for transactions occurring in Canada, by Uber Japan K.K.
 for transactions occurring in Japan, and by Uber do Brasil Tecnologia Ltda for transactions occurring in Brazil.
 The place of supply and the VAT treatment are determined by your country of residence, in accordance with applicable tax laws.
 
-Except for services provided by Uber B.V., **Uber does not provide FX services**.
+Except for services provided by Uber B.V.,**Uber does not provide FX services**.
 
-If you’re outside Brazil and your Preferred Currency is BRL, and you choose to pay in BRL instead of Local Currency, IOF-FX is assessed in connection with the partner/bank FX/remittance leg and may be calculated at the time that FX/remittance leg is executed.
-As a result,**IOF-FX may be charged separately by**third-party payment/FX partners **and in addition to the amount initially shown.**Uber does not charge IOF-FX.International payment processing and any FX/remittance steps are performed by third-party payment/FX partners through authorized financial institutions, as applicable.
-Consistent with the disclosures provided to you, **Uber may collect your CPF (Brazilian taxpayer ID) and transmit it to the authorized payment/FX partners to satisfy AML and foreign exchange regulatory requirements.** This process includes obtaining your initial consent and may require re-confirmation should you modify your CPF information.
+If you are outside Brazil and choose to pay in BRL as your Preferred Currency instead of the Local Currency, third-party payment and FX partners process the international payment and currency conversion through authorized financial institutions.
+Applicable Brazilian tax (IOF) is calculated upon currency conversion and may be charged separately by those partners, not Uber, in addition to the amount initially shown.
+Consistent with the disclosures provided to you and with your consent, Uber may collect and share your CPF with these partners to satisfy anti-money laundering and foreign exchange regulatory requirements (modifying your CPF may require re-confirmation).
 
 ## Return to Legal Hub
 
@@ -3355,7 +3355,7 @@ That starts with helping you understand our privacy practices.
 This notice describes the personal data (“data”) we collect, how it’s used and shared, and your choices regarding this data.
 We recommend that you read this along with our [privacy overview](https://www.uber.com/global/en/privacy/overview/), which highlights key points about our privacy practices.
 
-To learn about how Uber’s pricing works, see Uber’s pricing process [here](https://www.uber.com/ca/en/marketplace/pricing/).
+To learn about how Uber’s pricing works, see Uber’s pricing process [here](https://www.uber.com/cr/en/marketplace/pricing/).
 
 Uber Privacy Notice: Drivers and Delivery People
 
@@ -3399,11 +3399,11 @@ This notice describes how we collect and use your data if you request or receive
 
 This notice specifically applies if you:
 
-- Request, receive or rent mobility services, including rides, via your [Uber](https://www.uber.com/ca/en/ride/) account (a “Rider”)
+- Request, receive or rent mobility services, including rides, via your [Uber](https://www.uber.com/cr/en/ride/) account (a “Rider”)
 
-- Request or receive food, packages or other products and services for delivery, pickup or return, including via [Uber Courier](https://www.uber.com/ca/en/item-delivery/), your [Uber Eats](https://www.ubereats.com/) or [Postmates](https://postmates.com/) account, or through the guest checkout features that allow you to access delivery or pickup services without creating and/or signing into your account (an “Order Recipient”)
+- Request or receive food, packages or other products and services for delivery, pickup or return, including via [Uber Courier](https://www.uber.com/cr/en/item-delivery/), your [Uber Eats](https://www.ubereats.com/) or [Postmates](https://postmates.com/) account, or through the guest checkout features that allow you to access delivery or pickup services without creating and/or signing into your account (an “Order Recipient”)
 
-- Receive services through Uber’s apps or websites requested by others (a “Guest User”). This includes those who receive ride or delivery services ordered by [Uber Health](https://www.uberhealth.com/ca/en/), [Central](https://www.uber.com/ca/en/business/products/central/), [Uber Direct](https://merchants.ubereats.com/ca/en/services/uber-direct/) or [Uber for Business](https://www.uber.com/ca/en/business/) customers (collectively, “Enterprise Customers”), or by friends, family members or other individual account owners, including via [Uber Courier](https://www.uber.com/ca/en/item-delivery/). This also includes those who receive Uber gift cards.
+- Receive services through Uber’s apps or websites requested by others (a “Guest User”). This includes those who receive ride or delivery services ordered by [Uber Health](https://www.uberhealth.com/cr/en/), [Central](https://www.uber.com/cr/en/business/products/central/), [Uber Direct](https://merchants.ubereats.com/cr/en/services/uber-direct/) or [Uber for Business](https://www.uber.com/cr/en/business/) customers (collectively, “Enterprise Customers”), or by friends, family members or other individual account owners, including via [Uber Courier](https://www.uber.com/cr/en/item-delivery/). This also includes those who receive Uber gift cards.
 
 This notice does **not** describe Uber’s collection and use of your data if you use Uber to provide (instead of request or receive) services through Uber’s app or websites, including as a driver or delivery person.
 Uber’s notice describing our collection and use of such data is available [here](https://www.uber.com/global/en/privacy-notice-drivers-delivery-people/). Those who use Uber to either request, receive or provide services are referred to as “users” in this notice.
@@ -3522,8 +3522,8 @@ Uber collects the following data:
 
 | Data category | Data types |
 | --- | --- |
-| a. **Account information.** We collect data when you create or update your Uber account. | Contact info (*i.e.*, email or phone number) First and last name Login name and user ID Password Payment method (including related payment verification information) Profile photo Addresses you save Settings (including disability self-ID, accessibility settings and account-related preferences) Account type, including whether you are in a Family Profile or if you are an [Uber for teens](https://www.uber.com/ca/en/ride/teens/) or [Uber for seniors](https://www.uber.com/ca/en/ride/seniors/) user Uber partner loyalty program information Membership information, such as whether you are an [Uber One](https://www.uber.com/ca/en/uber-one/) or [Uber One for Students](https://www.uber.com/ca/en/uber-one/student/) member Tax ID (only in certain jurisdictions, where required by local regulations) |
-| b. **Demographic data.** We collect demographic data if necessary to enable certain features. For example: We collect your date of birth and/or age to verify your eligibility to use age-restricted products or services, such as [Uber for teens](https://www.uber.com/ca/en/ride/teens/), or if you purchase alcohol, tobacco or cannabis products. We collect or infer your gender to enable [Women Preferences](https://help.uber.com/riders/article/women-driver-preference-support?nodeId=b1846e08-48f4-440c-8938-0dd6fb27d699), and for marketing and advertising. | Age or date of birth Gender or inferred gender (using first name) |
+| a. **Account information.** We collect data when you create or update your Uber account. | Contact info (*i.e.*, email or phone number) First and last name Login name and user ID Password Payment method (including related payment verification information) Profile photo Addresses you save Settings (including disability self-ID, accessibility settings and account-related preferences) Account type, including whether you are in a Family Profile or if you are an [Uber for teens](https://www.uber.com/cr/en/ride/teens/) or [Uber for seniors](https://www.uber.com/cr/en/ride/seniors/) user Uber partner loyalty program information Membership information, such as whether you are an [Uber One](https://www.uber.com/cr/en/uber-one/) or [Uber One for Students](https://www.uber.com/cr/en/uber-one/student/) member Tax ID (only in certain jurisdictions, where required by local regulations) |
+| b. **Demographic data.** We collect demographic data if necessary to enable certain features. For example: We collect your date of birth and/or age to verify your eligibility to use age-restricted products or services, such as [Uber for teens](https://www.uber.com/cr/en/ride/teens/), or if you purchase alcohol, tobacco or cannabis products. We collect or infer your gender to enable [Women Preferences](https://help.uber.com/riders/article/women-driver-preference-support?nodeId=b1846e08-48f4-440c-8938-0dd6fb27d699), and for marketing and advertising. | Age or date of birth Gender or inferred gender (using first name) |
 | c. **Identity verification information.** This refers to the data that we collect to verify your account, your age, identity, or eligibility for certain products. This may include biometric data that allows your identity to be verified based on your physical or biological characteristics. For example, biometric data is generated when we use facial verification technology to confirm that your account is not being used by anyone other than you, or to prevent creation of fraudulent accounts. | Government-issued identification documents, such as driver’s licenses, passports or ID cards (which may contain photos and identification numbers, expiration dates, and demographic data) User-submitted selfies Facial verification information (including biometric data) Payment method |
 | d. **User content.** This refers to the data that we collect when you: Use features that enable you to create [Lists](https://help.uber.com/ubereats/restaurants/article/uber-eats-lists-faq?nodeId=9c47060c-1499-47f4-af74-9d876be15119) or reviews of restaurants or merchants Interact with Uber’s voice assistants, such as a [voice booking agent](https://help.uber.com/riders/article/voice-booking-agent-for-all-riders?nodeId=ac204408-96f6-4a59-8195-ae2ab1246475) Upload photos and recordings Provide ratings and/or feedback for drivers, delivery people or Merchants (or when they provide feedback regarding you) Please go [here](https://help.uber.com/riders/article/how-is-my-rating-determined---?nodeId=bfea011b-3fde-4647-8b4a-5cc1bbc37899) for more information about how ratings provided by other users are determined and used Respond to a survey | Ratings and/or feedback User-created [Lists](https://help.uber.com/ubereats/restaurants/article/uber-eats-lists-faq?nodeId=9c47060c-1499-47f4-af74-9d876be15119) or reviews of restaurants or merchants Voice recordings and transcripts [User-generated content](https://www.uber.com/legal/user-generated-content-policy/) Survey responses Uploaded photos, audio and video recordings |
 
@@ -3535,8 +3535,8 @@ Uber collects the following data:
 | b. **Trip/order information.** This refers to the details we collect about your requested trips, orders (including orders placed via guest checkout features) or reservations (including reservations on car rentals and hotels). | Tax ID (only in certain jurisdictions, where required by local regulations) Payment information (including amount charged and payment method) Proof of delivery (including photo or signature) Special instructions, allergies or food preferences Statistics derived from past trip/order information, such as:Averages, such as average order size Cancellation rates Total trips/orders Trip or order details, including:Date and time Requested pickup and dropoff addresses Reservations, including hotels and car rentals Distance traveled Restaurant or merchant name and location Items ordered Order value |
 | c. **Usage data.** This refers to data about how you engage and interact with Uber’s apps and websites. | App crashes and other system activity In-app/Uber website navigation and browsing history, including search history App feature usage Engagement and interaction data, including:Scrolling activity Session dates, times, frequency, duration, variability and patterns Time spent in the app Data regarding your interactions with marketing and advertising campaigns |
 | d. **Device data.** This refers to data about the device(s) you use to access Uber. | Advertising identifiers, such as mobile advertising ID Browser type Device motion data Device IP address or other unique device identifiers Hardware models Mobile network data Operating systems and versions Preferred languages |
-| e. **Communications data.** This refers to the data we collect when you (i) contact Uber for customer support, to report a safety concern, or other inquiries and (ii) communicate with drivers, delivery people and merchants through Uber’s apps. Learn more about communications intelligence at Uber [here](https://www.uber.com/legal/communication-intelligence/). | Communication type (phone or text message) Communication content (including recordings of phone calls, call transcripts and chat logs) Uploaded photos and audio or video recordings, including [in-app audio recordings](https://www.uber.com/ca/en/safety/audiorecording/) Date and time |
-| f. **Autonomous Vehicle Recordings.** If you take a ride in an autonomous vehicle through the Uber apps, we may collect videos of you taken by in-cabin cameras as well as audio recordings, such as when you contact Uber for support during your trip. We may also process video and audio data from external cameras and sensors when necessary to provide assistance. Learn more about autonomous mobility and delivery [here](https://www.uber.com/ca/en/privacy/autonomous/). | Visual and/or audio recordings |
+| e. **Communications data.** This refers to the data we collect when you (i) contact Uber for customer support, to report a safety concern, or other inquiries and (ii) communicate with drivers, delivery people and merchants through Uber’s apps. Learn more about communications intelligence at Uber [here](https://www.uber.com/legal/communication-intelligence/). | Communication type (phone or text message) Communication content (including recordings of phone calls, call transcripts and chat logs) Uploaded photos and audio or video recordings, including [in-app audio recordings](https://www.uber.com/cr/en/safety/audiorecording/) Date and time |
+| f. **Autonomous Vehicle Recordings.** If you take a ride in an autonomous vehicle through the Uber apps, we may collect videos of you taken by in-cabin cameras as well as audio recordings, such as when you contact Uber for support during your trip. We may also process video and audio data from external cameras and sensors when necessary to provide assistance. Learn more about autonomous mobility and delivery [here](https://www.uber.com/cr/en/privacy/autonomous/). | Visual and/or audio recordings |
 
 **3. Data from other sources.** These include:
 
@@ -3570,13 +3570,13 @@ Uber collects the following data:
 
 - **In connection with legal proceedings**
 
-**1. To provide our products and services.** Uber uses data to provide, personalize, maintain, and improve our products and services. To learn about how Uber’s pricing works, see Uber’s pricing process [here](https://www.uber.com/ca/en/marketplace/pricing/).
+**1. To provide our products and services.** Uber uses data to provide, personalize, maintain, and improve our products and services. To learn about how Uber’s pricing works, see Uber’s pricing process [here](https://www.uber.com/cr/en/marketplace/pricing/).
 
 | Data uses | Data used includes |
 | --- | --- |
 | a. **Creating and updating your account** | Account Demographics Location |
-| b. **Enabling services and features.** This includes: Enabling navigation to pickups and dropoffs, calculating ETAs and tracking the progress of rides or deliveries Matching you with available drivers or delivery people when you request transportation or deliveries Enabling features that involve data sharing, such as ETA sharing and fare splitting Enabling [accessibility features](https://www.uber.com/ca/en/about/accessibility/) Enabling [Women Preferences](https://help.uber.com/riders/article/women-preferences-faq?nodeId=b1846e08-48f4-440c-8938-0dd6fb27d699) Enabling age-restricted services, such as [Uber for teens](https://www.uber.com/ca/en/ride/teens/) and [Uber Kids](https://www.uber.com/ca/en/ride/kids/), or delivery of age-restricted items Enabling features that involve account linking, such as linking with Uber partners’ loyalty programs Facilitating and optimizing rental car reservations, pickup and dropoff through Uber Rent | Account Data from other sources Demographics Device Identity verification information Location User contentRatings and/or feedback |
-| c. **Calculating rider/recipient [prices and driver/delivery person fares](https://www.uber.com/ca/en/marketplace/pricing/)**. | Location Trip or order detailsDate and time Requested pickup and dropoff addresses Estimated time and distance Restaurant or merchant location Order value |
+| b. **Enabling services and features.** This includes: Enabling navigation to pickups and dropoffs, calculating ETAs and tracking the progress of rides or deliveries Matching you with available drivers or delivery people when you request transportation or deliveries Enabling features that involve data sharing, such as ETA sharing and fare splitting Enabling [accessibility features](https://www.uber.com/cr/en/about/accessibility/) Enabling [Women Preferences](https://help.uber.com/riders/article/women-preferences-faq?nodeId=b1846e08-48f4-440c-8938-0dd6fb27d699) Enabling age-restricted services, such as [Uber for teens](https://www.uber.com/cr/en/ride/teens/) and [Uber Kids](https://www.uber.com/cr/en/ride/kids/), or delivery of age-restricted items Enabling features that involve account linking, such as linking with Uber partners’ loyalty programs Facilitating and optimizing rental car reservations, pickup and dropoff through Uber Rent | Account Data from other sources Demographics Device Identity verification information Location User contentRatings and/or feedback |
+| c. **Calculating rider/recipient [prices and driver/delivery person fares](https://www.uber.com/cr/en/marketplace/pricing/)**. | Location Trip or order detailsDate and time Requested pickup and dropoff addresses Estimated time and distance Restaurant or merchant location Order value |
 | d. **Processing payments and enabling payment and e-money products such as Uber Money.** | AccountTax ID (only in certain jurisdictions, where required by local regulations) Data from other sources Demographics Trip/order info Device (including IP address, where required by local regulations) |
 | e. **Personalizing your account.** For example, we may present you with personalized restaurant or food recommendations, or trip suggestions, based on your prior orders, trips and delivery location. | Account Device Location Trip/order info Usage data Demographics (including age and gender) |
 | f. **Providing you with trip or delivery updates and generating receipts.** | Account Tax ID (only in certain jurisdictions, where required by local regulations) Trip/order info |
@@ -3587,10 +3587,10 @@ Uber collects the following data:
 
 | Data uses | Data used includes |
 | --- | --- |
-| a. **Verifying your account, identity, eligibility or compliance with safety requirements.** This includes: [Verifying](https://www.uber.com/ca/en/safety/rider-verification/) that you are who you say you are by using the account information you provide during signup (such as name, contact information, date of birth or payment information) alongside insights from identity and fraud prevention third-party databases [Verifying](https://help.uber.com/riders/article/verify-your-identity-faq?nodeId=9441c28e-e29f-46f9-b953-f938cf442ed9) your age and that your account is being used by you and not someone else by: Collecting your ID number and/or a photo of your ID, and completing a verification to confirm that the ID is valid, unaltered and that no other account is associated with that document* Collecting a real-time selfie that we compare against the photo on your ID or your profile photo to confirm that the photos are of the same person* Verifying your age by collecting age signals from mobile operating systems or app stores Verifying your identity and/or age by collecting a photo of your ID when you rent a bike or scooter, receive delivery of age-restricted items like alcohol, tobacco or cannabis, or use products like Uber Rent and Uber Courier Verifying, when you rent a bike or scooter through Uber, that you are wearing a helmet, or other mandatory safety gear, by collecting a real-time selfie and using object verification technology Verifying your eligibility to subscribe to an [Uber One for Students](https://help.uber.com/ubereats/restaurants/article/uber-one-for-students?nodeId=eaed5110-432d-43a5-ab36-d08e9de6ca2e) membership Verifying your compliance with autonomous mobility safety requirements | Account Data from other sources Demographics Identity verification Autonomous vehicle recordings |
+| a. **Verifying your account, identity, eligibility or compliance with safety requirements.** This includes: [Verifying](https://www.uber.com/cr/en/safety/rider-verification/) that you are who you say you are by using the account information you provide during signup (such as name, contact information, date of birth or payment information) alongside insights from identity and fraud prevention third-party databases [Verifying](https://help.uber.com/riders/article/verify-your-identity-faq?nodeId=9441c28e-e29f-46f9-b953-f938cf442ed9) your age and that your account is being used by you and not someone else by: Collecting your ID number and/or a photo of your ID, and completing a verification to confirm that the ID is valid, unaltered and that no other account is associated with that document* Collecting a real-time selfie that we compare against the photo on your ID or your profile photo to confirm that the photos are of the same person* Verifying your age by collecting age signals from mobile operating systems or app stores Verifying your identity and/or age by collecting a photo of your ID when you rent a bike or scooter, receive delivery of age-restricted items like alcohol, tobacco or cannabis, or use products like Uber Rent and Uber Courier Verifying, when you rent a bike or scooter through Uber, that you are wearing a helmet, or other mandatory safety gear, by collecting a real-time selfie and using object verification technology Verifying your eligibility to subscribe to an [Uber One for Students](https://help.uber.com/ubereats/restaurants/article/uber-one-for-students?nodeId=eaed5110-432d-43a5-ab36-d08e9de6ca2e) membership Verifying your compliance with autonomous mobility safety requirements | Account Data from other sources Demographics Identity verification Autonomous vehicle recordings |
 | b. **Preventing, detecting, and combating fraud, including by Guest Users.** This includes: Conducting document and identity verification checks to prevent fraudulent account creation Cross-comparing user-submitted ID documents, profile photos and selfies to detect duplicate accounts and prevent previously deactivated users from regaining access to our platforms | Account Communications Data from other sources Demographics Device Identity verification Location Trip/order info Usage data |
 | c. **Predicting and helping avoid pairings of users that may result in increased risk of conflict,*** **or where one user has previously given the other a low (for instance, one-star) rating.** | Account Location Trip/order info Usage data User contentRatings and/or feedback Communications |
-| d. **Providing live support, including from [safety experts](https://www.uber.com/ca/en/newsroom/ubers-new-safety-toolkit/) during trips or deliveries.** | Account Location Trip/order info Communications Autonomous vehicle recordings |
+| d. **Providing live support, including from [safety experts](https://www.uber.com/cr/en/newsroom/ubers-new-safety-toolkit/) during trips or deliveries.** | Account Location Trip/order info Communications Autonomous vehicle recordings |
 | e. **Enforcing Uber’s Terms and Conditions, Community Guidelines, and other policies and standards that are communicated to you.** | Account Communications Data from other sources (including driver data) Device Identity verification Autonomous vehicle recordings Location Trip/order info Usage data User content |
 
 **3. For marketing, advertising, and promotions.** Uber uses data (except Guest Users’ data) to market its services, and those of Uber partners, and to provide tailored and relevant promotions. You can opt out of such uses via the settings described in Section III, "[**Choice and Transparency**](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/#choice-transparency)."
@@ -3657,7 +3657,7 @@ Once a trip or order is accepted, we send confirmation of the match to you and t
 
 We continually refine our matching process to provide the best experience to all users on our platform and may consider different factors depending on the location where you use Uber.
 
-Additional information on Uber’s matching process is available [here](https://www.uber.com/ca/en/marketplace/matching/).
+Additional information on Uber’s matching process is available [here](https://www.uber.com/cr/en/marketplace/matching/).
 
 2. Pricing
 
@@ -3682,7 +3682,7 @@ When you request transportation or a delivery, Uber uses algorithms to determine
 The price may vary depending on surge pricing, which automatically goes into effect when there are more Riders in a given area than available drivers.
 This encourages more drivers to serve the busy area over time and shifts Rider demand, to maintain reliability and restore balance.
 
-Additional information on Uber’s pricing process is available [here](https://www.uber.com/ca/en/marketplace/pricing/).
+Additional information on Uber’s pricing process is available [here](https://www.uber.com/cr/en/marketplace/pricing/).
 
 3. Fraud prevention and detection
 
@@ -3730,9 +3730,9 @@ Uber may share data:
 | Recipient | Data shared |
 | --- | --- |
 | **Your driver** | Account First name Profile photo Phone number Account type Settings Ratings Pickup and/or dropoff locations |
-| **Other Riders during [shared](https://www.uber.com/ca/en/ride/uberx-share/) rides or gift recipients** | Account First name |
+| **Other Riders during [shared](https://www.uber.com/cr/en/ride/uberx-share/) rides or gift recipients** | Account First name |
 | **Restaurants/merchants you order from, and your delivery person** | AccountName Phone Number Order infoDelivery address (including with restaurants/merchants that use their own delivery people to fulfill your order) Items ordered (which may include drug prescriptions) Special instructions, allergies or food preferences User content Ratings and/or feedback Photos submitted for purposes of customer support Tip amount |
-| **The owner of any Uber account you use.** This includes if you use a [Senior](https://www.uber.com/ca/en/ride/seniors/) account, an [Uber for teens](https://www.uber.com/ca/en/ride/teens/) account, or any account linked to a [Family](https://www.uber.com/ca/en/ride/how-it-works/family-profiles/) profile. This also includes if you request or receive a ride or delivery service as a Guest User. In addition, if you create an account using an email address affiliated with an Uber for Business account owner (*i.e.*, your employer), we may share your account data (such as name and email address) with such account owner, to help you expense trips or orders to that Uber for Business account.* We may also share information with that account owner about issues involving your trip, such as safety incidents or complaints. For voucher and other sponsored ride programs, we may share information with the sponsoring organization where necessary to administer benefits, prevent fraud (including in healthcare or pharmaceutical programs), or satisfy applicable government programs or other legal requirements. | Account Trip/order info Location Communications DemographicsAge or date of birth |
+| **The owner of any Uber account you use.** This includes if you use a [Senior](https://www.uber.com/cr/en/ride/seniors/) account, an [Uber for teens](https://www.uber.com/cr/en/ride/teens/) account, or any account linked to a [Family](https://www.uber.com/cr/en/ride/how-it-works/family-profiles/) profile. This also includes if you request or receive a ride or delivery service as a Guest User. In addition, if you create an account using an email address affiliated with an Uber for Business account owner (*i.e.*, your employer), we may share your account data (such as name and email address) with such account owner, to help you expense trips or orders to that Uber for Business account.* We may also share information with that account owner about issues involving your trip, such as safety incidents or complaints. For voucher and other sponsored ride programs, we may share information with the sponsoring organization where necessary to administer benefits, prevent fraud (including in healthcare or pharmaceutical programs), or satisfy applicable government programs or other legal requirements. | Account Trip/order info Location Communications DemographicsAge or date of birth |
 | **Other recipients in your group order** | Account First name Order info Items ordered Special instructions or allergies information |
 | **People who refer you to Uber.** We may share your data as necessary to determine their referral bonus. | Trip/order infoTotal trips/orders |
 | **Other Uber Eats users.** We share your data if you post a review of a restaurant or create a [List](https://help.uber.com/ubereats/restaurants/article/uber-eats-lists-faq?nodeId=9c47060c-1499-47f4-af74-9d876be15119) of your favorite restaurants on Uber Eats and set sharing of the List to “Public.” | Account First name User contentUser-created [Lists](https://help.uber.com/ubereats/restaurants/article/uber-eats-lists-faq?nodeId=9c47060c-1499-47f4-af74-9d876be15119) or reviews |
@@ -3967,7 +3967,7 @@ In particular:
 
 You may contact UTI by mail at 1725 3rd Street, San Francisco, CA 94158, United States.
 
-You may also contact Uber's Data Protection Officer at [uber.com/privacy-dpo](https://uber.com/ca/en/privacy-dpo/), or by mail to Uber B.V.
+You may also contact Uber's Data Protection Officer at [uber.com/privacy-dpo](https://uber.com/cr/en/privacy-dpo/), or by mail to Uber B.V.
 (Burgerweeshuispad 301, 1076 HR Amsterdam, the Netherlands) regarding issues relating to Uber's processing of your personal data and your data protection rights.
 
 ### B. Our legal bases for using your data
@@ -4368,14 +4368,242 @@ If your request is denied, you may appeal that decision by contacting us [here](
 ## Return to Legal Hub
 
 == doc: pp-overview ==
-title: Pp Overview
+title: Your trust is important to us
 --
+# Your trust is important to us
 
+## Uber's Privacy Principles
+
+When you use Uber’s services, you trust us with your personal data.
+We’re committed to keeping that trust, and that starts with helping you understand our privacy practices.
+Our Privacy Principles set the foundation for how we approach privacy at Uber.
+
+### We do the right thing with data.
+
+Responsible data management is a prerequisite for continuous innovation.
+We maintain the value of personal data for Uber and our users by handling data as users expect, keeping it accurate and complete, and properly destroying it when it is no longer needed.
+This improves our products, earns and keeps our users’ trust, and differentiates us in the market.
+
+### We build privacy into our products from start to finish.
+
+Privacy is an important component for building world-class products and services, from inception to rollout and beyond.
+Performing privacy reviews on new and changed products, technologies, and services makes sure they fulfill users’ expectations and forms the bedrock of an exceptional customer experience.
+This is called “privacy-by-design.”
+
+### We collect only what we need.
+
+We have a specific objective in mind when collecting, using, or handling personal data that is consistent with our objectives and values.
+We collect and use only the amount of personal data we need for approved and lawful purposes.
+
+### We are transparent about our data practices.
+
+We are forthright about the personal data we collect and how we’re using and sharing it.
+We do what we say.
+
+### We give users choices about their data.
+
+We give users clear choices about their privacy and controls that are easy to use so that they can manage their data.
+
+### We safeguard personal data.
+
+We provide reasonable and appropriate safeguards to prevent loss, and unauthorized use or disclosure, of personal data.
+
+## Take control of your privacy
+
+Visit our Privacy Center to make choices about how we use your data, explore privacy products and manage your privacy settings.
+
+Go to Privacy Center
+
+## How we use your information
+
+Uber puts transportation, food delivery, and other services at your fingertips.
+Understanding what data we collect and how we use it should be just as easy.
+
+Our [Privacy Notices](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/) explain in detail what data we collect and how we use it to provide you with a safe and reliable user experience.
+
+We've summarized this information in the charts below for each category of Uber users, specifically Riders and Order Recipients, and Drivers and Delivery Persons.
+
+These charts also indicate the legal basis that Uber relies on for each use of data under privacy laws such as the European Union's General Data Protection Regulation.
+
+You can also [download an expanded version](https://tb-static.uber.com/prod/udam-assets/c0e8f414-539c-5b4d-bd86-d8839d369b61.pdf) of this chart.
+
+###### 
+
+- ✓ means that we use the data for this purpose globally
+
+- ✓* means that we use the data for this purpose globally, other than in the European Economic Area, the United Kingdom or Switzerland
+
+###### 
+
+###### These charts also indicate the legal basis that Uber relies on for each use of data under privacy laws such as the European Union's General Data Protection Regulation.
+
+- 
+
+- Contractual Necessity (CN)
+
+- Legitimate Interest (LI)
+
+- Legal Obligation (LO)
+
+- Account InformationIncludes address, email, first and last name, login name & password, phone number, payment method (including related payment verification information), profile picture, government-issued ID numbers, tax information, medical examiner's certificates, vehicle information, settings (including accessibility settings) and preferences, and Uber partner loyalty program information.
+
+- Background check information (drivers and delivery people only)Includes information submitted during the driver/delivery person application process, such as driver history or criminal record (where permitted by law), license status, known aliases, current and prior addresses, and right to work.
+
+- Demographic dataIncludes date of birth and/or age to verify your eligibility to use age-restricted products or services (such as [Uber for teens](https://www.uber.com/us/en/ride/teens/), or if you purchase alcohol, tobacco or cannabis products), and gender to enable certain services or programs (such as [Women Rider Preferences](https://www.uber.com/en-AU/blog/women-rider-preference/), marketing and ads), through voluntary surveys or from other data collected from users.
+
+- Identity Verification InfoIncludes government issued identification documents, such as driver’s licenses or passports (which may contain identification photos and numbers, expiration date, date of birth, and gender), and user-submitted selfies.
+
+- User ContentIncludes chat logs and call recordings, ratings or feedback, users created [Lists](https://help.uber.com/ubereats/restaurants/article/uber-eats-lists-faq?nodeId=9c47060c-1499-47f4-af74-9d876be15119&_csid=n9sjlRLS9sMmDu_uUjU3ig&state=YQMqzyfEFd0xZkr0mVBH4C82IrgD6lxFzaiFzBQJ3Ac%3D&effect=) or reviews of restaurants or merchants, uploaded photos and recordings, including [in-app audio recordings](https://www.uber.com/us/en/safety/audiorecording/), survey responses.
+
+- Location DataIncludes approximate or precise location data.
+
+- In-vehicle recordingsVisual and/or audio recordings
+
+- Trip/Order Info (Riders and Order Recipients only)Includes payment information (including amount charged and payment method), proof of delivery (including photo or signature), special instructions, allergies or food preferences, statistics derived from past trip / order information (such as averages, cancellation rates, total trips / orders), trip or order details (including, date & time, requested pick-up and drop off addresses, distance traveled, restaurant or merchants name and location, items ordered).
+
+- Trip/Delivery Info (Drivers and Delivery People only)Includes details collected about the ride or delivery, such as earnings, statistics derived from past ride/delivery information (including averages, cancellation rates, acceptance rates, and total rides/deliveries and miles traveled) and ride or delivery details (including date and time, requested pickup and drop-off addresses, distance traveled, restaurant or merchant name and location, and items delivered).
+
+- Usage DataIncludes app crashes and other system activity, access dates & times, app features, Uber search history, or pages viewed, and browser type, data regarding your interactions with marketing and advertising campaigns
+
+- Device DataIncludes advertising identifiers, device motion data, device IP address or other unique device identifiers, hardware models, mobile network data, operating systems and versions, and preferred languages.
+
+- Communications DataIncludes communication type (phone or text message), content (including recordings of phone calls solely when users are notified of the recording in advance), and date and time.
+
+- Identity verification infoIncludes biometric data that allows identification based on physical or biological characteristics.
+
+- Data from Other SourcesIncludes from or in connection with: Law enforcement officials, public health officials, and other government authorities Marketing partners and service providers Service providers who help verify identity or detect fraud Uber account owners Insurance or vehicle solutions providers Transportation companies Uber business partners (account creation and access, and APIs) Uber business partners (debit or credit cards) Users or others providing information in connection with customer support issues, claims or disputes Users participating in Uber’s referral programs
+
+- To provide our services.Uber uses data to provide, personalize, maintain, and improve our services. Create and update accounts **(CN)**✓✓✓Enable services and features **(CN)** **(LI)**✓✓✓✓✓Calculate rider/recipient prices **(CN)**✓✓Process and enable payments **(CN)**✓✓✓*✓Personalize user accounts **(CN)**✓✓✓✓✓Provide trip/delivery updates, and receipts **(CN)**✓✓Inform users of changes to our terms, services, or policies **(CN)**✓✓Perform necessary operations to maintain Uber's services **(CN)**✓✓✓
+
+- For safety and security.We use personal data to help maintain the safety and security of our services and users. Verify users' account, identity or compliance with safety requirements **(LI)**✓✓✓*✓*✓✓Prevent, detect and combat fraud **(LI)**✓✓✓✓✓✓*✓✓✓Predict and help to avoid pairings at risk of conflict **(LI)**✓*✓*✓*✓*Provide live support from safety experts during trips **(LI)**✓✓✓✓✓Enforce T&Cs, Community Guidelines, and any other policies **(CN)**✓✓✓✓✓✓✓✓✓
+
+- For marketing and advertising.Personalize marketing communications and ads for Uber and other companies **(LI)**✓✓✓✓✓✓✓Display targeted ads based on current trip/delivery **(C)**✓✓✓✓✓✓✓Measure the effectiveness of marketing and ads, and optimizing campaigns **(LI)**✓✓✓
+
+- To enable communications between users.Enable communications between users **(CN)**✓✓✓
+
+- For customer support.Investigate and address concerns **(CN)**✓✓✓✓✓✓*✓✓✓✓✓Monitor and improve support **(LI)**✓✓Identify participants in research studies for customer support issues **(CN)**✓✓✓✓✓
+
+- For research and development.Develop and improve services/features **(LI)**✓✓✓✓✓✓*✓✓✓✓
+
+- For non-marketing communications.Inform users of political processes **(LI)** **(C)**✓✓
+
+- For legal proceedings and requirements.Investigate or address claims/disputes **(LI)**✓✓✓✓✓✓✓✓✓✓✓Satisfy legal requirements **(LO)**✓✓✓✓*✓✓✓✓✓✓
+
+- To provide our services.Create and update accounts **(CN)**✓✓✓Enable services and features **(CN)** **(LI)**✓✓✓✓✓✓✓Calculate prices and fares **(CN)**✓✓Process payments and enable payment and e-money products **(CN)**✓✓✓✓Personalize user accounts **(CN)**✓✓✓✓✓Generate receipts **(CN)**✓✓Inform users of changes to terms, services or policies **(CN)**✓✓Facilitate insurance, vehicle, invoicing or financing **(CN)**✓✓✓✓Perform our internal operations **(CN)**✓✓✓
+
+- For safety, security, and fraud prevention and detection.We use your data to help maintain the safety and security of our services and users. Verifying your account, identity or compliance with Uber’s Terms, safety requirements and community guidelines **(LI)**✓✓✓✓✓Prevent, detect and combat fraud **(LI)**✓✓✓✓✓✓✓✓✓Predict and help to avoid pairings with potential of conflict **(LI)**✓*✓*✓*✓*Identify potentially unsafe drivers and driving **(LI)**✓✓✓✓Provide live support from safety experts during trips/deliveries **(LI)**✓✓✓✓
+
+- For marketing and advertising.Personalize marketing communications and ads for Uber and other companies **(LI)** **(C)**✓✓✓✓✓✓✓Measure the effectiveness of marketing communications and ads **(LI)**✓✓✓
+
+- To enable communications between users.Enable communications between users **(CN)**✓✓✓✓
+
+- For customer support.Investigate and address concerns, monitor and improve responses and processes, and identify participants in research studies **(CN)**✓✓✓✓✓✓✓✓✓
+
+- For research and development.Develop and improve services/features **(LI)**✓✓✓✓✓✓✓✓✓✓
+
+- For non-marketing communications.Inform users of political processes **(LI)** **(C)**✓✓✓
+
+- For legal proceedings and requirements.Investigate or address claims/disputes **(LI)**✓✓✓✓✓✓✓✓✓✓Satisfy legal requirements **(LO)**✓✓✓✓✓✓✓✓✓
+
+## Frequently Asked Questions
+
+- How does Uber use my location information?We use it to enable our users to request, receive or provide rides or deliveries; track and share trip or ride status; enhance our users’ safety and security; for research and development; and for other purposes described in our [Privacy Notice](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/).
+
+- Does Uber share my information with anyone?Uber shares your data with others as necessary to enable the services you request or provide through Uber. For example, if you request a ride, we share your first name, rating, requested pick-up and drop-off locations with your driver. We also share your information when you use features that involve data sharing, such as when you share your trip or order status with friends or family. We may also share your information with Uber affiliates, subsidiaries, service providers, and business partners, or for legal reasons or in the event of a dispute. See our [Privacy Notice](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/) for more details.
+
+- How long does Uber keep my information?Uber retains your data for as long as necessary for the purposes in our [Privacy Notice](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/), which varies depending on data type, the category of user to whom the data relates (e.g., riders versus drivers), the purposes for which we collected the data, and whether the data must be retained after an account deletion request for the purpose described in our [Privacy Notice](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/). For example, we retain some data (such as account data) for the life of your Uber account if necessary to provide our services. Other data we retain for defined periods as necessary to meet tax, insurance, legal or regulatory requirements (for example, we retain trip or order information for 7 years).
+
+- What happens to my information if I delete my account?Following an account deletion request, we delete your account and data, except as necessary for purposes of safety, security, fraud prevention or compliance with legal requirements, or because of issues relating to your account (such as an outstanding credit or an unresolved claim or dispute). Such deletion happens within 90 days of a deletion request for riders and order recipients, and 7 years of a deletion request for drivers and delivery persons, except where retention is necessary for the above reasons.
+
+- How do I request a copy of my data?You can request a copy of your data [here](https://accounts.uber.com/privacy/downloadyourdata) (login required). Please see [here](https://help.uber.com/h/3d476006-87a4-4404-ac1e-216825414e05?uclick_id=32ea8bbb-6c5f-41a2-a564-78176bb0fd7a) for more information.
+
+- How do I submit a question to Uber’s Data Protection Officer (DPO)?Uber’s DPO is responsible for guiding our compliance with data protection regulation in the EU. They’re the point of contact for European privacy regulators and questions and concerns from our users about data privacy. You may submit questions to our DPO [here](https://help.uber.com/h/489292a2-27ce-42f5-9a47-d4dd017559fd?uclick_id=32ea8bbb-6c5f-41a2-a564-78176bb0fd7a).
+
+## To learn more, refer to Uber's Privacy Notice
+
+Privacy Notice
 
 == doc: pp-public-safety-response-portal ==
-title: Pp Public Safety Response Portal
+title: Return to Legal Hub
 --
+Select language:
 
+English
+
+Last modified: 6/22/2023
+
+**Uber Public Safety Response Portal Privacy Notice**
+
+**Introduction**
+
+As part of Uber's commitment to safety, we provide a Public Safety ResponsePortal (PSRP) for law enforcement, public health authorities, and government officials to submit requests for information.
+This Privacy Notice provides information on the personal data we collect as it relates to the PSRP, how we use such data, and how to submit requests regarding such data.
+
+For information regarding our collection and use of user’s personal data, please see Uber’s [**User Privacy Notice**](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice).
+
+**Data Controllers and Transfer**
+
+Uber B.V.
+(Burgerweeshuispad 301, 1076 HR Amsterdam, The Netherlands) and Uber Technologies Inc. (1515 3rd Street, San Francisco, CA, 94158, USA) are the data controllers for the data collected in connection with use of Uber’s services in the European Economic Area, the United Kingdom and Switzerland.
+
+Uber Technologies Inc. is the data controller for the data collected in connection with use of Uber’s services everywhere else.
+
+Uber is a global company and as such processes personal data globally.
+This means that we may transfer personal data outside your home country to other jurisdictions, which may have data protection laws different from your jurisdiction.
+Where required, we will use appropriate safeguards, such as Standard Contractual Clauses, to protect your data.
+
+**The Personal Data We Collect**
+
+We collect contact information of those submitting requests through the PSRP, or who are registered to receive productions via the PSRP.
+Such contact information includes the requestor or recipient name, email, organization, phone number and country.
+We collect this information when submitted to us via the PSRP.
+
+**How We Use Personal Data**
+
+We use the personal data we collect via the PSRP to:
+
+- verify the identity of law enforcement officers, public health authorities, or government officials requesting information
+
+- receive, review, and process legal and public health requests
+
+- provide responses to such requests
+
+- notify users of the requests when legally permitted
+
+- auditing and record-keeping
+
+- facilitate request processing, such as improving the PSRP and training
+
+- send you sentiment surveys and communicate with you about Uber safety initiatives or updates to the PSRP
+
+Uber performs these activities on the grounds that they are necessary for purposes of Uber’s legitimate interests.
+
+**How We Share Your Personal Data**
+
+We may share the personal data we collect in connection with the PSRP with:
+
+- our affiliates and service providers to facilitate the processing of responses and our communications with you.
+
+- if we believe it’s required by applicable law, regulation, legal process or governmental request, or where the disclosure is otherwise appropriate due to security, safety, or similar concerns. This includes sharing with third parties as necessary to enforce PSRP terms and policies and to protect Uber’s rights or property or the rights, safety, or property of others.
+
+- users when we notify them of requests (when legally permitted).
+
+**Data Retention**
+
+Uber retains your data for as long as necessary for the purposes described above, including record-keeping, auditing, legal obligations, or as evidence for a court case, investigation or similar proceeding.
+
+**Data Requests**
+
+The law of your jurisdiction may give you the right to access, correct, delete, restrict, and object to the processing of your personal data.
+To submit a rights request, please contact us at [lert@uber.com](mailto:lert@uber.com). You will be required to verify your identity before we fulfill your request.
+Certain information may be exempt from such requests under applicable law.
+Certain jurisdictions also provide you with the right to appeal any denials of your rights requests, or to contact your local data protection authority if you have concerns regarding your rights.
+
+**Contact Us**
+
+If you have questions regarding this Privacy Notice or our processing of your data, please contact us at [lert@uber.com](mailto:lert@uber.com).
+
+## Return to Legal Hub
 
 == doc: pp-uber-freight ==
 title: Uber Freight Privacy Notice
@@ -4838,9 +5066,286 @@ After such notice, use of our services will be understood as consent to the upda
 ## Return to Legal Hub
 
 == doc: pp-uber-teens ==
-title: Pp Uber Teens
+title: Children and Teens’ Privacy Notice
 --
+# Children and Teens’ Privacy Notice
 
+This notice explains our collections, uses, and sharing of the personal data (“data”) of:
+
+- Children between the ages of 10-12 (each, a “Child,” and collectively, “Children”) who use [Uber Kids](https://www.uber.com/us/en/ride/kids/).
+
+- Teenagers between the ages of 13-17 (each, a “Teen,” and collectively, “Teens”) who use [Uber for teens](https://www.uber.com/us/en/ride/teens/).
+
+If you are a Child or Teen, you may want to read this notice with your parent(s) or guardian(s) (“Parent(s)”).
+
+For further information about Uber’s privacy practices, please see Uber’s [Privacy Notice for Riders and Order Recipients](https://www.uber.com/legal/en/document/?name=privacy-notice&country=united-states&lang=en) (“Privacy Notice”) and Uber’s [Privacy Center](https://privacy.uber.com/center). You can also submit questions [here](https://help.uber.com/riders/article/submit-a-privacy-inquiry?nodeId=489292a2-27ce-42f5-9a47-d4dd017559fd).
+
+## Uber Kids
+
+This section describes our collections, uses, and sharing of Children’s data, and the rights of Children and their Parent(s) with respect to such data.
+
+#### 1. What information does Uber collect from Children, and when does Uber collect it?
+
+Uber collects:
+
+**Data Parents provide us**. We collect data about Children that their Parents provide us. This includes their full name, date of birth, trip pick-up and drop-off addresses, and any other information they may choose to provide, such as the Child’s phone number or messages sent by a Parent to customer support regarding their Child.
+
+**Data from the driver’s device**.
+
+- **Audio and video recordings**: A Child’s trip is recorded on their driver’s device via the Uber app. These recordings may include both [audio and video](https://help.uber.com/en/driving-and-delivering/article/record-my-ride-frequently-asked-questions?nodeId=7f86cc51-2c3e-4888-8dc1-0ac2b6337b92). The driver will not have access to these recordings. Where available, the Parent can watch a [livestream](https://help.uber.com/riders/article/live-video-for-guardians---frequently-asked-questions?nodeId=5d85b8cd-27df-4aca-832e-dbc7dacf4e76) of their Child’s trip in the Uber app.
+
+- **Photos**: Where available, a Parent may choose to have their Child’s driver take a photo of the Child at drop-off via the Uber app. The driver will not have access to this photo.
+
+**Data from the Child’s device**. If a Parent provides us their Child’s phone number, we will send the Child an SMS link with information about their trip so the Child can track their ride. If the Child accesses the link, Uber will collect the following data from their mobile device:
+
+- **Geolocation data**: We collect a Child’s approximate location to confirm that they are on the way to their pick-up destination, and that they are picked up and dropped off at their intended destinations.
+
+- **Device and usage data**: We collect IP addresses, device IDs, and usage data, such as whether the Child clicks on their trip link, or whether they utilize safety features such as calling Uber support.
+
+- **Communications data**: We collect data when a Child (i) contacts Uber for customer support to report a safety concern, or other inquiries and (ii) communicates with their driver.
+
+#### 2. How does Uber use Children’s data?
+
+Uber uses Children’s data to book rides requested by their Parents, facilitate pick-up and drop-off, and for safety, security, and fraud purposes, such as to enable available features in Uber’s [Safety Toolkit](https://www.uber.com/za/en/ride/safety/rider-safety-features/). We also use a Child’s device and usage data for internal operations purposes, such as to conduct analysis to improve our products.
+
+Uber may share a Child’s data with:
+
+- **The Child’s driver**: We share the Child’s first name with the driver so they can identify the Child when picking them up as well as their requested pick-up and drop-off location.
+
+- **Other adults (as enabled by their Parent)**: We share the Child’s trip data with others upon request by their Parent. This allows such people to track the Child’s ride, contact the driver, and access safety features on behalf of the Child.
+
+- **Service providers**: We may share the Child’s data with service providers such as Google Maps (to enable mapping services), Twilio (to enable the livestreaming feature), and ADT (to enable safety features).
+
+- **Emergency services or law enforcement**: This may include the Child’s name, location, and phone number.
+
+No. Uber does not use, share, or sell Children’s data for purposes of personalized advertising.
+
+#### 5. Your rights as a parent
+
+You can access and delete data about your Child by going to your Family Profile, under your Child’s profile.
+
+## Uber for teens
+
+This section describes our collections, uses, and sharing of Teens’ data, and the rights of Teens and their Parent(s) with respect to such data.
+Unless otherwise indicated below in the Country-Specific Guidance section, the practices described in this notice apply wherever Uber provides Uber for teens.
+
+#### 1. What data does Uber collect from Teens, and when does it collect it?
+
+**Data Teens or their Parent(s) provide.** We collect the data that Teens, or their Parent(s), provide to us. This may include:
+
+- **Account information**: We collect data about a Teen’s account, such as their name, email address, address, phone number, or profile photo.
+
+- **Demographic data**: We collect a Teen’s date of birth, and may infer or collect their gender to enable [Women Rider Preference](https://www.uber.com/au/en/blog/women-rider-preference/?uclick_id=fe5a357f-b23e-4d46-b52d-2a4fa89f6ef7).
+
+- **Ratings and feedback**: We collect the ratings and feedback that Teens provide about their drivers and delivery persons, or that drivers and delivery persons provide about Teens. Information on ratings can be found [here](https://help.uber.com/riders/article/how-is-my-rating-determined---?nodeId=bfea011b-3fde-4647-8b4a-5cc1bbc37899&uclick_id=7118b763-fadd-4c2d-b8be-a2266f0365a7&_gl=1*15smlq2*_ga*MzMyNTY3MTQ3LjE3MTQ5OTkxNzg.*_ga_XTGQLY6KPT*MTcxNDk5OTE3OC4xLjEuMTcxNTAwMDgyNC4wLjAuMA..). Ratings can be seen under the Account menu in the Uber app.
+
+- **Survey responses**: We collect responses that Teens provide from optional surveys.
+
+**Data we collect from Teens when they use our services.** We collect data automatically from Teens when they use Uber for teens. This includes:
+
+- **Location data**: If Teens request a ride, we track the location of their driver during their trip, and link that data to their account. This allows us to display to Teens and their Parent(s) where Teens are on their trip. We also determine a Teen’s approximate location, and can determine their precise location if they allow us to do so through the settings on their phone. If they do, we will collect their precise location from the time they request a ride or delivery until the ride is finished or their order is delivered. We also collect such data when Teens have the Uber app open on their phone’s screen. Teens can use Uber without letting us collect their precise location by changing their location settings on their device. However, it may be less convenient for them, including because they will have to type their location into their phone instead of allowing us to detect it for them.
+
+- **Trip and order information**: We collect data regarding the trips and deliveries Teens request, such as their trip pick-up and drop-off locations, what they ordered, the date and time of their trip or order, delivery address, and the amount paid.
+
+- **Communications data**: We collect data when Teens (i) contact Uber for customer support, to report a safety concern, or other inquiries and (ii) communicate with their driver or delivery person through the Uber apps.
+
+- **Audio recordings**: In certain regions, Uber for teens allows Teens to record the audio of their trips. If they turn on this feature, audio recordings will be automatically generated and stored on their device. For further information regarding audio recordings, please see [here](https://www.uber.com/us/en/ride/safety/audio-recording/).
+
+**Usage data.** We collect data when Teens interact with Uber’s apps and websites. This may include pages or items viewed, when they accessed the app, and search history.
+
+- **Device data**: We collect data about phones or other devices Teens use to access our services, including IP address, device identifiers, and information regarding device operating system, software, and preferences.
+
+- **Cookies**: Depending on how Teens use Uber’s services, we may use “cookies” and similar technologies to collect some of the data described above. For more information on our use of these technologies, please see Uber’s [Cookie Notice](https://www.uber.com/legal/en/document/?uclick_id=80d2fef7-3df4-4c97-8533-64972759cc3e&country=united-states&lang=en&name=cookie-notice).
+
+**Data we collect about Teens from third-party sources.**
+
+- **App store age signals**: In certain regions, Uber may receive age signals from app stores such as Google and Apple.
+
+- **Audio and video recordings**: Uber may collect audio and video recordings if a driver turns on these features, either through a driver’s dashcam, through Uber’s [Record My Ride feature](https://help.uber.com/driving-and-delivering/article/record-my-ride---frequently-asked-questions?nodeId=7f86cc51-2c3e-4888-8dc1-0ac2b6337b92) if enabled through the driver’s device, or through [livestreaming](https://help.uber.com/riders/article/live-video-for-guardians---frequently-asked-questions?nodeId=5d85b8cd-27df-4aca-832e-dbc7dacf4e76) of a teen trip. Only Parents can watch a livestream of their Teen’s trip.
+
+#### 2. How does Uber use Teens’ data?
+
+Uber uses Teens’ data to enable them to request and receive trips or deliveries through Uber for teens.
+This includes using their data to create or update their account, help their driver pick them up or get them to their destination, track their rides or deliveries, provide them with trip or delivery updates, and [calculate prices](https://www.uber.com/us/en/marketplace/pricing/).
+
+We may also use Teens’ data for purposes such as:
+
+- **Safety, security, and fraud**: For example, we may use location data to verify that a Teen’s trip ends at their requested drop-off, and alert their Parent(s) or the police if it does not; use account, location, and other information to prevent and detect fraud; use location, account, and order information to provide live support from safety experts during trips or deliveries; or use Teens’ data (and those of other Uber users they interact with) to enforce Uber’s terms and conditions and [Community Guidelines](https://www.uber.com/us/en/safety/uber-community-guidelines/), such as date of birth or age signals to ensure they are eligible for Uber for teens.
+
+- **Customer support**: We collect and use Teens’ data to help resolve issues they encounter when using Uber for teens, or when they otherwise contact Uber’s customer support team.
+
+- **Research and development**: This includes using data to better understand how Teens and others use Uber, and how Uber could be improved, and to develop or improve our services and features.
+
+- **Enabling communications between Teens and their driver or delivery person**: This allows Teens to contact their driver or delivery person, for example, regarding pick-up location or items left in cars.
+
+- **Marketing**: We use data to send messages to inform Teens about Uber products and services that we think they might enjoy.
+
+- **Legal proceedings and requirements**: We use data for purposes of meeting our legal requirements, including to investigate claims or disputes relating to use of Uber’s services, in the event of legal proceedings, or if requested by law enforcement.
+
+#### 6. Does Uber provide settings for controlling how Teens’ data is used?
+
+Uber’s [Privacy Center](https://privacy.uber.com/privacy/center) and settings allow Teens to control how Uber uses their data.
+These settings include:
+
+a.
+Location data collection
+
+The settings on a Teen’s phone allow them to choose whether Uber may collect their precise location data.
+They can access those settings via the Device Location menu in the [Privacy Center](https://privacy.uber.com/privacy/center) in the Uber apps.
+
+b.
+Share live location
+
+This setting allows Teens to choose whether Uber may share their precise location with their driver or delivery persons.
+Teens can access this setting via the Live Location menu in the [Privacy Center](https://privacy.uber.com/privacy/center) in the Uber apps.
+
+c.
+Emergency data sharing
+
+This setting allows Teens to choose whether Uber may share their data (including name, phone number, and location) with police, fire, and ambulance services in the event of an emergency.
+Teens can access this setting via the Live Location menu in the [Privacy Center](https://privacy.uber.com/privacy/center).
+
+d.
+Personalized marketing
+
+This setting allows Teens to choose whether Uber may use their data to send messages we think they may enjoy.
+Teens can access this setting via the Personalized Offers, Promos, and Marketing Content menu in the [Privacy Center](https://privacy.uber.com/privacy/center).
+
+e.
+Notifications: discounts and news
+
+This setting allows Teens to choose whether Uber can send emails and push notifications about discounts and news from Uber.
+Teens can access this setting [here](https://accounts.uber.com/communication?show_header=true&_csid=C9LMaQt4U6ocad5IuW_D7g&state=NClDysB7UC0_YSzCwa9m6vemiP84MwLaEtnQyTA5hCc%3D&effect=).
+
+f.
+Third-party app access
+
+This setting allows Teens to review third-party applications permitted to access their Uber account, and to disable any access no longer wanted.
+Teens can access that setting [here](https://privacy.uber.com/thirdpartyapps?show_header=true).
+
+#### 7. What are Teens’ rights regarding their data?
+
+Teens can submit requests to exercise the following rights regarding their data [here](https://help.uber.com/riders/article/submit-a-privacy-inquiry?nodeId=489292a2-27ce-42f5-9a47-d4dd017559fd), through Uber’s [Privacy Center](https://privacy.uber.com/privacy/center), which is accessible via Account > Settings > Privacy in the Uber apps, and/or at the links below.
+
+Depending on where Teens live, they may also have the right to submit complaints to the government agency in their country that is responsible for enforcing data protection laws, including the European Union’s General Data Protection Regulation (“GDPR”).
+
+If a complaint relates to Uber’s processing of data in the United States, Teens or Parents may also raise those complaints with Uber or the United States Federal Trade Commission, or in some cases via a legal process called “arbitration”. For more information, please see Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?name=privacy-notice&country=united-states&lang=en#kix.csskxuvgtt7i).
+
+a.
+Rights of data access and data portability
+
+These rights let Teens request that Uber state what data it has about them, and provide them with a copy of their data.
+
+Teens can access most of their account information in the Uber apps, or use our [Explore Your Data](https://myprivacy.uber.com/exploreyourdata) feature to see a summary of frequently requested data, such as the number of trips or orders and number of days since becoming an Uber user.
+
+Teens can also use our [Download My Data](https://myprivacy.uber.com/exploreyourdata/download) tool to obtain a copy (in a portable format) of data including account, usage, communications, and device data.
+
+b.
+Right of objection and right of restriction
+
+This right lets Teens request that we stop using all or some of their data, or limit our use of their data.
+If an objection is raised, Uber may continue to use data if necessary to provide our services, or if required or permitted by law.
+
+c.
+Right of correction.
+
+This right lets Teens request that Uber correct any incorrect data it has about them.
+
+d.
+Right to be forgotten.
+
+This right lets Teens request that Uber delete their account and the data we have collected about them.
+Teens or Parent(s) can submit that request [here](https://help.uber.com/h/24010fe7-7a67-4ee5-9938-c734000b144a) or through the methods above.
+
+#### 8. Who is the data controller of Teens’ data?
+
+A “data controller” is the company or companies responsible for deciding how data is collected, used and protected.
+Uber Technologies Inc. (based in the U.S.) and Uber B.V.
+(based in the Netherlands) are the data controllers for Teens’ data when they use Uber for teens in the European Union, United Kingdom, or Switzerland.
+Uber Saudi Limited acts as the local representative of the data controller, Uber Technologies Inc., when Teens use Uber for teens in the Kingdom of Saudi Arabia.
+
+Uber Technologies Inc. is the data controller if Teens use Uber for teens anywhere else.
+
+#### 9. How may I contact Uber’s Data Protection Officer?
+
+Uber’s Data Protection Officer ("DPO") helps Uber to understand and comply with data protection laws in the European Union and elsewhere when collecting and using data.
+Teens or Parent(s) can contact Uber’s DPO with any questions [here](https://uber.com/us/en/privacy-dpo/), or by mail to Uber B.V.
+(Burgerweeshuispad 301, 1076 HR Amsterdam, The Netherlands), or Uber Saudi Limited, Building No. 6247, Al Olaya St., Al Muruj Dist., Riyadh 12281 - 2783, Kingdom of Saudi Arabia (Short Address: RHGA6247).
+
+#### 10. Where will Teens’ data be processed?
+
+Uber operates, and processes user data, globally.
+This means that Teens’ data may be processed in countries, including the United States, whose data protection laws may be different from those where the Teens live.
+When we process data outside of where Teens live, we provide appropriate safeguards to protect that data as required by data protection laws, including the GDPR.
+
+For more information on those safeguards, please see Uber’s [Privacy Notice](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/).
+
+#### 11. How long will Uber keep Teens’ data?
+
+Uber keeps Teens’ data for as long as necessary to provide our services, and for the other purposes described in this notice.
+Once no longer necessary for these purposes, we delete the data.
+For more information on data retention, please refer to Uber’s [Privacy Notice](https://www.uber.com/global/en/privacy-notice-riders-order-recipients/?uclick_id=6be0f546-8bd6-4a01-977c-8329d365435d#data-retention-deletion).
+
+Account deletion can be requested [here](https://help.uber.com/h/24010fe7-7a67-4ee5-9938-c734000b144a) or through the [Privacy Center](https://privacy.uber.com/privacy/center). If account deletion is requested, we will delete Teens’ data, unless we have to keep the data to comply with legal obligations or for other legitimate reasons such as safety, security, and fraud.
+
+## Country-Specific Guidance - Uber for teens
+
+FOR USERS IN ARGENTINA
+
+A Teen or their Parent may submit complaints to the Agency of Access to Public Information if they believe Uber is violating the Teen’s rights under the data protection law.
+
+FOR USERS IN AUSTRALIA
+
+Teens or their Parents may contact Uber [here](https://help.uber.com/riders/article/submit-a-privacy-inquiry?nodeId=489292a2-27ce-42f5-9a47-d4dd017559fd) regarding our compliance with the Australian Privacy Principles.
+Such contacts will be addressed by Uber’s customer service and/or relevant privacy teams within a reasonable timeframe.
+They may also contact the Office of the Australian Information Commissioner [here](https://www.oaic.gov.au/about-the-OAIC/contact-us) with concerns regarding such compliance.
+
+FOR USERS IN BRAZIL
+
+Please click [here](https://uber.app.box.com/s/6okpz90xyd2ybtwbeotrcvdks1r6eii8?uclick_id=37357fa7-4137-4b58-adf3-a261caaf8616) for information regarding Uber’s privacy practices as relates to Brazil’s General Data Protection Law (“Lei Geral de Proteção de Dados - LGPD”).
+
+Please also see the section below titled “FOR USERS IN THE EUROPEAN UNION, UNITED KINGDOM, SWITZERLAND, AND BRAZIL”.
+
+FOR USERS IN COLOMBIA, HONDURAS AND JAMAICA
+
+“Drivers” as used in this notice are known as “lessors.”
+
+FOR USERS IN MEXICO
+
+Please click [here](https://uber.box.com/shared/static/y2uee60vfpymw3h2ploy0ghfpbn3x1hc.pdf?uclick_id=37357fa7-4137-4b58-adf3-a261caaf8616) for information regarding Uber’s privacy practices as relates to Mexico’s Personal Data Protection Law (Ley Federal de Protección de Datos Personales en Posesión de los Particulares).
+
+FOR USERS IN SOUTH KOREA
+
+This notice does not apply to users of Uber for teens in South Korea.
+Please click [here](https://www.uber.com/global/ko/privacy/uber-for-teens-privacy-notice-korea/) to view the Uber for Teens Privacy Notice applicable in Korea.
+
+FOR USERS IN THE KINGDOM OF SAUDI ARABIA
+
+The Saudi Personal Data Protection Law applies to our processing of personal data within the Kingdom of Saudi Arabia.
+In accordance with the PDPL, if Teens or their Parents believe their data has been handled in violation of the PDPL, they have the right to lodge a complaint with the [Saudi Data & Artificial Intelligence Authority (“SDAIA”)](https://sdaia.gov.sa/). As required under the data protection laws where Teens live, Uber relies on the consent of Parent(s) as its legal basis for collecting and using Teens’ data.
+
+FOR USERS IN THE EUROPEAN UNION, UNITED KINGDOM, SWITZERLAND, BRAZIL, MIDDLE EAST, APAC, AND AFRICA
+
+Data protection laws in these regions only allow Uber to use Teens’ data when certain circumstances apply.
+This is called having a “legal basis” for using data.
+
+In some instances we will only use Teens’ data after asking them or their Parent(s) for consent.
+Whether we ask Teens or their Parent(s) for consent depends on where they live and their age.
+Consent is not always needed to use data, and Uber may rely on another legal basis when using data for the purposes described in this notice.
+These other legal bases are listed in the chart below.
+
+The chart below states the legal basis that Uber has when using Teens’ data for the purposes described above.
+
+| Legal Basis | Description | Purpose for use of data |
+| --- | --- | --- |
+| Contract | When a Teen sets up an Uber for teens account and/or requests a ride or delivery from Uber, an agreement or “contract” is entered into to provide those services. This legal basis applies when we must use a Teen’s data in order to provide the services requested and meet our responsibilities under that contract. | Creating or updating an account Helping a driver pick up a Teen or get them to their destination Tracking rides or deliveries Providing trip or delivery updates Calculating prices Customer support Enabling communications between a Teen and their driver or delivery person |
+| Legitimate interests | This legal basis applies when Uber needs to use data for purposes that benefit Uber or others (including other Uber users) provided those benefits are not outweighed by risks to a Teen’s privacy. | Safety, security, and fraud Customer support Research and development Marketing |
+| Legal obligation | This legal basis applies when we are required to use a Teen’s data to comply with the law. | Legal proceedings and requirements |
+
+## Updates to this Privacy Notice
+
+We may occasionally update this notice.
+If we make major changes, we’ll let Teens and Parents of Children and Teens know ahead of time through the Uber apps or by email.
 
 == doc: public-health-guidelines ==
 title: Return to Legal Hub
@@ -13624,9 +14129,142 @@ title: Uber Eats Virtual Restaurant Addendum
 
 
 == doc: uber-for-business-addendum-central ==
-title: Uber For Business Addendum Central
+title: Uber Central Product Addendum to the Uber for Business General Terms and Conditions – United States of America
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 11/12/2024
+
+## Uber Central Product Addendum to the Uber for Business General Terms and Conditions – United States of America
+
+This Uber Central Product Addendum (the “**Product Addendum**”) to the Uber for Business General Terms and Conditions (the “**General Terms**”) is entered into by and between the company identified within this sign-up page (“**Company**”) and Uber Technologies, Inc., a Delaware corporation (“**Uber**”). This Product Addendum sets forth the terms and conditions upon which Company may use the Dashboard or a Third-Party Service (each, a "**Service Access Option**") to access Uber Central (defined below). The terms in this Agreement control to the extent applicable to the Service Access Option elected by the Company.
+Undefined, capitalized terms used herein shall have the meaning ascribed to them in the General Terms.
+In the event of any conflict between the terms of the General Terms and this Product Addendum, the terms of this Product Addendum shall govern.
+Company’s use of Uber Central is subject to this Product Addendum, as may be modified or updated by Uber as set forth in the General Terms.
+
+### **1. DEFINITIONS.**
+
+The following terms, as may be used only in this Product Addendum, shall have the meanings set forth below:
+
+**1.1.** “**Active User**” means an individual with an active personal Uber user account for the Uber Service, the creation of which requires (i) registering with Uber, (ii) and accepting the End User Terms.
+
+**1.2.** “**Central User**” means an Active User or Guest User.
+
+**1.3.** “**Company Personal Data**” means information provided by Company to Uber in connection with this Agreement relating to an identified individual, excluding any such information provided to Uber or any of its Affiliates by an Active User.
+
+**1.4.** “**Designated Recipient**”means an individual authorized by a Central User to provide information to Uber and receive notifications from Uber, including but not limited to through SMS messages, regarding such Central User’s trip.
+
+**1.5.** “**Guest User**” means an individual who is not an Active User.
+
+**1.6.** “**Uber Central**” means the Uber for Business product that, in connection with Uber’s technology systems, enables Company to request rides, or deliveries through Uber Connect when available, on behalf of Company’s customers, clients, or other authorized individuals using the Uber Central product.
+
+**1.7.**“**Uber Connect**”means the Uber product, that in connection with Uber’s technology systems, enables Company to request delivery services from third party providers of such services (**“Service Providers”**) through the Uber Central dashboard.
+
+### **2. PROVISION OF SERVICES TO COMPANY.**
+
+**2.1. Access to Services.**Upon execution of this Product Addendum, Uber will use commercially reasonable efforts to enable Company to access Uber Central via the Dashboard. In addition to the Dashboard features described in the General Terms, the Dashboard will enable Company to (a) request rides on behalf of Central Users, (b) when permitted at Uber’s sole discretion, request deliveries in geographic locations within the United States of America where Uber Connect is available (**“Territory”**), and (c) view a monthly statement setting forth trips requested on behalf of Central Users. Company expressly acknowledges and agrees that any and all transportation and delivery services provided to Central Users are provided neither by Uber nor by Company, but by independent third-party providers. Company acknowledges that any Administrator utilizing Monthly Billing will incur User Charges to the account of Company, and not to the applicable Central User's personal account or credit card.
+
+**2.2 Active Users; Guest Users; Designated Recipients.** (a) Prior to requesting the Uber Service on behalf of any Central User, Company shall obtain from the Central User and submit to Uber the following information with respect to such Central User: (i) first and last name, (ii) active telephone number, (iii) pick-up and drop-off location; and (iv) pick-up time and other optional trip related data (e.g. billing code, trip purpose, and message to driver-partner) (collectively, “**Central User Data**”), in order to permit Uber to confirm whether such Central User is an Active User or is a Guest User. Company shall ensure that all data provided to Uber is accurate and complete, and Uber shall not be liable to Company, any Central User or any other party with respect to inaccurate or incomplete data supplied by Company. (b) Company shall be solely responsible for contacting, or facilitating contact with, any Guest User for whom Company requests the Uber Services. Uber shall have no responsibility for contacting or providing messaging of any sort pursuant to this Product Addendum to any individual who is not an Active User. (c) Company acknowledges that any Central User may be suspended or banned from use of the Uber Service due to future or past violations of the User Terms or Uber’s Community Guidelines ("**Violations**"), and that Uber shall have no obligation or liability related to a Central User that is unable to utilize the Uber Services. (d) Company may provide to Uber the name and phone number of Designated Recipient(s) in order for Uber (at Uber’s sole discretion) to provide notifications and detailed trip information, including real-time trip status, regarding a Central User’s trip or a delivery to such Designated Recipient, including via SMS. Uber shall not be liable to Company, any Central User, any Designated Recipient, or any other party with respect to inaccurate or incomplete information supplied by Company related to any Designated Recipient.
+
+**2.3. Restrictions.**Company agrees to, and to cause all Central Users to, use the Uber Service and Uber App solely as set forth in this Product Addendum, the General Terms, and the End User Terms; provided, however, that in the event of a conflict between this Product Addendum, the General Terms and the End User Terms with respect to Company or any authorized Central User or an Administrator employing Uber Central with the Uber Service, the terms of this Product Addendum shall control, followed by the General Terms, then the End User Terms. Uber reserves the right to suspend Company’s use or any Administrator’s use of Uber Central and the Corporate Account for violations of this Product Addendum, the General Terms or the End User Terms. Company shall not impose any additional fees or charges on a Central User or to any other third party related to use of the Uber Central or the Uber Service.
+
+**2.4.** To the extent that Company accesses Uber Central through a Third-Party Service that is integrated with the Uber Service through an Uber API or otherwise, Company’s access to Uber Central will be suspended without notice in the event that Uber suspends the Third-Party Service’s access to Uber Central or the applicable Uber API.
+
+### **3. UBER CONNECT TERMS.**
+
+**3.1. Uber Connect Acknowledgments.**
+
+**3.1.1.**Company acknowledges that the availability of and Company’s access to Uber Connect is at Uber’s sole discretion and Uber may cease offering Uber Connect to Company at any time and for any reason.
+
+**3.1.2.**COMPANY ACKNOWLEDGES THAT COMPANY’S ABILITY TO OBTAIN DELIVERY SERVICES THROUGH THE USE OF UBER CONNECT DOES NOT ESTABLISH UBER AS A PROVIDER OF TRANSPORTATION, LOGISTICS OR DELIVERY SERVICES OR AS A TRANSPORTATION CARRIER AND THAT ALL SUCH TRANSPORTATION OR LOGISTICS OR DELIVERY SERVICES ARE PROVIDED BY INDEPENDENT THIRD PARTY CONTRACTORS WHO ARE NOT EMPLOYED BY UBER OR ANY OF ITS AFFILIATES.
+
+**3.1.3.** Company acknowledges that Uber will have no liability to Company for any loss, damage, non-delivery, or delay in the delivery of items requested by Company for delivery, or any unexpected issues or changes made by Uber to Uber Connect in its discretion that could arise during Company’s use of Uber Connect. Uber does not take title to any items that are requested for delivery through Uber Connect. Company agrees that no bailment is created by Company’s use of Uber Connect, and Uber is not a bailee of goods.
+
+**3.2. Central Users and Uber Connect.**Prior to requesting a delivery through Uber Connect, Company shall collect and submit to Uber information about the primary third party sender(s) and/or recipient(s) of the items, including first and last name and active telephone number, in accordance with Section 2, and such individual(s) will be considered Central User(s).
+
+**3.3. Prohibited Items.** Company shall not access Uber Connect to request delivery of any of the following prohibited items (**“Prohibited Items”**): (i) people; (ii) illegal items; (iii) firearms, weapons, ammunition, and their parts; (iv) alcohol; (v) highly perishable food or beverages (e.g., raw meat or dairy products); (vi) pharmaceutical products, over-the-counter medications, vitamins, or supplements; (vii) recreational drugs, drug paraphernalia, or tobacco products; (viii) money, gift cards, lottery tickets, or transferable securities; (ix) dangerous or hazardous items, including explosives, items that are poisonous or flammable (e.g., paints or adhesives containing a flammable liquid), substances and material identified in the Hazardous Materials Table in 49 CFR section 172.101, or material determined to be hazardous under 49 U.S.C. section 5103 et. seq. and transported in a quantity requiring placarding according to regulations prescribed under 49 CFR, Subtitle B, Chapter I, Subchapter C, hazardous waste (e.g., hypodermic needles), or medical waste; (x) stolen goods; (xi) fragile items; (xii) sexual aids or obscene or pornographic material; (xiii) livestock, regulated species (e.g., noxious weeds, prohibited seeds), or animal parts, bloods, or fluids; or (xiv) any items for which Company does not have permission to send.
+
+**3.4. Delivery Restrictions and Obligations.**
+
+**3.4.1.**The items requested for delivery by vehicle, together, per trip, (i) may not be greater than 30 pounds, and (ii) must fit comfortably in the trunk of a mid-size motor vehicle.
+
+**3.4.2.** The items requested for delivery by bike or scooter, to the extent available, together, per trip, (i) may not be greater than 15 pounds, and (ii) must fit comfortably in a backpack**.**
+
+**3.4.3.** Company must ensure that the items are prepared and packaged for safe delivery. Company acknowledges that Service Providers shall not be responsible for packaging items.
+
+**3.4.4.**Company must ensure that items are readily available for pickup upon arrival of a Service Provider at the requested pickup location.
+
+**3.4.5.** Company acknowledges that Service Providers are not responsible for leaving their vehicles or loading or unloading items from their vehicles.
+
+**3.4.6.** Company agrees to instruct the applicable personnel or Central Users at the pickup and dropoff locations to meet the Service Provider at their vehicle and load or unload the items from the vehicle. Company agrees that it is responsible for communicating with applicable personnel or Central Users at the pickup and dropoff locations to inform them of the Service Provider’s arrival in order to facilitate timely pickups and dropoffs.
+
+**3.4.7.** Company understands that Service Providers will not purchase items requested for delivery.
+
+**3.4.8.** As between Uber and Company, Company will be responsible for all support to third party senders and recipients, including resolving any disputes or concerns from Central Users or Designated Recipients related to deliveries requested via use of Uber Connect.
+
+**3.4.9.**Company agrees that it will limit pickup and dropoff locations for deliveries to within the Territory.
+
+**3.4.10.**If Company uses Uber Connect to arrange delivery services and send food or beverages not otherwise prohibited by this Product Addendum, Company assumes full responsibility for such items after delivery, including any damage due to temperature sensitivity and/or tampering. Company further assumes full responsibility for chilling any perishables immediately upon delivery to help maintain the safety and quality of such items. To the extent required by applicable law, and only for the purpose of the expedited provision of items, food and beverage items are sold or delivered to third parties under Company’s retail and food delivery license privileges.
+
+**3.5. Refusal or Rejection of Deliveries.**
+
+**3.5.1.**At a Service Provider’s sole discretion, a Service Provider may refuse to pick up or deliver the items, or cancel the delivery after acceptance for any reason; provided at all times, Service Providers must comply with Uber’s Community Guidelines.
+
+**3.5.2.**Company understands that if a Service Provider refuses to accept an item due to size or weight, or such item is a Prohibited Item, or because the Service Provider is asked to purchase such item, Company may be responsible for: (1) a cancellation fee; and (2) any Return Fees. Cancellation fees will be considered User Charges.
+
+**3.6. Delivery, Redelivery, and Undeliverable Packages.**
+
+**3.6.1.**If the Service Provider is not able to complete the delivery because, for example, the recipient is not at the delivery location to accept the delivery or the delivery otherwise cannot be completed according to Company’s dropoff instructions, the Service Provider may attempt to arrange for the return of the items to Company. Company acknowledges and agrees that Company may be charged for any costs associated with a delivery failure or a return delivery (**“Return Fees”**). Return Fees will be considered User Charges.
+
+**3.6.2.** If the Service Provider is not able to return the items, Company acknowledges and agrees that the items may be left at the original pickup location, an Uber Greenlight Hub (if available in the particular market), with local law enforcement or, provided Company sends the Service Provider written instruction via the Uber Service, at the delivery location. To the extent feasible and if requested by Company, Uber will also attempt to facilitate an exchange of the undelivered items between Company and the Service Provider. Company acknowledges and agrees that Company may be charged additional fees in connection with the return, redelivery or disposal of the items, which will also be considered Return Fees.
+
+### **4. FEES AND PAYMENTS.**
+
+**4.1. Service Fees and User Charges.** (a) Company will pay a monthly fee for the use of Uber Central (a “**Service Fee**”), the amount set forth during the account creation or as otherwise assessed by Uber after providing at least thirty (30) days’ prior written notice of such fee to Company. (b) Company shall pay all User Charges Uber assesses to Company for its use of Uber Central. Such User Charges shall be paid for through the payment card associated with the Corporate Account (“**Company Card**”) either in the ordinary course of use of the Uber Service, or based on User Charges that have accrued during a certain period (e.g., daily, weekly, or another period shorter than a month) (“**Batched Billing**”), unless Company participates in Monthly Billing, in which case Company shall pay such User Charges in accordance with Section 5 of the General Terms.
+
+**4.2. Billing Options.**(a) Pursuant to Section 5 of the General Terms, Uber may, in its sole discretion, elect to qualify Company to participate in Monthly Billing. (b) If Company does not participate in Monthly Billing: (i) User Charges incurred in connection with this Product Addendum shall be paid through the Company Card as stated above in Section 4.1, and (ii) Uber shall charge Company for Service Fees incurred during each calendar month of the Term in which Monthly Billing was not utilized (each a “**Service Fee Invoice**”). All fees under each Service Fee Invoice shall be paid in full by Company within thirty (30) days of receipt of such Service Fee Invoice.
+
+**4.3. Nonpayment.**Uber reserves the right to immediately charge the Company Card in the event that any Monthly Statement has not been paid as of the applicable due date. Uber reserves the right to immediately suspend Company's Corporate Account and suspend any or all Monthly Billing in the event of any unpaid fees by Company due to past due Monthly Statements (as applicable), an invalid credit Company Card on the Corporate Account, or a rejected Company Card transaction. Uber further reserves the right to pursue any and all remedies available to it under applicable law, including reporting Company to applicable credit reporting agencies, in the event of any unpaid fees hereunder. Reestablishing the Corporate Account after full payment of late fees shall be at Uber's sole discretion. All late payments shall accrue simple interest on the sum due from the date such payment was originally due until the date of actual payment, at 3% per month or the maximum allowed by applicable law.
+
+### **5. PRIVACY AND DATA SECURITY.**
+
+**5.1. Roles of parties.**Each party is an independent controller of the Company Personal Data. Company will provide Company Personal Data to Uber, for the provision of the services as described in Section 2 of this Product Addendum.
+
+**5.2. Lawfulness.**Company agrees to inform, and have an applicable legal basis to process personal data, and, where necessary, obtain consent from each Central User: (i) to provide Central User Data to Uber, (ii) for Uber to provide Company and any Designated Recipients, and the Third-Party Service for services requested through the Third-Party Service, with detailed information on, and real-time trip status of, the rides or deliveries charged to Company's Corporate Account, (iii) to receive SMS messages, emails, or automated calls from Uber, and for Uber to otherwise contact each Central User for the purpose of providing the Uber Service or to provide any communications pursuant to the General Terms and this Product Addendum.
+
+**5.3. Restrictions.**Uber shall process the Company Personal Data solely for the purposes described in this Product Addendum and in the General Terms.
+
+**5.4. Damages.** Damages arising from Company’s breach of this “Privacy and Data Security” section shall not be subject to the limits of liability set forth in the General Terms.
+
+### **6. EFFECT OF TERMINATION.**
+
+All outstanding payment obligations and Sections 1, 4, 6, 7 and 8 of this Product Addendum shall survive the termination of this Agreement.
+
+### **7. WARRANTY.**
+
+**7.1.**In addition to the warranties set forth in the General Terms, Company represents and warrants that Company has obtained rights, permission and legally adequate consent from Central Users (a) to share such Central User’s personal data with Uber, (b) to receive SMS messages or automated calls from Uber in connection with Uber Central and the Uber Service or to provide any communications pursuant to this Product Addendum, and (c) for Uber to provide (i) Company, (ii) any Designated Recipients, and (iii) when Company uses a Third-Party Service, the Third-Party Service for services requested through the Third-Party Service, with detailed trip information, including real-time trip status, for the rides or deliveries requested by Company. In addition to the warranties set forth in the General Terms, Company represents and warrants that Company has obtained the rights, permission and legally adequate consent from Designated Recipients (i) to share such Designated Recipient’s personal data with Uber and (ii) to receive SMS messages from Uber in connection with Uber Central and the Uber Service or to provide any communications pursuant to this Product Addendum. Company acknowledges that it may elect to request the Uber Service on behalf of Guest Users. Any such election is at Company's sole discretion, and, in addition to Company’s indemnity obligations under the General Terms, Company therefore will indemnify, defend and hold harmless Uber, its affiliates and their directors, officers, employees and agents against all claims, damages, losses and expenses (including reasonable attorney's fees) with respect to any third party claim arising out of or related to the use of the Uber Service by any Guest User.
+
+**7.2.**Moreover, for the avoidance of doubt, to the extent that items requested for delivery include food or beverages, Company’s representation and warranty in the General Terms—that it is in compliance and shall remain in compliance during the Term, with all applicable local, city, state, federal, national, and international laws, rules and regulations—includes without limitation all laws, rules and regulations governing health and safety, such as time or temperature controls required for food safety. To the extent that items requested for delivery include food or beverages, Company additionally represents and warrants that: (1) all information about the items made available by Company relating to calorie count, ingredients, nutritional information, or allergen information, will at all times remain accurate and comply with applicable laws, rules, and regulations; (2) Company will package food and beverage items separately from potentially harmful products; and (3) if a third party has requested that Company include certain items, Company will not replace unavailable items with different items without the written consent of the third party.
+
+**7.3.**Company further represents and warrants that it will limit pickup and dropoff locations for deliveries to within the Territory.
+
+**7.4.** Company further represents and warrants that it will not request a trip through Uber Central for a rider who is under the age of 18, unless they are accompanied by an adult rider: (i) who is at least 18 years of age and (ii) for whom Company provides Central User Data to Uber in accordance with Section 2.2.
+
+**7.5.**For the avoidance of doubt, damages arising from Company’s breach of this “Warranty” section shall not be subject to the limits of liability set forth in the General Terms.
+
+### **8. INDEMNIFICATION.**
+
+**8.1.**In addition to Company’s indemnity obligations set forth above and in the General Terms, Company will also indemnify, defend and hold harmless Uber, its Affiliates and their directors, officers, employees and agents against all claims, damages, losses and expenses (including reasonable attorney's fees) with respect to any third party claim arising out of or related to: (a) the use of Uber Connect by any Central User or Designated Recipient; (b) any personal injury or damage to property arising from the items requested by Company for delivery; or (c) Company’s inclusion of a Prohibited Item.
+
+**8.2.**Uber shall provide prompt notice to Company of any potential claim subject to indemnification hereunder. Company will assume the defense of the claim through counsel designated by it and reasonably acceptable to Uber. Company will not settle or compromise any claim, or consent to the entry of any judgment, without written consent of Uber, which will not be unreasonably withheld. Uber will reasonably cooperate with Company in the defense of a claim, at Company’s expense.
+
+## Return to Legal Hub
 
 == doc: uber-for-business-addendum-eats ==
 title: Uber Eats for Business Product Addendum to the Uber for Business General Terms and Conditions - United States of America
@@ -15262,9 +15900,31 @@ Notwithstanding Section 15, any arbitration conducted pursuant to the terms of t
 ## Return to Legal Hub
 
 == doc: uber-freight-instant-cashouts-terms ==
-title: Uber Freight Instant Cashouts Terms
+title: **Uber Freight Instant Cashouts Terms and Conditions**
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 8/13/2025
+
+# **Uber Freight Instant Cashouts Terms and Conditions**
+
+Uber Freight Instant Cashouts provides motor carriers (“Carriers”) contracted with Uber Freight LLC or its broker affiliates (“Uber Freight”) with the ability to choose to receive compensation for completed Selected Shipments (defined below) instantly in exchange for agreeing to a discount to the contractually agreed compensation amount (the “Instant Cashout Program”).
+
+By choosing to participate in the Instant Cashout Program, Carrier agrees to the following Instant Cashout Program terms and conditions:
+
+1. Election to Participate in Instant Cashouts. Carrier may indicate in the Uber Freight carrier app, web portal or similar electronic platform where such election is available (the “UF Platform”) if it wishes to select certain completed shipments (the “Selected Shipments”) to participate in the Instant Cashout Program.
+
+2. Discounted Amounts. With respect to Selected Shipments, Uber Freight agrees to pay to Carrier the carrier rate amount confirmed by Uber Freight, less a discount (the “Discounted Amount”) as indicated in the UF Platform. The discount amount is subject to change in Uber Freight’s discretion, and will be displayed in the UF Platform when the Carrier selects the Selected Shipments that will participate in the Instant Cashout Program.
+
+3. Instant Cashouts. Uber Freight will release payment of the Discounted Amount to Carrier immediately following Carrier’s confirmation of the Selected Loads it desires to participate in the Instant Cashout Program. Payment will be issued to the Carrier into the debit card or bank account indicated by the Carrier in the UF Platform.
+
+## Return to Legal Hub
 
 == doc: uber-freight-international-trading-terms ==
 title: UBER FREIGHT INTERNATIONAL INC. (UFI)
