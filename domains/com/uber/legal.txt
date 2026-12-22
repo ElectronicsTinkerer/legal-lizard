@@ -3353,7 +3353,7 @@ We’re committed to keeping that trust.
 That starts with helping you understand our privacy practices.
 
 This notice describes the personal data (“data”) we collect, how it’s used and shared, and your choices regarding this data.
-We recommend that you read this along with our [privacy overview](https://www.uber.com/global/en/privacy/overview/), which highlights key points about our privacy practices.
+We recommend that you read this along with our [privacy overview](https://www.uber.com/us/en/privacy/overview/), which highlights key points about our privacy practices.
 
 To learn about how Uber’s pricing works, see Uber’s pricing process [here](https://www.uber.com/us/en/marketplace/pricing/).
 
@@ -3514,7 +3514,7 @@ Please contact us [here](https://help.uber.com/riders/article/submit-a-privacy-i
 
 3. **From other sources**
 
-**Please go [here](https://www.uber.com/global/en/privacy/overview/) for a summary of the data we collect and how we use it.**
+**Please go [here](https://www.uber.com/us/en/privacy/overview/) for a summary of the data we collect and how we use it.**
 
 Uber collects the following data:
 
@@ -7274,64 +7274,9 @@ title: Tos Gift Cards
 
 
 == doc: tos-kid-account ==
-title: **Kid Account Terms of Use (Parent or Guardian)**
+title: Tos Kid Account
 --
-United States
 
-Select language:
-
-English
-
-Last modified: 10/13/2026
-
-These terms apply to the use of the Services by your child (10-12 years old), or by you in connection with your child.
-Terminology in these Kid Account Terms of Use that is not otherwise defined has the meanings in the[General Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=canada&lang=en).
-
-# **Kid Account Terms of Use (Parent or Guardian)**
-
-By creating an Uber account for your child (“Kid Account”), you attest that you have legal authority to act on your child’s behalf, and have conferred with any other parent or legal guardian of the child, if and where required.
-You attest that your child (referred to below as your “Kid”) is between the ages of 10 and 12. You acknowledge that Uber may, but is not obligated to, take reasonable steps to verify your Kid’s age and eligibility to use a Kid Account and your legal authority to act on behalf of your Kid.
-You acknowledge and understand Uber has no duty or obligation to confer with, or seek consent from, any other parent/guardian.
-You consent to Uber’s use of your Kid’s personal information with Uber, if and where required.
-If you have provided a phone number for your Kid in connection with their Kid Account, you agree that Uber may contact your Kid regarding their trip(s), such as sending trip notifications and updates, and facilitating the use or functionality of any safety features.
-If you choose not to provide a phone number for your Kid, you understand that the previously-listed functionalities will not be available.
-You also understand that should you wish for your Kid to no longer have a Kid Account, you are responsible for deleting or otherwise removing their account from your Uber Family profile.
-
-IMPORTANT: PLEASE BE ADVISED THAT THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use)APPLIES TO THIS AGREEMENT AND CONTAINS PROVISIONS THAT GOVERN HOW CLAIMS BETWEEN YOU AND YOUR KID, AND UBER, CAN BE BROUGHT, INCLUDING AN ARBITRATION AGREEMENT AND/OR REQUIREMENT.
-PLEASE REVIEW THE ARBITRATION AGREEMENT CAREFULLY, AS IT REQUIRES YOU AND YOUR KID TO RESOLVE ALL DISPUTES WITH UBER ON AN INDIVIDUAL BASIS AND, WITH LIMITED EXCEPTIONS, THROUGH FINAL AND BINDING ARBITRATION.
-BY ENTERING INTO THIS AGREEMENT, YOU EXPRESSLY ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTAND ALL OF THE TERMS OF THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use)AND HAVE TAKEN TIME TO CONSIDER THE CONSEQUENCES OF THIS IMPORTANT DECISION FOR YOU AND YOUR KID.
-
-If you have provided a phone number for your Kid in connection with their Kid Account, you consent to Uber communicating directly with your Kid by phone call or messaging (e.g. text), including by automated means, in connection with their Kid Account.
-By providing a phone number for a third party in connection with your use of the Kids Account, you agree that the third party can receive communications at that number from Uber.
-
-Message and data rates may apply.
-You further understand and agree that there is no expectation of privacy as between you and your Kid with regard to information either of you provide to Uber.
-
-You agree that only you, adults who you designate to support pickup or dropoff, your Kid, and other minors aged 10-17 (with parental consent) may accompany your Kid on a trip using the Kid Account.
-You are fully responsible for ensuring that the Kid Account is only used for authorized purposes.
-You acknowledge that transportation involves inherent risks and that you are solely responsible for deciding whether it is appropriate for your Kid to travel unaccompanied or with adult guests, and for instructing your Kid on the safe use of Services.
-
-Your local jurisdiction may have laws and regulations governing when, where, or how your Kid may use the Uber App and Services.
-You understand you are responsible for knowing and obeying all laws or regulations that could impact your Kid’s use of their account and the Uber App.
-Your local jurisdiction may also have laws and regulations governing how Uber must respond in the event of an incident involving your Kid or their authorized adult guests, and you understand that Uber may be required to take certain actions, including mandatory reporting to designated authorities.
-
-Where allowed by local, provincial, state, and/or federal law and enabled in the Uber App, Uber may facilitate the use of certain safety features in connection with the Kid Account, which may include, livestreaming, audio and/or video recording on your Kid’s trips.
-By using the Kid Account, you consent to livestreaming and/or recording by drivers (using their phone, dashcams, Uber App, or other recording methods) on your Kid’s trips.
-This feature is not a substitute for your own supervision.
-You are responsible for familiarizing yourself and your Kid with the available Kid Account safety features and for enabling and using them as appropriate.
-Uber does not warrant that any livestreaming and/or recording feature will prevent, detect, or resolve any safety incident.
-
-You agree that you are financially responsible for your Kid’s Kid Account.
-You also agree to indemnify and hold harmless Uber for any and all conduct by your Kid, or those taking trips using the Kid Account, or any breach of these Kid Account Terms of Use.
-
-You acknowledge the[Privacy Notice](https://www.uber.com/global/en/privacy/uber-for-teens-privacy-notice/), which governs the use of your data, and the[Children and Teen’s Privacy Notice](https://www.uber.com/global/en/privacy/uber-for-teens-privacy-notice/), which governs the use of data of your Kid.
-You also acknowledge the[Community Guidelines](https://www.uber.com/legal/document/?name=general-community-guidelines), and understand that both your account and the Kid Account may be impacted if you or your Kid fails to adhere to those Guidelines or these Kid Account Terms of Use.
-You further understand that the[General Terms of Use](https://www.uber.com/legal/document/?name=general-terms-of-use)apply to your Kid’s use of the Uber Services and their Kid Account, including but not limited to the arbitration provisions therein.
-You also understand and agree that the[Uber Reserve Terms of Use](https://www.uber.com/legal/en/document/?name=uber-reserve-terms&country=united-states&lang=en)shall apply to you with respect to your use of the Kid Account.
-
-You acknowledge that if Uber has reason to believe that your Kid is not eligible to use a Kid Account or that the Kid Account is being used in violation of these Kid Account Terms of Use, the General Terms of Use, or applicable law, Uber may, in its sole discretion and without liability, suspend, restrict, disable, or terminate the Kid Account and delete associated data.
-
-## Return to Legal Hub
 
 == doc: tos-mobility-solutions ==
 title: MOBILITY SOLUTIONS SERVICES TERMS AND CONDITIONS
@@ -12337,196 +12282,9 @@ Headings, notes, and captions used in this Agreement are for reference purposes 
 ## Return to Legal Hub
 
 == doc: tos-uber-for-business-dashboard ==
-title: Uber for Business General Terms and Conditions – United States of America
+title: Tos Uber For Business Dashboard
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 2/13/2026
-
-# Uber for Business General Terms and Conditions – United States of America
-
-These Uber for Business General Terms and Conditions ("**General Terms**") are hereby accepted and agreed to by the company identified within the Uber for Business sign-up process ("**Company**"), and constitute a legally binding agreement by and between Company and Uber Technologies, Inc., a Delaware corporation (“**Uber**"). These General Terms set forth the terms and conditions under which Company may establish an Uber for Business corporate account (“**Corporate Account**”), which Uber makes available to Company through the Dashboard in connection with one or more U4B Product, as set forth herein.
-Company’s access to and use of the Dashboard in connection with any U4B Product is subject to these General Terms and each applicable Product Addendum, as may be modified or updated by Uber from time to time, effective upon posting an updated version of these General Terms and/or the applicable Product Addendum on the Uber website.
-Uber will provide Company with notice of any such modifications or updates through the email Uber has on file, through the Dashboard, or by updating the date at the top of these General Terms or the applicable Product Addendum.
-Company is responsible for updating contact information through the Dashboard and regularly reviewing the Dashboard, General Terms and any applicable Product Addendum for updates and information from Uber.
-Continued use of the Uber Service or any U4B Product after any such modifications or updates shall constitute Company’s consent to such changes.
-Capitalized terms used but not otherwise defined in the General Terms shall have the respective meanings ascribed to such terms in the applicable Product Addendum.
-
-### 1. DEFINITIONS.
-
-The following terms, as may be used in the Agreement, shall have the meanings set forth below:
-
-**1.1.**"**Affiliate**" means an entity that, directly or indirectly, controls, is under the control of, or is under common control with a party, where control means having more than fifty percent (50%) of the voting stock or other ownership interest, the majority of the voting rights of such entity, the ability of such entity to ensure that the activities and business of that Affiliate are conducted in accordance with the wishes of that entity or the right to receive the majority of the income of that Affiliate on any distribution by it of all of its income or the majority of its assets on a winding up of Company.
-
-**1.2.**“**Authorized User**” shall mean an individual authorized to use and link to Company’s Corporate Account, or an individual that is authorized to use Uber Services in connection with the Corporate Account, as such term is used in the applicable Product Addendum.
-
-**1.3.**“**Data Protection Law**” means all laws and regulations applicable to the personal data under the Agreement, including as applicable the laws and regulations of the European Union, the European Economic Area and their member states, Switzerland and the United Kingdom, including the EU General Data Protection Regulation (2016/679) (**GDPR**).
-
-**1.4.** “**End User Terms**” shall mean the terms and conditions applicable to all users of the Uber Service, available at[www.uber.com/legal](https://www.uber.com/legal/business/dashboard/en-US/www.uber.com/legal/), as may be updated by Uber from time to time.
-
-**1.5.**“**Personal Data**” means any information in connection with this Agreement that can reasonably be used to identify an individual, or that may otherwise be considered personal data
-
-**1.6.**“**Service Fee**” shall mean the service fees applicable to User Charges and/or Company’s use of the Uber Services, if any, as set forth in a Product Addendum or otherwise agreed to between Uber and Company.
-
-**1.7. “Uber API”** means an application programming interface, specifications, instructions, and other documentation provided by Uber.
-
-**1.8.**“**Uber App**” shall mean Uber’s mobile application or mobile website[m.uber.com](https://www.uber.com/legal/business/dashboard/en-US/m.uber.com) required for use of the Uber Service, as may be updated by Uber from time to time.
-
-**1.9.**“**Uber Eats App**” means Uber’s mobile application that enables users to arrange food purchases and related food delivery services from independent third-party providers of such services and goods under agreement with certain of Uber’s Affiliates, as may be updated by Uber from time to time.
-
-**1.10.**“**Uber for Business**” means Uber’s suite of enterprise products, which allow business customers to access Uber Services for business purposes.
-
-**1.11. “Uber Personal Data”** means any information Uber provides to Company in connection with this Agreement, through the Dashboard, an Uber API, or a third party as applicable, relating to an identified individual or an identifiable individual or which can be reasonably used to identify an individual, or that may otherwise be considered “personal data” under applicable law.
-
-**1.12.** “**Uber Service**” shall mean Uber’s technology service that, when used in conjunction with the Uber App, Uber Eats App, the Dashboard, or an Uber API, as applicable, enables users and Administrators to request ground transportation, logistics and/or delivery services from independent third-party providers.
-
-**1.13.**“**User Charges**” shall mean charges incurred by Authorized Users or Administrators (including on behalf of Central Users), as may be the case, for transportation, logistics, food purchases and related food delivery, or other services obtained through the use of the Uber Service, including any applicable tolls, foreign transaction fees, taxes, and any other fees or charges that may be due for a particular use of the Uber Service.
-
-The terms “**controller**”, “**data subject**”, “**personal data**”, “**processing**” and “**processor**” as used in this Agreement have the meanings given in the GDPR.
-
-### 2. U4B PRODUCTS; INCORPORATION.
-
-**2.1.** In connection with Company’s acceptance of these General Terms, Company may also elect to utilize one or more of the following Uber for Business products: U4B Travel, U4B Eats, Uber Central, and Uber Vouchers (each, a "**U4B Product**"). Company may elect to utilize a U4B Product when creating a Corporate Account or at any time during the Term. By electing to use a U4B Product, Company agrees to accept the relevant additional U4B Product terms for such U4B Product (each, a “**Product Addendum**”) as follows:
-
-U4B Travel: Companies wishing to utilize U4B Travel are doing so by agreeing to these[terms](https://www.uber.com/legal/business/ubertravel/usa/en/).
-
-U4B Eats: Companies wishing to utilize U4B Eats are doing so by agreeing to these[terms](https://www.uber.com/legal/business/ubereats/usa/en/).
-
-Uber Central: Companies wishing to utilize Uber Central are doing so by agreeing to these[terms](https://www.uber.com/legal/business/ubercentral/usa/en/).
-
-Uber Vouchers: Companies wishing to utilize Uber Vouchers are doing so by agreeing to these[terms](https://www.uber.com/legal/business/ubervouchers/usa/en/).
-
-Uber Gift Cards: Companies wishing to utilize Uber Gift Cards are doing so by agreeing to these[terms](https://www.uber.com/legal/en/document/?name=uber-for-business-product-addendum---gift-cards&country=united-states&lang=en).
-
-**2.2.**Company’s election to utilize a particular U4B Product neither obligates nor restricts Company from utilizing any other U4B Product. Any Product Addendum accepted and agreed to by Company is hereby expressly incorporated herein and constitutes part of these General Terms (these General Terms and any such Product Addendum, collectively, the "**Agreement**"). All references to Authorized User(s) in these General Terms shall apply only if Company has agreed to the Travel Product Addendum, the Uber Eats for Business Product Addendum, or the Vouchers Product Addendum. All references to Central User(s) in these General Terms shall apply only if Company has agreed to the Uber Central Product Addendum.
-
-### 3. TERM AND TERMINATION.
-
-This Agreement shall commence upon Company’s acceptance of the Agreement and shall remain in effect until terminated as set forth herein (the "**Term**"). Either party may terminate this Agreement or any Product Addendum with or without cause upon five (5) days’ advance written notice to the other party.
-Termination of one Product Addendum shall not terminate any other Product Addendum then in effect.
-All Product Addenda shall automatically terminate upon the termination of these General Terms.
-All outstanding payment obligations and Sections 1, 2, 5, 8-12 of these General Terms shall survive the termination of this Agreement.
-
-### 4. ACCOUNT ADMINISTRATION.
-
-**4.1. Company Dashboard and Access to U4B Products.**Upon execution of this Agreement, Uber will establish Company’s Corporate Account that will enable Company to access Uber’s browser-based online dashboard for Uber for Business, which includes access to each U4B Product that a Company has agreed to utilize through a Product Addendum ("**Dashboard**"). Uber’s contact with Company shall be by way of any individual representative designated by Company as an “administrator” through the Dashboard (“**Administrator**”). In addition to the Dashboard features described in an applicable Product Addendum, the Dashboard will enable Company to (a) view each U4B Product Company has accepted and agreed to utilize through a Product Addendum; (b) view detailed trip or other service information, which may include, depending on the U4B Products being used, without limitation, Uber Personal Data such as Authorized Users’ or Central Users’ name together with status, pick-up address and drop-off address, trip route, distance, duration, fare amount, service type, trip ID, restaurant name, meal information, delivery address, delivery time, User Charges, expense memo, and driver data (e.g. first name, telephone number, vehicle and license plate), (c) prepare and review activity reports using such Uber Personal Data, (d) add and remove Administrators, (e) manage and update the Company credit card on file, (f) review and manage payment statements, and (g) settle outstanding balances on the Corporate Account. Uber reserves the right to add, remove and update features and functionality of the Dashboard at any time. Uber agrees to use commercially reasonable efforts to provide the Dashboard to Company as set forth herein.
-
-**4.2. Administration.**Company may appoint additional Administrators at its discretion. Company agrees to (a) maintain all Dashboard login credentials in confidence, (b) only permit an authorized Administrator to access the Dashboard, and (c) update as necessary all information of the lead Administrator and other authorized Administrators to ensure that it is current, accurate, and complete. Company shall be responsible for all activity that occurs under its Dashboard login credentials.
-
-**4.3. Authorized User and Administrator Updates.**It is Company’s sole responsibility to keep and maintain an accurate list of current Authorized Users or Administrators authorized to bill User Charges to Company’s Corporate Account for each separate U4B Product. Uber may review the current list of Authorized Users and Administrators, as may be the case, from time to time via the Dashboard to maintain and support the Uber Service and to ensure compliance with this Agreement. Company acknowledges that if Company authorizes a third-party software, service, or other platform that is integrated with the Uber Service through an Uber API or otherwise (a “**Third-Party Service**”) to link to Company’s Corporate Account, the Third-Party Service may have the ability to add, delete, change permissions of, and view a list of Authorized Users and Administrators on the Corporate Account, including the ability to manage the linking process described in the U4B Travel Product Addendum.
-
-**4.4. Responsibility for User Activity.**Company agrees that (a) Company is responsible for all User Charges incurred by Authorized Users, Central Users, and Administrators via the Corporate Account, regardless of whether or not such User Charge was authorized by Company and (b) User Charges may be subject to price changes at any time, including without limitation, occasional increases during periods of high demand as further described in the End User Terms. Further, Company agrees that Uber shall not be responsible for User Charges incurred by an Authorized User or Administrator, as may be the case, after Company has attempted removal of such Authorized User or Administrator from the Corporate Account to the extent Company provides incomplete or inaccurate Authorized User or Administrator removal information via the Dashboard. Finally, as between Company and Uber, Company shall be responsible for the User Charges incurred due to fraudulent or other unpermitted activity on the part of an Authorized User’s or Administrator’s use of the Corporate Account to access Uber Services. Company shall notify Uber promptly upon discovery of fraudulent or unpermitted activity occurring under Company’s account. In the event Uber reasonably suspects that any fraudulent or unpermitted activity is occurring in connection with the Corporate Account, Uber reserves the right to suspend the Corporate Account until the event giving rise to the suspension has been cured to Uber’s reasonable satisfaction.
-
-**4.5. Restrictions.** Company agrees to use the Corporate Account and Dashboard solely as set forth in this Agreement. Company shall not, and shall not authorize others to, (a) decompile, disassemble, reverse engineer or otherwise attempt to derive the source code or underlying technology, methodologies or algorithms of the Dashboard, Uber Service, Uber App or Uber Eats App, except to the extent allowed by applicable law, (b) sublicense, lease, rent, sell, give, or otherwise transfer or provide the Uber Service, Uber App or Uber Eats App to any unaffiliated third party, (c) upcharge, increase or otherwise modify the User Charges for any usage of the Uber Service or (d) impose any additional fees or charges on an Authorized User or Central User related to use of the Dashboard or Uber Service. Uber reserves all rights not expressly granted to Company or a third party, including Authorized Users or Central Users, under this Agreement.
-
-### 5. FEES AND MONTHLY BILLING.
-
-**5.1. User Charges and Service Fees.**User Charges and Service Fees applicable for each U4B Product shall be as set forth in the applicable Product Addendum.
-
-**5.2. Billing Options.**
-
-**5.2.1. Monthly Billing.**Subject to terms and conditions of each applicable Product Addendum, Uber may, in its sole discretion, elect to qualify Company to receive, and Company may then elect to pay for User Charges and Service Fees on a monthly basis incurred in connection with the applicable U4B Product ("**Monthly Billing**"). If Company participates in Monthly Billing, Uber will bill Company Service Fees and User Charges for the applicable U4B Products monthly (each, a “**Monthly Statement**”). All fees under each Monthly Statement shall be paid in full by Company within thirty (30) days of receipt of such Monthly Statement.
-
-**5.2.2. Non-Monthly Billing.**If Company does not participate in Monthly Billing, User Charges and Service Fees will be paid in accordance with the applicable Product Addendum.
-
-**5.3. Taxes.**Unless otherwise indicated on a receipt, all Service Fees and User Charges, each to the extent applicable, are exclusive of applicable taxes, and Company agrees to be responsible for the payment of any such taxes assessed on such Service Fees and User Charges, including, but not limited to, all sales, use, VAT or similar taxes, except for taxes based on Uber’s income. Payments shall be processed in the local currency applicable to the geography of the Authorized User’s or Central User’s applicable trip or order except in certain instances when Uber may process foreign transactions in a different currency. All payments are nonrefundable except as may be expressly provided otherwise herein. Each party shall be responsible for its costs and expenses associated with its performance under this Agreement.
-
-### 6. PROPRIETARY RIGHTS.
-
-**6.1. License to Marks; Restrictions.**The term "**Marks**" shall mean the trademarks, service marks, trade names, logos, slogans, designs, social media or other handles, hashtags, and other identifying symbols and indicia of Company (“**Licensor**”). Company hereby grants Uber (“**Licensee**”), solely during the Term, a limited, royalty-free, worldwide, non-exclusive, non-transferable, non-assignable license, without the right to sublicense, to use and display the Licensor’s Marks. All use of a Licensor’s Marks by Licensee will be in the form and format approved by Licensor, and Licensee will not otherwise use or modify Licensor’s Marks without Licensor’s prior written consent. All goodwill related to Licensee’s use of Licensor’s Marks shall inure solely to the benefit of Licensor. Marks will at all times remain the exclusive property of Licensor. Except as expressly set forth herein, Licensor does not, and shall not be deemed to, grant Licensee any license or rights under any intellectual property or other proprietary rights. All rights not granted herein are expressly reserved by Licensor.
-
-**6.2. No Development.**EACH PARTY ACKNOWLEDGES AND AGREES THAT THERE SHALL BE NO DEVELOPMENT OF TECHNOLOGY, CONTENT, MEDIA OR OTHER INTELLECTUAL PROPERTY BY EITHER PARTY FOR THE OTHER PARTY PURSUANT TO THIS AGREEMENT. Any development activities relating to any technology, content, media or other intellectual property must be the subject of a separate written agreement between Uber and Company prior to the commencement of any such activities.
-
-**6.3. Ownership.**Uber and its Affiliates are and shall remain the owners of all right, title and interest in and to the Dashboard, Uber Service, Uber App, Uber Eats App, and Uber Personal Data including any updates, enhancements and new versions thereof, all data related to the use of the Dashboard and Uber Services, and all related documentation and materials provided or made available to Company or any proposed or current Authorized User in connection with this Agreement.
-
-**6.4. No Publicity.**Other than as expressly set forth herein, neither party may use or reference the other party’s name, logo, trademarks or service marks in a press release or otherwise without the prior consent of such other party in each instance.
-
-### **7.** **CONFIDENTIALITY.**
-
-The term "Confidential Information" shall mean any confidential or proprietary business, technical or financial information or materials of a party (“**Disclosing Party**”) provided to the other party (“**Receiving Party**”) in connection with the Agreement, whether orally or in physical form.
-However, Confidential Information shall not include information (a) previously known by Receiving Party without an obligation of confidentiality, (b) acquired by Receiving Party from a third party which was not, to Receiving Party's knowledge, under an obligation of confidentiality, (c) that is or becomes publicly available through no fault of Receiving Party, or (d) that Disclosing Party provides written permission to Receiving Party to disclose, but only to the extent of such permitted disclosure.
-Receiving Party agrees that (a) it will use Confidential Information solely for the purposes permitted under this Agreement and (b) it will not disclose the Confidential Information to any third party other than Receiving Party’s employees or agents who are bound by obligations of nondisclosure and restricted use at least as strict as those contained herein.
-In the event Receiving Party receives a subpoena, administrative or judicial order, or any other request for disclosure of any Confidential Information of Disclosing Party, Receiving Party will give Disclosing Party prompt written notice of such subpoena, order or request and allow Disclosing Party to assert any available defenses to disclosure.
-Receiving Party will protect the Disclosing Party’s Confidential Information in the same manner that it protects the confidentiality of its own proprietary and confidential information, but in no event using less than a reasonable standard of care.
-
-### 8. PRIVACY AND DATA SECURITY.
-
-**8.1. Roles of Parties.**Each party is an independent controller of the Uber Personal Data. Company will only process Uber Personal Data for administrative purposes, to manage access control and for activity review purposes.
-
-**8.2. Compliance with Data Protection Laws.**Each party shall comply with the obligations applicable to it under the Data Protection Law with respect to the processing of Personal Data.
-
-**8.3. Restrictions.**Company agrees that any Uber Personal Data obtained in connection with this Agreement shall be used (a) solely for the purposes set forth in Section 8.1 of these General Terms, or in connection with the use of the Uber Service, and for no other purpose, unless expressly authorized in writing by Uber, and (b) in accordance with the purposes communicated to the data subjects. Company shall not use Uber Personal Data in any way that harms Uber or that benefits a competitor of Uber. Company agrees that it shall not disclose Uber Personal Data to any third parties, except as necessary for the purposes set forth herein. Company shall not rent or sell Uber Personal Data for any purpose.
-
-**8.4. Security.**Company shall implement appropriate technical and organizational measures to protect Uber Personal Data against unauthorized or unlawful processing and against unauthorized loss, destruction, damage, alteration, or disclosure, as well as any breach of Company’s security measures ("**Information Security Incident**").
-
-**8.5. Notification.**Company shall promptly notify Uber in the event that Company learns or has reason to believe that an Information Security Incident has occurred in relation to Uber Personal Data. This notification includes at least: (1) the nature of the breach of security measures, (2) the potentially compromised personal data and data subjects, (3) the duration and expected consequences of the Information Security Incident, and (4) any mitigation or remediation measures taken or planned in response to the Information Security Incident. Upon any such discovery, Company shall (a) take all reasonable steps to investigate, remediate, and mitigate the effects of the Information Security Incident; and (b) provide Uber with assurances reasonably satisfactory to Uber that such Information Security Incident will not recur. Additionally, if and to the extent any Information Security Breach occurs as a result of an act or omission of Company, and if Uber determines that notices (whether in Uber’s or Company’s name) or other remedial measures are warranted, Company shall, at Uber’s request and at Company’s cost and expense, undertake the aforementioned remedial actions.
-
-**8.6. Data Transfers.**To the extent this Agreement involves the transfer of Uber Personal Data in the EEA to a jurisdiction outside the EEA, which has not been recognized by the European Commission as providing an adequate level of data protection, Company agrees that the Standard Contractual Clauses, as specified on[http://t.uber.com/exhibita](http://t.uber.com/exhibita) ("**Exhibit A**"), shall apply with respect to such Uber Personal Data.
-
-**8.7. Product Addenda.**The specific privacy and data-related provisions for each U4B Product are included in the applicable Product Addendum.
-
-**8.8. Restriction of Transfer of Bulk U.S. Sensitive Personal Data.**
-
-**8.8.1. Definitions.**For purposes of this Section 8.8:
-
-The terms “Access,” “Bulk,” “Bulk U.S. Sensitive Personal Data,” “Country of Concern,” “Covered Data Transaction,” “Covered Person,” “Data Brokerage,” “Government-related Data,” “Sensitive Personal Data,” and “U.S. person” shall have the meanings ascribed to them in the U.S. Department of Justice’s Data Security Program, 28 C.F.R.
-part 202.
-
-“Covered Data” shall refer to “Bulk U.S. Sensitive Personal Data” and/or “Government-Related Data.”
-
-“Covered Entity” shall refer to any “Covered Person” or “Country of Concern.”
-
-**8.8.2. Company Warranties Related to Covered Data.** In the event that Company is provided Access to Covered Data in connection with this Agreement, Company represents and warrants that it: (a) is not a Covered Entity; (b) will not engage in any Covered Data Transaction involving Data Brokerage of such data with a Covered Entity; (c) unless expressly permitted by Uber or otherwise permitted by 28 C.F.R. part 202, (i) will not permit any Covered Entity to Access such Covered Data, and (ii) will prohibit any third party from providing Access to Covered Data to any Covered Entity; (d) shall not circumvent, or attempt to circumvent, any encryption, masking, de-identification, or privacy-enhancing strategies or security controls deployed by Uber in connection with 28 C.F.R. part 202; and (e) will provide Uber any information reasonably requested by Uber in connection with compliance with this Section 8.8, or 28 C.F.R. part 202, including in connection with any investigation undertaken by Uber.
-
-### 9. WARRANTIES; DISCLAIMER.
-
-**9.1. Mutual Warranties.**Each party hereby represents and warrants that (a) it has full power and authority to enter into this Agreement and perform its obligations hereunder, (b) such party’s acceptance of this Agreement, as well as such party’s performance of the obligations set forth in this Agreement, does not and will not violate any other agreement to which such party is a party, and (c) it is duly organized, validly existing and in good standing under the laws of the jurisdiction of its origin.
-
-**9.2. Company Warranties.**Company represents and warrants that: (a) Company has all rights and consents, where necessary, to provide Uber with the Company Personal Data and any other information provided to Uber hereunder; (b) Company will use Uber Personal Data solely for legitimate business purposes including business expense, processing, accounting, and budgeting purposes; (c) Company is in compliance and shall remain in compliance during the Term, with all applicable local, city, state, federal, national, and international laws, rules and regulations, including those relating to data protection, privacy, identity theft, data breach, consumer protection, and data security, and any applicable industry standards relating to privacy and data security; (d) Company will only share and provide access to Uber Personal Data to Company personnel who have a business need to access such Uber Personal Data; (e) Company will not disclose Uber Personal Data to any third party, unless expressly authorized in writing by Uber, and who are in each case bound by privacy and security obligations regarding Uber Personal Data at least as restrictive as those contained herein; (f) Company will not rent or sell Uber Personal Data for any purpose not authorized by Uber; (g) Company will not use Uber Personal Data in any way that harms Uber or benefits a competitor of Uber; (h) Company’s Marks, as may be provided to Uber pursuant to this Agreement, will not infringe or otherwise violate the intellectual property rights, rights of publicity or other proprietary rights of any third party; (i) Company is not a government or quasi-government entity, or otherwise owned, controlled by, or created by a government entity; (j) it is not using the Uber Service for purposes necessary to the performance of any federal government contract or subcontract; (k) Uber is not assuming any portion of Company’s obligations under any federal government contract, subcontract or federal grant; (l) Company shall not use the Dashboard or U4B Products, such as, Uber Central or Uber Vouchers, in connection with or in furtherance of any activity for which compliance with the Health Insurance Portability and Accountability Act of 1996 (“HIPAA”) is required; and (m) Company shall not use the Dashboard or U4B Products in a manner that subjects Uber to any laws or regulations, including but not limited to any industry-specific laws or regulations, that would not otherwise apply to Uber. Company hereby represents that the individual clicking to accept these General Terms is authorized by Company to bind, and does hereby bind, Company to the terms hereof.
-
-**9.3. *Disclaimer.***EXCEPT AS EXPRESSLY PROVIDED HEREIN, UBER PROVIDES THE UBER SERVICE, UBER APP, AND UBER EATS APP "AS IS" AND WITHOUT WARRANTY. UBER DOES NOT WARRANT THAT THE FUNCTIONS CONTAINED IN THE DASHBOARD, UBER SERVICE, UBER APP, AND UBER EATS APP WILL MEET COMPANY’S REQUIREMENTS OR THAT THE OPERATION OF THE DASHBOARD, UBER SERVICE, UBER APP OR UBER EATS APP WILL BE UNINTERRUPTED OR ERROR FREE. UBER HEREBY DISCLAIMS ALL OTHER WARRANTIES WITH RESPECT TO THIS AGREEMENT, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, (A) ANY IMPLIED OR STATUTORY WARRANTIES COVERING THE DASHBOARD, UBER SERVICE, UBER APP, OR THE UBER EATS APP, AND (B) ANY IMPLIED WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT OR FITNESS FOR A PARTICULAR PURPOSE. COMPANY ACKNOWLEDGES AND AGREES THAT THE UBER SERVICE IS A TECHNOLOGY SERVICE THAT ENABLES ACCESS TO REQUEST ON-DEMAND GROUND TRANSPORTATION, DELIVERY, AND LOGISTICS SERVICES PROVIDED BY INDEPENDENT THIRD-PARTY PROVIDERS. UBER IS NOT A TRANSPORTATION, DELIVERY, OR LOGISTICS PROVIDER. UBER DOES NOT GUARANTEE AVAILABILITY OF TRANSPORTATION, DELIVERY, OR LOGISTICS SERVICES, ON-TIME ARRIVALS OR DEPARTURES THEREOF, OR ANY OTHER SERVICES LEVELS RELATED TO INDEPENDENT TRANSPORTATION, DELIVERY, OR LOGISTICS PROVIDERS THAT MAY BE OBTAINED VIA THE UBER SERVICE.
-
-### 10. INDEMNIFICATION.
-
-**10.1.**Company (the "**Indemnifying Party**") will indemnify, defend and hold harmless Uber (the “**Indemnified Party**”), its Affiliates and their respective directors, officers, employees, agents, successors and assigns against all claims, damages, losses and expenses (including reasonable outside attorney fees) with respect to any third-party claim arising out of or related to (a) a breach (or claim that, if true, would be a breach) of any of the Indemnifying Party’s representations or warranties in this Agreement or any Product Addendum, or (b) the infringement of a third party’s intellectual property rights by the Indemnifying Party’s Marks, but only if such Marks have been used by the Indemnified Party in the manner approved by the Indemnifying Party.
-
-**10.2.**The Indemnified Party shall provide prompt notice to the Indemnifying Party of any potential claim subject to indemnification hereunder. The Indemnifying Party will assume the defense of the claim through counsel designated by it and reasonably acceptable to the Indemnified Party. The Indemnifying Party will not settle or compromise any claim, or consent to the entry of any judgment, without written consent of the Indemnified Party, which will not be unreasonably withheld. The Indemnified Party will reasonably cooperate with the Indemnifying Party in the defense of a claim, at Indemnifying Party’s expense.
-
-### **11. LIMITS OF LIABILITY.**
-
-OTHER THAN WITH RESPECT TO (i) A PARTY’S INDEMNIFICATION OBLIGATIONS IN THE GENERAL TERMS OR ANY APPLICABLE PRODUCT ADDENDUM, (ii) DAMAGES ARISING FROM EITHER PARTY’S BREACH OF ITS CONFIDENTIALITY OBLIGATIONS SET FORTH IN SECTION 7 HEREIN, OR, (iii) DAMAGES ARISING FROM EITHER PARTY’S BREACH OF THE REPRESENTATIONS OR WARRANTIES SET FORTH IN THE GENERAL TERMS OR ANY APPLICABLE PRODUCT ADDENDUM, (A) IN NO EVENT SHALL UBER OR COMPANY BE LIABLE FOR ANY INDIRECT, PUNITIVE, INCIDENTAL, EXEMPLARY, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF BUSINESS OR PROFITS, SUFFERED BY THE OTHER PARTY OR ANY THIRD PARTY COLLECTIVELY ARISING OUT OF THIS AGREEMENT AND ALL PRODUCT ADDENDUM, WHETHER BASED ON CONTRACT, TORT OR ANY OTHER LEGAL THEORY, EVEN IF UBER OR COMPANY (OR THEIR AGENTS) HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND (B) IN NO EVENT SHALL EITHER PARTY BE LIABLE COLLECTIVELY UNDER THIS AGREEMENT AND ALL PRODUCT ADDENDUM FOR ANY DIRECT DAMAGES IN AN AMOUNT EXCEEDING THE GREATER OF (X) FIFTY THOUSAND DOLLARS ($50,000), AND (Y) THE TOTAL AMOUNTS PAID OR PAYABLE BY COMPANY TO UBER HEREUNDER IN THE TWELVE MONTHS PRECEDING THE INCIDENT THAT GAVE RISE TO THE LIABILITY.
-
-### 12. GENERAL.
-
-**12.1.**This Agreement shall be governed by and construed in accordance with the laws of the State of California without regard to its choice or conflict of laws provision. Any dispute, controversy, or any claim arising out of or relating to this Agreement, or the interpretation, enforceability, performance, breach termination or validity thereof, including, without limitation, this arbitration clause, must be solely and finally settled by confidential arbitration in San Francisco, California, in accordance with the Commercial Arbitration Rules of the American Arbitration Association. An award rendered in connection with arbitration pursuant to this section shall be final and binding upon the parties, and any judgment upon such an award may be entered and enforced in any court of competent jurisdiction. No provision of this subsection limits the rights of a party to this Agreement to obtain provisional, injunctive, or ancillary remedies from a court of competent jurisdiction before, after or during the pendency of any arbitration.
-
-**12.2.** Neither party has the right to arbitrate on a class action basis any dispute, controversy, or claim arising out of or relating to these Terms, or the interpretation, enforceability, performance, breach, termination, or validity thereof, including, without limitation, this arbitration clause.
-
-**12.3.**Company shall not, in its use of the Uber Service or any U4B Product under this Agreement, discriminate against any Authorized User, Central User, employee, volunteer, or participant, or individual on the basis of race, color, gender, pregnancy, marital status, familial status, sexual orientation, gender identity or expression, religion, ancestry, national origin, disability, or age except that programs may target beneficial services for specific participant groups, as agreed upon between Uber and Company. Company acknowledges and agrees that upon Uber’s receipt of evidence of Company’s discrimination under any of these categories, Uber shall have the right to immediately terminate this Agreement following notice to Company.
-
-**12.4.** Any notice required or permitted to be delivered to Company by this Agreement shall be posted to the Company’s Dashboard or sent to the email address that Uber has on file for Company. Any notice required or permitted to be delivered to Uber by this Agreement shall be submitted via business-support@uber.com.
-
-**12.5.** The failure of either party to enforce, at any time or for any period of time, the provisions hereof, or the failure of either party to exercise any option herein, shall not be construed as a waiver of such provision or option and shall in no way affect that party’s right to enforce such provisions or exercise such option.
-
-**12.6.**In the event any provision of this Agreement, or any Product Addendum, is determined to be invalid or unenforceable by ruling of an arbitrator or court of competent jurisdiction, the remainder of this Agreement (and each of the remaining terms and conditions contained herein) shall remain in full force and effect. Any delay in or failure by either party in performance of this Agreement, or a Product Addendum, shall be excused if and to the extent such delay or failure is caused by occurrences beyond the control of the affected party including, but not limited to, decrees or restraints of Government, acts of God, strikes, work stoppage or other labor disturbances, war or sabotage (each being a "**Force Majeure Event**"). The affected party will promptly notify the other party upon becoming aware that any Force Majeure Event has occurred or is likely to occur and will use commercially reasonable efforts to minimize any resulting delay in or interference with the performance of its obligations under the applicable agreement.
-
-**12.7.** This Agreement and each of the Product Addendum may not be assigned, in whole or in part, by a party without the prior written consent of the other party, provided that each party may assign this agreement, upon notice to the other party, to (a) an Affiliate of such party, or (b) in connection with the sale of all or substantially all of such party’s equity, business or assets. Subject to the foregoing, this Agreement and all of the Product Addendum shall be binding upon and shall inure to the benefit of each party hereto and its respective successors and assigns.
-
-**12.8.** Nothing in this Agreement, or any Product Addendum, shall be deemed to create any joint venture, joint enterprise, or agency relationship among the parties, and no party shall have the right to enter into contracts on behalf of, to legally bind, to incur debt on behalf of, or to otherwise incur any liability or obligation on behalf of, the other party hereto, in the absence of a separate writing, executed by an authorized representative of the other party.
-
-**12.9.** Each party shall be responsible for the payment of its own tax liability arising from these General Terms or any Product Addendum.
-
-**12.10.**Company will notify Uber in writing if it intends to seek reimbursement from any state or federal program for the use of Uber Services or otherwise use any state or federal funds to meet its payment obligations under this Agreement (each a “**Program**”). Unless otherwise agreed to in writing, nothing in this Agreement is intended to subject Uber or its Affiliates to any statutory or regulatory requirements or obligations that are not specifically referenced in the Agreement or that would otherwise apply to a provider, supplier, or other entity participating in a Program.
-
-**12.11.**The parties acknowledge and agree that any services to be rendered under this Agreement and any applicable Product Addendum may be performed by Uber directly, or by any of Uber’s Affiliates.
-
-## Return to Legal Hub
 
 == doc: tos-uber-hotels ==
 title: **Uber Hotels Terms and Conditions**
@@ -12665,145 +12423,9 @@ If any change of these Uber Hotels Terms is found to be invalid, void, or unenfo
 ## Return to Legal Hub
 
 == doc: tos-uber-rent ==
-title: Return to Legal Hub
+title: Tos Uber Rent
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 11/16/2026
-
-**Uber Rent Terms & Conditions**
-
-**1. GENERAL**
-
-a) These Uber Rent Terms and Conditions (“**Uber Rent Terms**”) govern your access and use of the portal made available by Schleuder, LLC, a Delaware limited liability company with offices at 1515 3rd Street, San Francisco, CA 94158 (along with its affiliate companies, hereinafter referred to as, “**Uber**”) and powered by third party car rental agencies, aggregators, and carsharing companies that enable users to make car rental or carsharing reservations with third party providers of rental or shared cars (“**Uber Rent**”) and applicable products and services.
-Uber is not responsible for the products and services provided by third parties, including but not limited to the cars being offered for rent, carsharing, or any applicable products or services, or for the terms and conditions (including financial terms) under which those products and services are offered.
-Uber will not verify and cannot guarantee that all information is accurate, complete, or correct, nor can we be held responsible for any inaccurate, misleading, or untrue information provided to Uber by third parties, or for the non-delivery of information.
-In addition, Uber is not responsible for any errors (including manifest and typographical errors), any interruptions (whether due to any (temporary and/or partial) breakdown, repair, upgrade, or maintenance of our platform or otherwise).
-
-b) Your access and use of Uber Rent is also governed by Uber’s[U.S. Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=united-states&lang=en)(“**Terms**”), as well as all other applicable terms, conditions, policies, limitations and requirements, including, if you rent or obtain a shared car through Uber Rent, the terms and conditions of any Service Providers (defined below) governing that rental or shared car.
-If, and then only to the extent that the Terms or other applicable terms are inconsistent with the Uber Rent Terms, the Uber Rent Terms will control only with respect to Uber Rent.
-PLEASE READ THE UBER RENT TERMS CAREFULLY, AS THEY CONSTITUTE A LEGAL AGREEMENT BETWEEN YOU AND UBER.
-In the Uber Rent Terms, the words "including" and "include" mean "including, but not limited to." Capitalized terms used herein but not defined herein shall have the meanings ascribed to them in the Terms.
-
-c) By accessing or using Uber Rent, you confirm your agreement to be bound by the Uber Rent Terms.
-If you do not agree to the Uber Rent Terms, you may not access or use Uber Rent.
-Uber may immediately terminate these Uber Rent Terms with respect to you, or generally cease offering or deny access to Uber Rent or any portion thereof, at any time for any reason.
-
-**2. UBER RENT**
-
-a) Uber Rent provides an online and in-app portal that enables users to search for and reserve rental and shared cars and applicable goods and services from third party providers (“**Service Providers**”) through the Uber platform.
-The information displayed on Uber Rent is based on the information provided to us, and fulfilled by, Service Providers.
-As such, the Service Providers that market and promote their products or services are fully responsible for updating all rates/fees/prices, availability, policies, conditions, and other relevant information that gets displayed on Uber Rent.
-Although we will use reasonable skill and care in offering Uber Rent, we will not verify and cannot guarantee that all information is accurate, complete, or correct, nor can we be held responsible for any errors including manifest and typographical errors, any interruptions, repair, upgrade, or maintenance of our platform or otherwise, inaccurate, misleading, or untrue information, nor non-delivery of information.
-Uber Rent does not constitute and should not be regarded as a recommendation or endorsement of the quality, service level, qualification, rating, or type of vehicle of any Service Provider or its facilities, venue, vehicles, products or services made available, unless explicitly indicated otherwise.
-Uber Rent is made available for personal and non-commercial use only.
-Therefore, you are not allowed to resell, deep link, use, copy, monitor (e.g., spider, scrape), display, download, or reproduce any content or information, software, reservations, tickets, products, or services available on Uber Rent for any commercial or competitive activity or purpose.
-YOU ACKNOWLEDGE THAT YOUR ABILITY TO OBTAIN CAR RENTALS AND SHARED CARS, THROUGH UBER RENT DOES NOT ESTABLISH UBER AS A (1) RENTAL CAR COMPANY, (2) A PROVIDER OF TRANSPORTATION OR LOGISTICS SERVICES, OR (3) AS A TRANSPORTATION CARRIER.
-YOU FURTHER ACKNOWLEDGE THAT ALL SUCH CAR RENTAL, CARSHARING, TRANSPORTATION, OR LOGISTICS SERVICES ARE PROVIDED BY THIRD PARTY CAR RENTAL AGENCIES, THIRD PARTY CARSHARING COMPANIES, OR THEIR INDEPENDENT OR FRANCHISE OPERATORS WHO ARE NOT EMPLOYED BY UBER OR ANY OF ITS AFFILIATES.
-
-b). Service Providers: Service Providers, in their professional conduct of business, may advertise, market, sell, promote, and/or offer, as applicable, cars, goods and services for rent or sharing, through which visitors of the Uber Platform can discover, search, compare, and make a reservation.
-Each Service Provider remains responsible at all times for the accuracy, completeness, and correctness of the information, including the rates, fees, prices, policies, conditions, and availability displayed on Uber Rent.
-By using Uber Rent, you enter into a direct, legally binding contractual relationship with the Service Provider with which you make a reservation or purchase a product or service.
-From the point at which you make your reservation, Uber acts solely as an intermediary between you and the Service Provider, transmitting the relevant details of your reservation to the Service Provider.
-UBER DOES NOT SELL, RESELL, RENT OUT, SHARE, OR OFFER ANY CAR RENTAL OR CARSHARING PRODUCT OR SERVICE.
-ADDITIONAL TERMS AND CONDITIONS REQUIRED BY SERVICE PROVIDERS WILL APPLY TO YOUR CAR RENTAL OR CARSHARING RESERVATIONS.
-Please read the additional terms and conditions carefully.
-You agree to comply with all terms and conditions imposed by any Service Provider from whom you select to rent a car or obtain a shared car, including, but not limited to, payment of all amounts when due and compliance with the Service Provider’s rules and restrictions regarding availability, fares, and use of products or services.
-
-c) Access and Use of Uber Rent
-
-**i.**User Requirements. As a condition of your use of Uber Rent, you warrant that:
-
-- 
-
-  - 
-
-    - 
-
-      - you are at least 21 years old, provided that a ‘young driver fee’ may be assessed for users under 25 years old, as determined at the Service Provider’s sole discretion;
-
-      - you possess a valid driver’s license and will be the primary driver on any car you reserve through Uber Rent;
-
-      - you maintain personal auto insurance in accord with applicable state law that includes coverage for your use of rented vehicles;
-
-      - you will use Uber Rent in accordance with the Terms;
-
-      - you will only use Uber Rent to make legitimate reservations for non-commercial and non-rideshare/delivery purposes;
-
-      - you will only supply information that is true, accurate, current and complete;
-
-      - you will not authorize third parties to use your Account to access and use Uber Rent;
-
-      - you agree to comply with all applicable laws when accessing or using Uber Rent;
-
-      - you will only access or use Uber Rent for lawful purposes;
-
-      - you will not in your access or use of Uber Rent cause nuisance, annoyance, inconvenience, or property damage, whether to Service Providers or any other party; and
-
-      - you agree to comply with the spirit of Uber’s[Community Guidelines](https://www.uber.com/legal/en/document/?name=general-community-guidelines&country=united-states&lang=en), which generally require that you: (1) treat everyone with respect; (2) help keep everyone safe; and (3) follow the law.
-
-**ii**. Payment for Uber Rent. In order to book an Uber Rent reservation, you will be required to provide a payment method for the car (including optional products and services) at the time of booking. Where prepayment is an available option, you may choose to prepay for the reservation in the Uber Rent app using a method of payment in your Uber Wallet. All such prepaid charges and fees, including optional products and services, will be subject to the Service Provider’s standard rental or carsharing terms and conditions. Any fee disputes or customer service issues for prepaid reservations may be addressed through the Uber support link in the Uber Rent app or with the Service Provider. Alternatively, certain Service Providers may enable you to pay for the rental car at a location designated by the Service Provider’s upon rental car pickup. Any postpaid rental car charges and fees, including optional products and services, will be subject to the Service Provider’s standard rental terms and conditions, and you may address any fee disputes or customer service issues directly with the Service Provider. Please see the Payment section of the[U.S. TERMS OF USE](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=united-states&lang=en)for additional terms regarding payments.
-
-**d.**Refusal, Rejection, Cancellation, or Re-booking of Reservation. At a Service Provider’s sole discretion, a Service Provider may refuse to rent a car or facilitate carsharing, cancel a reservation after acceptance, or attempt to arrange alternate scheduling or reservation plans for any reason consistent with the Service Provider’s terms and conditions. In the event that you dispute any decision made by a Service Provider regarding your car rental or carsharing arrangement, you agree to work directly with the Service Provider to resolve the dispute. Uber has no responsibility or liability for the decisions made by Service Providers.
-
-**3. PRIVACY**. Uber’s Privacy Notice, currently available at https://privacy.uber.com/policy/, will apply to our collection, use and processing of your personal data. We will provide Service Providers and, where required, payment processors with the data necessary to enable your use of Uber Rent, as applicable, including but not limited to your location, date of birth, payment information, booking information, driver’s license information, contact information and/or IP address. We do not control the privacy and security of your information that may be held by Service Providers.
-
-**4. ARBITRATION.**BY AGREEING TO THE UBER RENT TERMS, YOU AGREE THAT YOU ARE REQUIRED TO RESOLVE DISPUTES WITH UBER ON AN INDIVIDUAL BASIS THROUGH FINAL AND BINDING ARBITRATION, AS SET FORTH IN SECTION 2 OF THE[U.S. TERMS OF USE](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=united-states&lang=en). BY ENTERING THIS AGREEMENT, YOU EXPRESSLY ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTAND ALL OF THE TERMS OF THIS AGREEMENT AND HAVE TAKEN TIME TO CONSIDER THE CONSEQUENCES OF THIS IMPORTANT DECISION.
-
-**5. DISCLAIMERS; LIMITATIONS OF LIABILITY; INDEMNITY**
-
-a)**DISCLAIMER.**UBER RENT IS PROVIDED "AS IS" AND "AS AVAILABLE." UBER DISCLAIMS ALL REPRESENTATIONS AND WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, NOT EXPRESSLY SET OUT IN THESE UBER RENT TERMS, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
-IN ADDITION, UBER MAKES NO REPRESENTATION, WARRANTY, OR GUARANTEE REGARDING THE RELIABILITY, TIMELINESS, QUALITY, SUITABILITY, OR AVAILABILITY OF UBER RENT OR ANY SERVICES OR GOODS PROVIDED THROUGH UBER RENT BY SERVICE PROVIDERS, OR THAT UBER RENT WILL BE UNINTERRUPTED OR ERROR-FREE.
-UBER WILL NOT BE RESPONSIBLE FOR ANY INACCURACY RELATING TO THE INFORMATION DISPLAYED ON UBER RENT INCLUDING RATES AND AVAILABILITY OF THE SERVICE PROVIDER AS MADE AVAILABLE ON UBER RENT.
-UBER DOES NOT GUARANTEE THE QUALITY, SUITABILITY, SAFETY OR ABILITY OF SERVICE PROVIDERS.
-YOU AGREE THAT THE ENTIRE RISK ARISING OUT OF YOUR USE OF UBER RENT, AND ANY SERVICE OR GOOD REQUESTED IN CONNECTION THEREWITH, REMAINS SOLELY WITH YOU, TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW TO THE EXTENT PERMITTED BY LAW, NEITHER UBER NOR ANY OF OUR DISTRIBUTORS, AFFILIATE (DISTRIBUTION) PARTNERS, LICENSEES, AGENTS, OR OTHERS INVOLVED IN CREATING, SPONSORING, PROMOTING, OR OTHERWISE MAKING AVAILABLE UBER RENT AND ITS CONTENTS WILL BE LIABLE FOR (I) ANY PUNITIVE, SPECIAL, INDIRECT, OR CONSEQUENTIAL LOSS OR DAMAGES, ANY LOSS OF PRODUCTION, LOSS OF PROFIT, LOSS OF REVENUE, LOSS OF CONTRACT, LOSS OF OR DAMAGE TO GOODWILL OR REPUTATION, OR LOSS OF CLAIM; (II) ANY INACCURACY RELATING TO THE INFORMATION DISPLAYED ON UBER RENT (INCLUDING RATES, AVAILABILITY, AND RATINGS) OF THE SERVICE PROVIDER AS MADE AVAILABLE ON OUR PLATFORM; (III) THE SERVICES RENDERED OR THE PRODUCTS OFFERED BY THE SERVICE PROVIDER OR OTHER BUSINESS PARTNERS INCLUDING BUT NOT LIMITED TO THE CONDITION OR AVAILABILITY OF RENTAL OR CARSHARING CARS, GOODS OR SERVICES; (IV) ANY DIRECT, INDIRECT, CONSEQUENTIAL, OR PUNITIVE DAMAGES, LOSSES, OR COSTS SUFFERED, INCURRED, OR PAID BY YOU, PURSUANT TO, ARISING OUT OF OR IN CONNECTION WITH THE USE, INABILITY TO USE, OR DELAY OF UBER RENT; OR (V) ANY (PERSONAL) INJURY, DEATH, PROPERTY DAMAGE, OR OTHER (DIRECT, INDIRECT, SPECIAL, CONSEQUENTIAL, OR PUNITIVE) DAMAGES, LOSSES, OR COSTS SUFFERED, INCURRED OR PAID BY YOU, WHETHER DUE TO (LEGAL) ACTS, ERRORS, BREACHES, (GROSS) NEGLIGENCE, WILLFUL MISCONDUCT, OMISSIONS, NON-PERFORMANCE, MISREPRESENTATIONS, TORT OR STRICT LIABILITY BY OR WHOLLY OR PARTLY ATTRIBUTABLE TO THE SERVICE PROVIDER OR ANY OF OUR OTHER BUSINESS PARTNERS (INCLUDING ANY OF THEIR EMPLOYEES, DIRECTORS, OFFICERS, AGENTS, REPRESENTATIVES, SUBCONTRACTORS, OR AFFILIATED COMPANIES) WHOSE PRODUCTS OR SERVICE ARE DIRECTLY OR INDIRECTLY MADE AVAILABLE, OFFERED, OR PROMOTED ON OR THROUGH UBER RENT, INCLUDING ANY (PARTIAL) CANCELLATION, OVERBOOKING, STRIKE, FORCE MAJEURE, OR ANY OTHER EVENT BEYOND OUR CONTROL.
-
-b)**LIMITATION OF LIABILITY.**TO THE EXTENT PERMITTED BY LAW, NEITHER UBER NOR ANY OF OUR DISTRIBUTORS, AFFILIATES, PARTNERS, LICENSEES, AGENTS, OR OTHERS INVOLVED IN CREATING, SPONSORING, PROMOTING, OR OTHERWISE MAKING AVAILABLE UBER RENT AND ITS CONTENTS WILL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, LOSS OF REVENUE, LOSS OF PRODUCTION, LOSS OF CONTRACT, LOSS OF OR DAMAGE TO GOODWILL OR REPUTATION, LOSS OF CLAIM, LOST DATA, PERSONAL INJURY, PROPERTY OR OTHER DAMAGE, LOSSES OR OTHER COSTS SUFFERED, INCURRED OR PAID BY YOU RELATED TO, IN CONNECTION WITH, OR OTHERWISE RESULTING FROM ANY USE, INABILITY TO USE, OR DELAY OF UBER RENT, REGARDLESS OF THE ACTS, ERRORS, BREACHES, WILLFUL MISCONDUCT, OMISSIONS, NON-PERFORMANCE, MISREPRESENTATION, TORT, STRICT LIABILITY, OR NEGLIGENCE (EITHER ACTIVE, AFFIRMATIVE, SOLE, OR CONCURRENT) OF UBER OR WHOLLY OR PARTLY ATTRIBUTABLE TO THE SERVICE PROVIDER OR ANY OF OUR OTHER BUSINESS PARTNERS (INCLUDING ANY OF THEIR EMPLOYEES, DIRECTORS, OFFICERS, AGENTS, REPRESENTATIVES, SUBCONTRACTORS, OR AFFILIATED COMPANIES) WHOSE PRODUCTS OR SERVICES ARE DIRECTLY OR INDIRECTLY MADE AVAILABLE, OFFERED, OR PROMOTED ON OR THROUGH UBER RENT, INCLUDING ANY CANCELLATIONS, OVERBOOKING, STRIKE, FORCE MAJEURE, OR ANY OTHER EVENT BEYOND OUR CONTROL, EVEN IF UBER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-
-UBER SHALL NOT BE LIABLE FOR ANY DAMAGES, LIABILITY OR LOSSES ARISING OUT OF: (I) YOUR USE OF OR RELIANCE ON UBER RENT OR YOUR INABILITY TO ACCESS OR USE UBER RENT; (II) ANY TRANSACTION OR RELATIONSHIP BETWEEN YOU AND ANY SERVICE PROVIDER, (III) THE CONDITION OF THE RENTAL OR SHARED CAR, PRODUCTS OR SERVICES OFFERED BY SERVICE PROVIDERS, OR (IV) YOUR USE OF ANY CAR, PRODUCT OR SERVICE PROCURED USING UBER RENT, EVEN IF UBER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-UBER SHALL NOT BE LIABLE FOR DELAY OR FAILURE IN PERFORMANCE RESULTING FROM CAUSES BEYOND UBER'S REASONABLE CONTROL.
-
-YOU ASSUME EXPOSURE TO AND RISK OF ANY LOSS, THEFT, TAMPERING OR DELAY IN YOUR USE OF UBER RENT.
-ANY INSURANCE IN CONNECTION WITH THE CAR RENTAL OR CARSHARE WILL BE SUBJECT TO THE TERMS AGREED BETWEEN YOU AND THE SERVICE PROVIDER(S).
-
-YOU AGREE THAT UBER HAS NO RESPONSIBILITY OR LIABILITY TO YOU RELATED TO ANY SERVICES OR PRODUCTS PROVIDED TO YOU BY SERVICE PROVIDERS OTHER THAN AS EXPRESSLY SET FORTH IN THESE UBER RENT TERMS.
-
-THE LIMITATIONS AND DISCLAIMER IN THIS SECTION DO NOT PURPORT TO LIMIT LIABILITY OR ALTER YOUR RIGHTS AS A CONSUMER THAT CANNOT BE EXCLUDED UNDER APPLICABLE LAW.
-BECAUSE SOME STATES OR JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF OR THE LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, IN SUCH STATES OR JURISDICTIONS, UBER’S LIABILITY SHALL BE LIMITED TO THE EXTENT PERMITTED BY LAW.
-NOTHING IN THESE UBER RENT TERMS LIMITS OR EXCLUDES UBER’S LIABILITY FOR ITS OWN GROSS NEGLIGENCE, FRAUD, OR WILLFUL MISCONDUCT, OR FOR DEATH OR PERSONAL INJURY CAUSED BY UBER’S NEGLIGENCE, TO THE EXTENT SUCH LIABILITY CANNOT BE LIMITED OR EXCLUDED UNDER APPLICABLE LAW.
-THIS PROVISION SHALL HAVE NO EFFECT ON UBER’S CHOICE OF LAW PROVISION SET FORTH IN UBER’S U.S. TERMS OF USE.
-
-c)**Indemnity.**You agree to indemnify and hold Uber and its affiliates and their officers, directors, employees, and agents harmless from any and all claims, demands, losses, liabilities, and expenses (including attorneys' fees), arising out of or in connection with: (i) your use of Uber Rent, (ii) your use of rental or carshare cars or any other goods, services or products (including but not limited to vehicle(s)) obtained from Service Providers through your use of Uber Rent; (iii) your breach or violation of any of these Uber Rent Terms; (iv) Uber's use of your User Content; or (v) your violation of the rights of any third party, including Service Providers.
-
-**6. INSURANCE**
-
-a)**Possible Limitations of Your Personal Auto Insurance.**You understand that while you rent or obtain a charshare vehicle via Uber Rent your personal automobile insurance policy may not afford liability, comprehensive, collision, medical payments, personal injury protection, uninsured motorist, underinsured motorist, or other coverage for you.
-If you have any questions or concerns about the scope or applicability of your own insurance coverage, it is your responsibility to resolve them with your insurer.
-
-b) Uber may in its sole discretion, choose to maintain auto insurance related to your use of Uber Rent, but it is not required to provide you with any specific coverage for your liability, loss to you or the vehicle, unless we specifically describe it in an addendum to these Uber Rent Terms.
-We can change, reduce or cancel insurance that is maintained by us, if any, at any time without notice to you or authorization from you.
-
-**7. MISCELLANEOUS**
-
-a)**Agreement Changes.**Uber may in its sole discretion change the Uber Rent Terms or any aspect of Uber Rent, or cancel Uber Rent at any time without notice to you.
-To the maximum extent permitted by law, your continued use of Uber Rent after the effective date of the revised Uber Rent Terms constitutes your acceptance of the terms.
-If any change is found invalid, void, or for any reason unenforceable, that change is severable and does not affect the validity and enforceability of any remaining changes or the Uber Rent Terms.
-
-b)**General.**Terms not expressly provided herein are governed by Uber’s[U.S. Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=united-states&lang=en). You may not assign these Uber Rent Terms without Uber’s prior written approval.
-Uber may assign these Uber Rent Terms without your consent to: (i) a subsidiary or affiliate; (ii) an acquirer of Uber’s equity, business or assets; or (iii) a successor by merger.
-Any purported assignment in violation of this section shall be void.
-No joint venture, partnership, employment, or agency relationship exists between you, Uber or any Service Provider as a result of the Uber Rent Terms or use of Uber Rent.
-If any provision of these Uber Rent Terms is held to be invalid or unenforceable, such provision shall be struck and the remaining provisions shall be enforced to the fullest extent under law.
-Uber’s failure to enforce any right or provision in these Uber Rent Terms shall not constitute a waiver of such right or provision unless acknowledged and agreed to by Uber in writing.
-This provision shall not affect the Severability and Survivability section of the Arbitration Agreement referenced in the Terms.
-
-## Return to Legal Hub
 
 == doc: tos-uber-reserve ==
 title: Uber Reserve Terms of Use
@@ -13102,39 +12724,9 @@ As always, your use of Uber Eats is subject to the[Uber Eats Terms of Use](https
 ## Return to Legal Hub
 
 == doc: tos-unsolicited-ideas ==
-title: Unsolicited Idea Submission Policy
+title: Tos Unsolicited Ideas
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 1/10/2020
-
-# Unsolicited Idea Submission Policy
-
-### U.S. Only
-
-Uber Technologies, Inc. (“Uber”) or any of its subsidiaries or employees (“affiliates”) do not accept or consider unsolicited ideas or suggestions from you or other third parties so as to avoid any potential misunderstandings or disputes in the event that Uber’s products, services, or marketing strategies seem similar to unsolicited ideas submitted to Uber.
-Unsolicited ideas or suggestions include, but are not limited to, ideas for new or improved technologies, products, services, processes, materials, names, artworks, or advertisements, promotions, or other marketing plans or campaigns.
-
-As Uber respects your rights to your ideas, please do not submit any unsolicited ideas or suggestions (“submissions”) in any form to Uber or any of its affiliates.
-If you still choose to submit any unsolicited ideas or suggestions despite our request, regardless of what your communication regarding your submissions says, the following terms shall apply to your submissions:
-
-You agree that:
-
-1. Your submissions and their contents will automatically become the property of Uber, without any compensation to you;
-
-2. Uber has no obligation to review your submissions;
-
-3. Uber may make, use, sell, or distribute your submissions and their contents for any purpose in any way; and
-
-4. Uber has no obligation to keep your submissions confidential.
-
-## Return to Legal Hub
 
 == doc: tos-user-generated-content ==
 title: User Generated Content Terms
@@ -15807,125 +15399,12 @@ Unless specified in the above quote, LCL cargo is quoted on a per weight or meas
 ## Return to Legal Hub
 
 == doc: uber-freight-plus-terms ==
-title: Uber Freight Plus Program: Details and Terms and Conditions
+title: Uber Freight Plus Terms
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 8/1/2023
-
-# Uber Freight Plus Program: Details and Terms and Conditions
-
-By accessing or participating in any of the programs described below, you are agreeing to the terms set forth herein.
-
-Some of the programs described below are offered by third parties, not Uber Freight.
-In addition to the terms set forth below for each program, additional terms and conditions of the third-party program partner will also apply.
-Uber Freight is not responsible for the products or services of third parties.
-Program terms, program benefits (such as discounts or rebates) and eligibility requirements are subject to change at any time; refer to this website for current information.
-
-If an individual or carrier indicates interest in Uber Freight Plus to Uber Freight, such individual’s or carrier’s contact information may be shared with Uber Freight Plus program partners who may contact such individual or carrier regarding Uber Freight Plus.
-
-Uber Freight reserves the right to modify, pause or cancel the Uber Freight Plus Program, any aspect of it or your participation therein, at any time for any reason.
-Uber Freight Plus is currently only available in the U.S. Eligibility to book loads on the Uber Freight app is determined in Uber Freight’s sole discretion.
-
-### Goodyear Tires Discount
-
-Save up to 30% off retail prices on Goodyear tires (actual savings varies based on tire model).
-
-The Goodyear tires discount program is administered by Goodyear and is subject to terms between the carrier and Goodyear.
-Use a special discount code to receive the discount and related pricing information from Goodyear.
-
-The Goodyear tires discount program is available to eligible carriers.
-To be eligible, a carrier must have booked and completed at least one load on the Uber Freight app or one Uber Freight load using a Powerloop trailer.
-
-### TA Truck Service Discounts
-
-Save on TA Truck Service services including truck and trailer preventative maintenance, DOT inspections, roadside service and tire purchase and tire services.
-
-The TA Truck Service discount program is administered by TA Truck Service and is subject to terms between the carrier and TA Truck Service.
-
-The TA Truck Service discount program is available to eligible carriers.
-To be eligible, a carrier must have booked and completed at least one load on the Uber Freight app or one Uber Freight load using a Powerloop trailer.
-
-### Motive Discount Program
-
-Uber Freight has partnered with Motive, a leading ELD and fleet management platform, to offer savings on telematics for eligible carriers.
-
-For carriers using Uber Freight that are new to Motive, Motiveis offering a 15% discount for ELD hardware and subscriptions.
-Interested carriers can learn more [here](https://go.gomotive.com/uber-freight.html?utm_campaign=PRF-2021-10-Uber-Freight&utm_medium=ptr-referral&utm_source=Uber-Freight).
-
-### Samsara ELD Promotion
-
-Uber Freight is partnering with Samsara, a leading provider of unified systems for fleet management, to offer carriers preferred pricing on ELDs and other devices.
-
-This special discount offer requires the carrier to agree to share telematics device data with Uber Freight.
-ELDs, other devices and services are provided by Samsara, not Uber Freight.
-Eligibility for this offer is determined by Uber Freight, and not all carriers will be eligible.
-Terms and conditions for this offer are available [here](https://www.samsara.com/page/uber).
-
-### Navistar Fleet Charge
-
-This unique Navistar Fleet Charge credit card and maintenance program offers carriers 20%–50% savings off the cost of parts when used at qualified International Trucks locations compared with standard retail parts prices.
-All brands, all makes, all fleets and sizes are included.
-Savings vary based on fleet size and maintenance needs.
-
-The Fleet Charge program is a credit card that requires a credit application with Navistar, is administered by Navistar, and is subject to terms between the cardholder and Navistar.
-
-This program is available to eligible carriers and their approved individual cardholders.
-In order to be eligible for this program, a carrier must have booked and completed at least one load on the Uber Freight app or one Uber Freight load using a Powerloop trailer.
-
-### International Truck Purchase Program
-
-#### *Used Truck Purchase Program*
-
-Receive a rebate of up to $4,000 on a used truck (in addition to the best offer you can negotiate) purchased at your local International Used Truck Center.
-Savings vary depending on the retail value of the truck purchased.
-
-#### *Terms for the Used Truck Purchase Program*
-
-The discount or rebate amount varies based on truck model, customization, and other factors.
-These discounts and rebates are offered to eligible carriers by International Trucks, and all transactions are subject to terms between the carrier and International Trucks.
-
-This program is available to eligible carriers.
-In order to be eligible for this program, a carrier must have booked and completed at least one load on the Uber Freight app or one Uber Freight load using a Powerloop trailer.
-
-### Ryder Trucks Purchase Program
-
-#### *Used Truck Purchase Program*
-
-Receive a discount of up to 5% off Ryder’s selection of pre-owned trucks and trailers.
-
-#### *Terms for the Used Truck Purchase Program*
-
-Savings will vary depending on the retail value of the vehicle purchased, mileage, and other factors.
-These discounts are offered to eligible carriers by Ryder, and all transactions are subject to terms between the carrier and Ryder.
-
-This program is available to eligible carriers.
-In order to become eligible for this program, a carrier must have booked and completed at least one load on the Uber Freight app or one Uber Freight load using a Powerloop trailer.
-
-### Stride Health Program
-
-Stride can help drivers and dispatchers of carriers using Uber Freight find health, vision and dental insurance.
-
-This program is available to eligible carriers and their drivers and dispatchers.
-In order to be eligible for this program, a carrier must have signed up as a carrier with Uber Freight.
-The Stride Health program is administered by Stride Health and is subject to terms and conditions between Stride Health and the owner-operator, driver and/or dispatcher.
-Terms and conditions for this offer are available [here](https://uberfreight.stridehealth.com/).
-
-## Return to Legal Hub
 
 == doc: uber-freight-quick-pay-terms ==
-title: Uber Freight Quick Pay Terms
---
-
-
-== doc: uber-freight-shipper-dashboard-terms ==
-title: **Uber Freight Shipping Platform Terms and Conditions of Service**
+title: **Uber Freight Quick Pay Terms and Conditions**
 --
 Select jurisdiction:
 
@@ -15935,358 +15414,30 @@ Select language:
 
 English
 
-Last modified: 10/6/2025
+Last modified: 1/28/2025
 
-# **Uber Freight Shipping Platform Terms and Conditions of Service**
+# **Uber Freight Quick Pay Terms and Conditions**
 
-These Uber Freight Shipping Platform Terms and Conditions of Service, together with the[Uber Freight Privacy Notice](https://www.uberfreight.com/uber-freight-legal/privacy-policy/) incorporated by reference below (collectively, this “Agreement”) are entered into by and between the company accepting this Agreement (“Customer”) and Uber Freight LLC, a Delaware limited liability company (“Uber Freight”). Capitalized terms used herein shall have the meaning ascribed to them in this Agreement.
+Uber Freight Quick Pay provides contracted motor carriers (“Carriers”) with the ability to choose to receive compensation for completed Specified Shipments (defined below) faster than the standard contractual payment period in exchange for agreeing to a discount to the contractually agreed compensation amount (the “Quick Pay Program”).
 
-This Agreement sets forth the terms under which a Customer may utilize (i) Uber Freight’s online (including website and/or mobile application based) shipping platform located at[https://www.uber.com/freight/platform/](https://www.uber.com/freight/platform/) or such other location as it may be located in the future (the “Platform”) and (ii) the Uber Freight Service (including Uber Freight brokerage services requested or provided outside of the Platform). The “Uber Freight Service” is Uber Freight’s property brokerage services and other services, products and software offered by Uber Freight related to logistics or freight transportation.
-By accessing or using the Platform or the Uber Freight Service, Customer confirms its agreement to be bound by this Agreement.
-If Customer does not agree to the terms of this Agreement, Customer may not access or use the Platform or the Uber Freight Service.
-Customer’s use of the Platform and the Uber Freight Service is subject to this Agreement, as may be, amended, modified or updated by Uber Freight from time to time, effective upon posting of an updated version of this Agreement at the Platform (it being understood that this Agreement will be posted and publicly available[here](https://www.uber.com/legal/en/document/?name=uber-freight-shipper-dashboard-terms-and-conditions-of-service&country=united-states&lang=en)). Uber Freight will provide Customer notice of any such amendments, modifications or updates through the email Uber Freight has on file, through the Platform, or by updating the date at the top of these Uber Freight Shipping Platform Terms and Conditions of Service.
-Customer is responsible for updating contact information through the Platform and regularly reviewing the Platform and this Agreement for updates and information from Uber Freight.
-Continued use of the Platform or the Uber Freight Service after any such amendments, modifications or updates shall constitute Customer’s consent to such changes.
+By choosing to participate in the Quick Pay Program, Carrier expressly acknowledges and agrees to the following Quick Pay Program terms and conditions (these “Terms and Conditions”) that govern the Quick Pay Program:
 
-### 1. PROVISION OF SERVICES
+1. Election to Participate in Quick Pay. Carrier elects to participate in the Quick Pay Program solely with respect to shipments on the Uber Freight platform, which shipments have ten-digit load numbers starting with “UF-” (the “Specified Shipments”). The Specified Shipments do not include shipments on the McLeod platform, which shipments have seven-digit load numbers. Carrier expressly requests that Uber Freight US LLC, Uber Freight LLC and their brokerage affiliates (“Uber Freight”) make payment to Carrier of all amounts due to Carrier for the Specified Shipments pursuant to its broker-carrier agreement with Uber Freight (the “Carrier Agreement”) earlier than contractually required by the Carrier Agreement, as set forth below. Such early payment by Uber Freight will be made in exchange for a discount to the agreed compensation due to Carrier pursuant to the Carrier Agreement.
 
-#### 1.1 Access to Services.
+2. Discounted Amounts. Upon successful delivery of a Specified Shipment by Carrier and after Carrier provides the requested documents to confirm the satisfactory completion of Carrier’s responsibilities regarding the shipment as required under the Carrier Agreement, Uber Freight agrees to pay to Carrier the carrier rate amount confirmed by Uber Freight, less a discount of two and a half percent (2.5%) of such amount (the “Discounted Amount”). Uber Freight may determine to revise this discount rate from time to time, and will notify Carrier of any change to the discount rate in accordance with the notice requirements set forth in these Terms and Conditions.
 
-Uber Freight will establish a Customer corporate account that will enable Customer to access the Platform and the Uber Freight Service that may be offered there from time to time.
-Customer agrees to pay all applicable charges for the Uber Freight Service booked, tendered or otherwise purchased on the Platform, and Customer agrees that it is responsible for all charges incurred by Customer and any individual authorized by Customer to use the Platform (a “Customer User”).
+3. Quick Payments. Uber Freight will release payment of the Discounted Amount to Carrier within two (2) business days following Uber Freight’s receipt, review and approval of the required shipment documents from Carrier.
 
-#### 1.2 License.
+4. Changes to these Terms. Uber Freight may change or modify these Terms and Conditions, including by modifying the discount rate and resulting Discounted Amount, by providing Carrier with fifteen (15) days advance written notice of such modifications or changes (collectively, “Changes”). Written notice may be issued to Carrier via email to Carrier’s last known email address on file with Uber Freight, via registered mail to Carrier’s last known mailing address on file with Uber Freight, via Uber Freight’s mobile application or website, or otherwise as set forth in the Carrier Agreement. Any and all Changes to these Terms and Conditions made by Uber Freight will only apply prospectively from the expiration of the notice period notifying Carrier of the Changes.
 
-Subject to Customer’s compliance with the terms of this Agreement, Uber Freight grants Customer a limited, non-exclusive, non-sublicensable, revocable, non-transferable license to access and use the Platform solely in connection with using the Uber Freight Service.
-Any rights not expressly granted herein are reserved by Uber Freight and its licensors.
-
-#### 1.3 Restrictions.
-
-Customer agrees to, and to cause all Customer Users to, use the Uber Freight Service as set forth in this Agreement.
-Uber Freight reserves the right to suspend or terminate use of the Platform to Customer and/or any Customer Users for violations of this Agreement.
-Customer shall not, and shall not authorize others to: (a) remove any copyright, trademark or other proprietary notices from any portion of the Platform or the Uber Freight Service; (b) reproduce and/or otherwise use the Platform or any of the Platform content (“Content”) for the purpose of developing, training, testing, or improving artificial intelligence or machine learning algorithms or models, or any form of automated decision-making systems; (c) reproduce, modify, prepare derivative works based upon, distribute, license, lease, sell, resell, transfer, publicly display, publicly perform, transmit, stream, broadcast or otherwise exploit any portion of any of the Platform’s components (including software and code), Content or the Uber Freight Service except as expressly permitted by Uber Freight; (d) decompile, disassemble, reverse engineer or otherwise attempt to derive the source code or underlying technology, methodologies or algorithms of the Platform or any other Uber Freight technology, except to the extent allowed by applicable law; (e) link to, mirror or frame any portion of the Platform or the Uber Freight Service; (f) cause or launch any programs or scripts for the purpose of harvesting, scraping, indexing, surveying, downloading or otherwise data mining or extracting any portion of the Platform, Content, metadata or the Uber Freight Service or unduly burdening or hindering the operation and/or functionality of any aspect of the Platform or the Uber Freight Service; (g) attempt to gain unauthorized access to or impair any aspect of the Platform or the Uber Freight Service; (h) attempt to probe, scan, or text the vulnerability of the Platform or any related system or network or breach any privacy, security or authentication measures.
-
-### 2. ACCOUNT ADMINISTRATION
-
-#### 2.1 Customer Account.
-
-Customer shall be provided with access to its company account at the Platform.
-Uber Freight’s primary contact with Customer shall be by way of the responsible person at Customer who is identified by Customer to Uber Freight (“Administrator”). Uber Freight will inform the Administrator of Platform login credentials.
-The Platform will enable Customer to do one or more of the following (as may be available in the Platform from time to time): (a) build shipments and receive price quotes from Uber Freight for the Uber Freight Service, (b) tender a shipment to Uber Freight, another broker and/or a motor carrier and (c) view detailed shipment and shipment transportation information, which may include, without limitation, Customer User name together with request time and date, information about the cargo and shipment, the name and other identifying information of the motor carrier and motor carrier driver performing the transportation services, location information of the motor carrier and/or motor carrier driver performing the transportation services, information about the equipment being used by the motor carrier to provide the transportation services, shipment pick-up and delivery time and date, pick-up and delivery address and related facility information, pick-up and delivery facility contact persons and their contact information (which may include phone numbers and email addresses), Uber Freight personnel contact persons and their contact information (which may include phone numbers and email addresses), trip route, distance and duration, and the price charged by Uber Freight (collectively, “Platform Data”) and prepare and review activity reports including Platform Data.
-Customer agrees to use Platform Data solely for legitimate business purposes.
-Uber Freight reserves the right to add, remove and update features and functionality of the Platform at any time.
-
-#### 2.2 Administration.
-
-Customer may appoint Customer Users at its discretion.
-Customer agrees to (a) maintain all Platform login credentials in confidence, (b) only permit the Administrator and Customer Users to access the Platform, and (c) update all information of the Administrator and Customer Users as necessary to ensure that it is current, accurate, and complete.
-Customer shall limit access to Platform Data to only those Customer personnel who have a legitimate business need to access such Platform Data.
-Customer shall be responsible for all activity that occurs under its Platform login credentials.
-
-### 3. PRIVACY AND DATA SECURITY
-
-#### 3.1 Definition.
-
-“Personal Data” means any information that can reasonably relate to an identified or identifiable natural person (which may include certain Platform Data (as defined in Section 2.1)), or that may otherwise be considered “personal data”, “personal information” or equivalent terms under applicable law.
-Personal Data is subject to Uber Freight’s Privacy Notice, as may be modified or updated by Uber Freight from time to time, effective upon posting of an updated version of the Privacy Notice[here](https://www.uberfreight.com/uber-freight-legal/privacy-policy/) and by using the Platform, Customer hereby consents and agrees to the Privacy Notice.
-
-#### 3.2 Restrictions.
-
-Customer agrees that (a) any Personal Data obtained from Uber Freight shall be processed by Customer solely for legitimate business purposes and retained only so long as necessary, (b) access to Personal Data obtained from Uber Freight will be limited to Customer’s employees who have a legitimate business need to access such Personal Data, and (c) Customer will not disclose Personal Data obtained from Uber Freight to any third party, except as permitted under this Agreement or Uber Freight’s Privacy Notice.
-Platform Data (other than User Content (as defined below)) and any Personal Data obtained from Uber Freight will at all times remain the property of Uber Freight.
-Customer shall not rent or sell Personal Data obtained from Uber Freight for any purpose.
-Customer shall not use Personal Data obtained from Uber Freight in any way that (i) harms Uber Freight; (ii) harms third parties or (iii) violates applicable law.
-
-#### 3.3 Security.
-
-Customer agrees to implement appropriate legal, technical and organizational measures to protect Personal Data obtained from Uber Freight against unauthorized or unlawful processing and against unauthorized loss, destruction, damage, alteration, or disclosure, as well as any breach or attempted breach of Customer security measures (“Information Security Incident”). Customer shall promptly notify Uber Freight in the event that Customer learns or has reason to believe that an Information Security Incident has occurred including at least: (1) the nature of the breach of security measures; (2) the types of potentially compromised Personal Data; (3) the duration and expected consequences of the Information Security Incident; and (4) any mitigation or remediation measures taken or planned in response to the Information Security Incident.
-Upon any such discovery, Customer will (a) take all reasonable steps to investigate, remediate, and mitigate the effects of the Information Security Incident, and (b) provide Uber Freight with assurances reasonably satisfactory to Uber Freight that such Information Security Incident will not recur.
-Additionally, if and to the extent any Information Security Incident occurs as a result of an act or omission of Customer, and if Uber Freight determines that notices (whether in Uber Freight’s or Customer’s name) or other remedial measures are warranted, Customer will, at Uber Freight’s request and at Customer’s cost and expense, undertake the aforementioned remedial actions.
-
-#### 3.4 Standard Contractual Clauses.
-
-To the extent this Agreement involves Personal Data of residents of jurisdictions outside the United States, Customer agrees that the Standard Contractual Clauses, as required by Article 26(2) of Directive 95/46/EC shall apply, as well as Mexican laws and regulations for Personal Data protection including without limitation Mexico’s Data Protection Law.
-
-### 4. FEES AND PAYMENTS
-
-#### 4.1 Fees.
-
-In consideration of Uber Freight’s provision of the Uber Freight Service, Customer shall pay to Uber Freight all applicable charges and/or accessory fees (collectively, the “Fees”) without offset on the terms set forth below and in the Platform.
-
-#### 4.2 Payment Terms.
-
-Customer agrees to the following with respect to the Uber Freight Service: Customer will pay to Uber Freight the amount of any shipment booked, tendered, or otherwise purchased by Customer on the Platform or any other amounts otherwise agreed between the parties and, in addition, will pay to Uber Freight the accessorial rates set forth below when any accessorial event occurs on Customer shipments; any initial price quote is based on the shipment information provided by Customer, and if such shipment information is changed the price may change as well, and by using the Uber Freight Service for such shipment the Customer agrees to any such updated price; Customer will accept Uber Freight invoices via email or other electronic means; Customer will be liable for any expenses Uber Freight incurs in collecting past due payments; and Customer will accept electronic versions of proofs of delivery and other shipping documents.
-Except when Customer has provided credit card information in the Platform, Customer will pay Uber Freight all Fees by ACH within thirty days of the invoice date and Customer will email remittance details for each shipment to Uber Freight with each payment.
-If Customer has provided credit card information in the Platform, then Customer (i) is electing to pay by credit card, (ii) consents to an authorization hold being placed on Customer’s credit card at least thirty six (36) hours in advance of a scheduled pickup to cover the Fees that may be incurred, and (iii) agrees that Fees quoted on the Platform will be charged to Customer’s credit card when the motor carrier picks up the shipment and any additional Fees (i.e., accessorial events) that occur after pickup will be charged when Uber Freight issues an invoice for such Fees.
-While the authorization hold is in place, the funds will not be available for Customer’s use.
-If Customer cancels the shipment prior to the pickup date, Uber Freight will release the hold.
-After Uber Freight has released the hold on Customer’s payment card, the release of funds will be subject to Customer’s bank’s procedures and may not be available for immediate use.
-For Customers paying by ACH, the quoted base rate on spot loads includes a 2.75% discount that applies to payments by ACH (this discount does not apply to ‘contracted rate’ (or ‘locked rate’) loads).
-
-The accessorial rates are as follows for full truckload shipments arranged by Uber Freight from within the United States and its territories:
-
-- Detention is charged at $50 USD per hour after two hours of waiting time (up to a maximum of $250) at any loading or unloading facilities (including FCFS facilities) and charges will be rounded up to the nearest 15 minute increment;
-
-- Layover is charged at $250 USD per day;
-
-- Truck order not used (TONU) is charged at $150 USD for dry van and flatbed shipments and $200 USD for reefer shipments, if the load is not cancelled at least 24 hours prior to pickup;
-
-- Extra charges will apply to any unplanned route deviation, for charge amounts please email shipper-support@uber.com;
-
-- Driver assist rates are as follows: $75 USD for moving pallets and $75 USD for loading or unloading services up to 20,000 lbs (does not include equipment for loading or unloading services); and
-
-- Any other accessorial or similar charges (including late fees, trailer wash fees, TWIC escort fees, scale ticket costs, toll charges, pinwheeling costs, permit costs and lumper charges) that are incurred by the motor carrier or Uber Freight on the Customer’s shipment will be charged to and paid by Customer.
-
-The accessorial rates are as follows for full truckload shipments arranged by Uber Freight from within Canada:
-
-- Detention is charged at $67 CAD per hour after two hours of waiting time (up to a maximum of $335 CAD) and charges will be rounded up to the nearest 15 minute increment;
-
-- Layover is charged at $335 CAD per day;
-
-- Truck order not used (TONU) is charged at $200 CAD for dry van and flatbed shipments and $250 CAD for reefer shipments, if the load is not cancelled at least 24 hours prior to pickup;
-
-- Extra charges will apply to any unplanned route deviation, for charge amounts please email shipper-support@uber.com;
-
-- Driver assist rates are as follows: $67 CAD for moving pallets and $102 CAD for loading or unloading services up to 20,000 lbs (does not include equipment for loading or unloading services); and
-
-- Any other accessorial or similar charges (including late fees, trailer wash fees, TWIC escort fees, scale ticket costs, toll charges, pinwheeling costs, permit costs and lumper charges) that are incurred by the motor carrier or Uber Freight on the Customer’s shipment will be charged to and paid by Customer.
-
-#### 4.3 Payment Dispute.
-
-In order for Customer to dispute any invoice, Customer’ basis for the dispute must be reasonable and Customer must notify Uber Freight of the dispute in writing (including information regarding the amount of the invoice that is disputed and the basis for such dispute) within fifteen days of the invoice date by sending an email to AR-freight@uber.com.
-If Customer fails to notify Uber Freight of any invoice dispute within such fifteen-day period, Customer waives its right to dispute the invoice.
-Except when Customer has provided credit card information in the Platform, if Customer disputes a portion of an Uber Freight invoice within such fifteen-day period, Customer will pay (i) the undisputed portion of the invoice in accordance with the terms set forth in Section 4.2, and (ii) any disputed amount in accordance with the payment terms set forth in Section 4.2 within (x) thirty days of the original invoice date if Uber Freight determines not to issue a revised invoice and (y) within thirty days of the invoice date included in the new invoice if Uber Freight issues a revised invoice.
-If Customer has provided credit card information in the Platform and disputes a portion of an Uber Freight invoice within such fifteen-day period, Uber Freight will issue a credit applied to the Customer’s next invoice if Uber Freight issues a revised invoice as a result of Customer’s dispute.
-
-#### 4.4 Overpayment; Nonpayment.
-
-If at any time Customer inadvertently pays Uber Freight an amount that is more than the amount due, Uber Freight shall not be obligated to immediately return any such overpayment, but the amount or amounts otherwise payable for any prior or subsequent period or periods shall be reduced by such overpayment without any interest component being imputed on such overpayment.
-Refund of inadvertent payments in excess of the amount due may be requested, and shall be processed within 60 days if there are no other past due unpaid invoices.
-
-In addition to Uber Freight’s suspension and termination rights in Section 1.3, Uber Freight further reserves the right to pursue any and all remedies available to it under applicable law, including reporting Customer to applicable credit reporting agencies, in the event of any unpaid Fees hereunder.
-All late payments shall bear interest at 12% per annum or the maximum allowed by applicable law, if less than 12%.
-
-### 5. TERM AND TERMINATION
-
-#### 5.1 Term.
-
-This Agreement shall commence upon the earliest of Customer’s initial use of the Platform or acceptance of this Agreement and shall remain in effect until terminated as set forth herein (the “Term”).
-
-#### 5.2 Termination.
-
-Either party may terminate this Agreement with or without cause upon five (5) days’ advance written notice to the other party; provided that notwithstanding any such notice from Customer, this Agreement will remain effective and binding on Customer for so long as Customer accesses or uses the Platform or Uber Freight Service.
-Following termination of this Agreement, the terms of this Agreement will remain binding on the parties with respect to Uber Freight Services and other matters that occurred prior to termination.
-
-### 6. TRANSPORTATION AND OTHER PROVISIONS
-
-#### 6.1 General Terms.
-
-Uber Freight LLC is a federally licensed freight broker as defined by 49 USC §13102(2) under authority granted by the Federal Motor Carrier Safety Administration of the U.S. Department of Transportation.
-
-UBER FREIGHT IS NOT A MOTOR CARRIER.
-NO INTERPRETATION OF WRITTEN OR ORAL REMARKS IN ANY AGREEMENT OR DOCUMENT SHALL BE CONSTRUED TO IMPLY UBER FREIGHT IS A MOTOR CARRIER.
-
-A “motor carrier”, as used in this Agreement, means any motor carrier or trucking company, including a motor carrier as defined by 49 USC §13102(14) with authority issued by the federal and/or applicable state governments or a motor carrier with authority issued by any other applicable governmental authority.
-
-The motor carrier shall be solely responsible for (i) controlling the method, manner, and means of accomplishing the motor carrier’s services, (ii) the acts and omissions of each of its employees, agents, contractors, independent contractors, subcontractors and other service providers, (iii) complying with all laws and regulations applicable to the motor carrier, (iv) any cargo loss or damage in accordance with applicable United States federal law up to $100,000 per shipment and (v) completing the motor carrier transportation services in accordance with any pickup or delivery instructions.
-Uber Freight does not assume any liability or financial responsibility for property or cargo, including any loss, theft, damage or delayed delivery thereof.
-
-In addition, Uber Freight may tender loads sent to it by Customer to another broker, including an affiliate of Uber Freight, to arrange for transportation by a third-party motor carrier, in which case Customer agrees that the other broker will be responsible for the selection of the transporting motor carrier and Uber Freight will incur no liability that could derive from such selection.
-Inclusion of Uber Freight or the other broker’s name on the bill of lading shall be for the convenience of the parties only and will not affect Uber Freight’s or the other broker’s status as a property transportation broker.
-
-Customer agrees that (i) the amount Uber Freight pays to any motor carrier or any other brokers for transportation services is proprietary business information of Uber Freight that will not be provided to Customer, and Customer expressly waives any rights it may have under 49 CFR 371.3 to require such information from Uber Freight; (ii) Uber Freight may disclose information about the nature, kind, quantity, destination, consignee, routing of property and similar information relating to Customer’s shipments to motor carriers or other brokers using the Uber Freight Service and (iii) coverage of loads tendered to Uber Freight is dependent on carrier availability and Uber Freight will not have any liability if there are no available carriers for the requested service.
-
-Customer agrees that it will not tender to Uber Freight for brokerage or to any motor carrier engaged by Uber Freight in connection with this Agreement any cargo containing any (i) household goods; (ii) illegal goods; or (iii) garbage, refuse, or trash.
-Customer agrees not to use the Platform to tender any full truckload shipments containing any hazardous materials, chemicals, or dangerous goods (“Hazmat FTL Shipment(s)”). If Customer desires for Uber Freight to provide brokerage services for Hazmat FTL Shipments, Customer must contact Uber Freight outside of the Platform to tender the Hazmat FTL Shipment and provide all applicable instructions to an Uber Freight representative.
-Customer agrees that in the event any shipment it tenders or causes to be tendered to Broker is classified as hazardous materials by the U.S. Department of Transportation or a similar designation from another governmental authority, such goods when tendered shall be properly packaged, labeled and transportable under applicable rules, regulations, and laws of federal, state and local jurisdictions through which they are to be transported.
-Customer agrees any Hazmat FTL Shipments may be directed to an Uber Freight affiliate to broker and secure capacity with motor carriers that have appropriate qualifications to handle the shipment.
-Customer will defend, indemnify and hold harmless Uber Freight, Uber Freight US LLC and its affiliates, and the transporting motor carrier from any claims, penalties, fines, or other damages arising out of Customer’s failure to comply with the requirements described herein.
-
-Motor carriers are required to maintain at least $100,000 in cargo liability insurance.
-Uber Freight is not liable for any cargo loss or damage, and the motor carrier’s liability for any cargo loss or damage is capped at $100,000 per shipment.
-
-Customer agrees that Uber Freight may contact Customer and its personnel by telephone or text messages (including by an automatic telephone dialing system) at any of the phone numbers provided by Customer or Customer personnel in connection with the Uber Freight Service.
-Customer understands that it is not required to provide this consent as a condition of purchasing any property, goods or services.
-
-Customer acknowledges Uber Freight’s need to be able to freely use any feedback about the Uber Freight Service, the Platform, the Uber Freight app or any related services or technologies (e.g., improvements, fixes, errors, bugs, etc.) provided by Customer and to own any improvements to the Uber Freight Service, the Platform, the Uber Freight app or any related services or technologies made by using or incorporating such feedback (collectively “Feedback”). Accordingly, Customer hereby assigns to Uber Freight any rights Customer may have, including all intellectual property rights, in the Feedback and Uber Freight may exercise its ownership rights to such Feedback and intellectual property rights without compensation, attribution or accounting.
-Without additional consideration, Customer agrees to perform all acts reasonably necessary to perfect such rights in Uber Freight.
-
-Uber Freight may, in Uber Freight’s sole discretion, permit Customer from time to time to submit, upload, publish or otherwise make available to Uber Freight through the Platform or other Uber Freight Services textual, audio, visual or other content and information, including load information, commentary and feedback, ratings and reviews (including of carriers and facilities), initiation of support requests, and submission of entries for competitions and promotions ("User Content"). Any User Content provided by Customer remains Customer’s property.
-However, by providing User Content to Uber Freight, Customer grants Uber Freight a worldwide, perpetual, irrevocable, transferable, royalty-free license, with the right to sublicense, to use, copy, modify, create derivative works of, distribute, publicly display, publicly perform, and otherwise exploit in any manner such User Content in all formats and distribution channels now known or hereafter devised, without further notice to or consent from Customer, and without the requirement of payment to Customer or any other person or entity.
-
-Customer represents and warrants that: (i) Customer either is the sole and exclusive owner of all User Content or Customer has all rights, licenses, consents and releases necessary to grant Uber Freight the license to the User Content as set forth above; and (ii) neither the User Content, nor Customer’s submission, uploading, publishing or otherwise making available of such User Content, nor Uber Freight’s use of the User Content as permitted herein will infringe, misappropriate or violate a third party's intellectual property or proprietary rights, or rights of publicity or privacy, or result in the violation of any applicable law or regulation.
-
-Customer agrees to not provide User Content that is defamatory, libelous, hateful, violent, obscene, pornographic, unlawful, or otherwise offensive, as determined by Uber Freight in its sole discretion, whether or not such material may be protected by law.
-Uber Freight may, but shall not be obligated to, review, monitor, or remove User Content, at Uber Freight’s sole discretion and at any time and for any reason, without notice to Customer.
-
-#### 6.2 Less-than-truckload Shipments.
-
-In addition to the other terms in this Agreement, the terms below in this Section 6.2 will also apply to any and all of Customer’s less-than-truckload (“LTL”) shipments.
-
-Customer agrees that its LTL shipments will be managed by Blue-Grace Logistics LLC (“BG”) and Uber Freight and that Customer may access LTL services via online electronic platforms provided by Uber Freight and/or BG, and Customer will be responsible for all charges and services ordered in such platforms.
-To facilitate LTL services, Uber Freight, on behalf of Customer, will use Customer’s information to create an account on BG’s systems.
-Customer will pay Uber Freight for all LTL shipments as set forth in this Agreement.
-
-BG guarantees the integrity of the rates, with exception to reclassification, shipment reweighs and accessorial charges.
-BG is a federally licensed freight broker as defined by 49 USC §13102(2) under authority granted by the FMCSA.
-BG is not acting as a motor carrier.
-Customer agrees that (i) neither BG nor Uber Freight shall have any liability for claims for cargo loss, damage, destruction or delay; (ii) motor carriers may limit their liability with respect to claims for cargo loss, damage, destruction or delay; and (iii) accessorial charges are subject to motor carrier’s tariff.
-Neither BG nor Uber Freight will be responsible for any freight claims that are denied for any reason by the performing motor carrier.
-In the event Customer has a claim for cargo loss or damage for an LTL shipment, Customer may file the claim through Uber Freight and Uber Freight will facilitate the claim with the motor carrier.
-BG’s complete terms and conditions are located at[www.mybluegrace.com/bluegracetnc](http://www.mybluegrace.com/bluegracetnc) (hyperlinked) and Customer acknowledges that they have read and agree to such.
-
-Any insurance coverage for LTL shipments that may be purchased through the Platform by Customer is provided by Redkik, Inc (and not by Uber Freight). UBER FREIGHT IS NOT AN INSURANCE PRODUCER.
-NO INTERPRETATION OF WRITTEN OR ORAL REMARKS IN ANY AGREEMENT OR DOCUMENT SHALL BE CONSTRUED TO IMPLY UBER FREIGHT IS AN INSURANCE PRODUCER.
-
-Freight class estimates are Uber Freight’s recommended freight class based on the shipment’s density only.
-The shipment’s freight class may differ from Uber Freight’s recommendation based on the handling, stability, and liability characteristics of Customer’s shipment.
-Freight class estimates are provided as a convenience only.
-Use of any recommended freight class estimates is at Customer’s own risk.
-
-#### 6.3 Intermodal Brokerage Services.
-
-In addition to the other terms in this Agreement, the terms in this Section 6.3 will also apply to any and all of Customer’s intermodal shipments in the United States and cross border between the United States and Mexico.
-Customer agrees any intermodal shipments will be directed to Broker’s affiliate, Celtic International, LLC, to broker and secure capacity with rail carriers that have appropriate qualifications to handle the shipment, it being understood that Celtic will solely broker any intermodal shipments under this Agreement.
-
-The liability of the rail transportation provider for claims for cargo loss or damage on intermodal shipments (each, a “Covered IM Shipment” and each such claim, a “IM Cargo Claim”) will be determined and processed pursuant to 49 CFR Part 1005 et seq., as modified by the circulars, tariffs, directories, agreements, rules and/or policies governing intermodal transportation published by such rail carrier in effect at the time of the shipment (collectively, “Rail Circulars”). Customer will provide Celtic with prompt written notice of any IM Cargo Claim and will provide Celtic with full IM Cargo Claim information within 15 days of the scheduled drop-off date.
-Celtic will file the IM Cargo Claim against the rail transportation provider.
-
-For shipments for which Uber Freight or Celtic arranges transportation with third-party motor carriers to and from the Customer’s facilities to the rail transportation provider’s facilities, the terms and conditions of Section 6.1 will govern liability for cargo loss or damage when the shipment is in the custody and control of such motor carriers, and the terms and conditions of this Section 6.3 will apply when the shipment is in the custody and control of the rail transportation provider.
-For shipments for which the rail transportation provider handles the movement of the shipment point-to-point from the Customer’s facilities, including drayage to and from the railroad, the terms and conditions of this Section 6.3 will govern liability for cargo loss or damage throughout the movement of the shipment.
-
-Notwithstanding anything herein to the contrary, the maximum liability of the rail transportation provider for any IM Cargo Claim is capped at the maximum amount payable for the relevant IM Cargo Claim under the applicable Rail Circulars.
-Each IM Cargo Claim must be for at least $250 USD to be accepted.
-
-The accessorial rates are as follows for full intermodal shipments arranged by Celtic:
-
-- Layover is charged at $500 USD when the shipper or receiver required the Carrier to layover to accommodate their schedule;
-
-- Truck order not used (TONU) is charged at $250 USD plus fuel surcharge;
-
-- Vehicle order not used is charged at $250 USD plus fuel surcharge;
-
-- Hazardous Materials rates are $350 USD. If hazardous is indicated on request for quote, the rate will be included in the rate.
-
-- Driver assist rates are $100 USD per hour with no free time included. Prearranged prior to delivery;
-
-- Lumper Service will be charged to and paid by Customer at cost plus $25 USD administrative fee. Required must be identified on tender;
-
-- Out of route mileage will be charged at $2 USD per miles calculated using PC Miler Practical City 22;
-
-- Protective Services is not offered unless indicated on request for quote and identified on load tender;
-
-- Yard pulls made to minimize storage impact will be charged to and paid by Customer at cost plus $25 USD, if available. Customer will be charged $50 USD per day for storage costs after the yard pull;
-
-- Any reconsignment to any location other than the location on the original tender is charged at cost plus $50 USD;
-
-- Scale service is charged at stop-off cost plus $25 USD for each scale performed as requested on the tender. Cost includes power detention. Celtic will only scale loads at Customer’s request. Fines and delay are Customer’s responsibility; and
-
-- Any other accessorial or similar charges that are incurred by the motor carrier or Uber Freight on the Customer’s shipment will be charged to and paid by Customer.
-
-Customer agrees not to use the Platform to tender any intermodal shipments (i) valued higher than $100,000 USD or (ii) containing any hazardous materials, chemicals, or dangerous goods (“Hazmat IM Shipment(s)”). If Customer desires for Celtic to provide brokerage services for Hazmat IM Shipments, Customer must contact Celtic outside the Platform to tender the Hazmat IM Shipment and provide all applicable instructions to a Celtic representative.
-Customer agrees that in the event any shipment it tenders or causes to be tendered to Celtic is classified as hazardous materials by the U.S. Department of Transportation or a similar designation from another governmental authority, such goods when tendered shall be properly packaged, labeled and transportable under applicable rules, regulations, and laws of federal, state and local jurisdictions through which they are to be transported.
-Customer will defend, indemnify and hold harmless Uber Freight, Celtic and their affiliates, and the transporting motor carrier from any claims, penalties, fines, or other damages arising out of Customer’s failure to comply with the requirements described herein.
-
-#### 6.4 U.S. / Mexico Cross-Border Brokerage Services.
-
-In addition to the other terms in this Agreement, the terms below in this Section 6.4 will also apply to Customer’s cross border shipments between the United States and Mexico.
-If there is any conflict with other parts of this Agreement, Section 6.4 will control.
-
-With respect to cross-border shipments between the United States and Mexico, Customer agrees (i) that Customer’s shipments will be managed by Uber Freight’s affiliate, Transplace Mexico, LLC; and (ii) Transplace Mexico, LLC shall be solely liable to Customer with respect to such service, and no joint and several liability between or among Uber Freight LLC and Transplace Mexico, LLC shall be created under this Agreement.
-Transplace Mexico, LLC is an intended third-party beneficiary of this Agreement.
-
-Transplace Mexico, LLC does not assume any liability or financial responsibility for property or cargo, including any loss, theft, damage or delayed delivery thereof..
-
-### 7. WARRANTY AND DISCLAIMER OF LIABILITY
-
-#### 7.1 Mutual Warranties.
-
-Each party represents and warrants that: (a) such party has the full right, power and authority to enter into this Agreement; and (b) such party’s acceptance of this Agreement, as well as such party’s performance of the obligations set forth in this Agreement, does not and will not violate any other agreement to which such party is a party.
-
-#### 7.2 Customer Warranties.
-
-Customer represents and warrants that: (a) Customer has all rights and permissions necessary to provide Uber Freight with any information provided to Uber Freight hereunder in connection with the Uber Freight Service; (b) Customer is in compliance, and shall remain in compliance during the term of this Agreement, with all applicable local, city, municipal, provincial, state, federal, national, and international laws, rules and regulations; and (c) Customer has all necessary consents and authorizations from its customers (or other parties as applicable) to tender shipments tendered under this Agreement.
-Customer agrees to defend and indemnify Uber Freight and its affiliates against any claim relating to a breach or alleged breach of this Section 7.2 and against any claim asserted against Uber Freight or its affiliates by a customer of Customer that relates to any shipment tendered by Customer hereunder; provided that if Uber Freight reasonably determines that Customer is not diligently defending any such claim, Uber Freight may defend the claim with outside counsel of its choosing at the expense of Customer.
-
-#### 7.3 Disclaimer of Warranties.
-
-EXCEPT AS EXPRESSLY PROVIDED HEREIN, UBER FREIGHT PROVIDES THE UBER FREIGHT SERVICE “AS IS” AND WITHOUT WARRANTY.
-UBER FREIGHT DOES NOT WARRANT THAT THE FUNCTIONS AND INFORMATION CONTAINED IN THE PLATFORM OR UBER FREIGHT SERVICE WILL MEET CUSTOMER’S REQUIREMENTS OR THAT THE OPERATION OF THE PLATFORM OR UBER FREIGHT SERVICE OR INFORMATION PROVIDED THEREIN WILL BE UNINTERRUPTED OR ERROR FREE.
-UBER FREIGHT HEREBY DISCLAIMS ALL OTHER WARRANTIES WITH RESPECT TO THIS AGREEMENT, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, (A) ANY IMPLIED OR STATUTORY WARRANTIES COVERING THE UBER FREIGHT SERVICE AND (B) ANY IMPLIED WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT OR FITNESS FOR A PARTICULAR PURPOSE.
-
-### 8. LIMITATIONS
-
-#### 8.1 LIMITATIONS OF LIABILITY
-
-IN NO EVENT SHALL UBER FREIGHT OR CUSTOMER BE LIABLE FOR ANY INDIRECT, PUNITIVE, INCIDENTAL, EXEMPLARY, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF BUSINESS OR PROFITS, SUFFERED BY THE OTHER PARTY OR ANY THIRD PARTY ARISING OUT OF THIS AGREEMENT, WHETHER BASED ON CONTRACT, TORT OR ANY OTHER LEGAL THEORY, EVEN IF UBER FREIGHT OR CUSTOMER (OR THEIR AGENTS) HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-IN NO EVENT SHALL EITHER PARTY BE LIABLE UNDER THIS AGREEMENT FOR ANY DIRECT DAMAGES IN AN AMOUNT EXCEEDING TWENTY THOUSAND DOLLARS.
-THE LIMITATIONS SET FORTH IN THIS SECTION 8.1 WILL NOT APPLY TO FEES OWED BY CUSTOMER TO UBER FREIGHT, SECTIONS 4.2, 7.2 AND 10.9, OR TO FRAUD OR WILLFUL CRIMINAL ACTS.
-
-#### 8.2 CUSTOMER TIME LIMITATION TO BRING ACTION
-
-REGARDLESS OF ANY OTHER STATUTE OF LIMITATIONS PROVIDED UNDER APPLICABLE LAW, NO CLAIM, LITIGATION OR ACTION OF ANY KIND, REGARDLESS OF FORM, ARISING FROM OR PERTAINING TO THIS AGREEMENT AND/OR THE UBER FREIGHT SERVICE MAY BE BROUGHT BY CUSTOMER AGAINST UBER FREIGHT MORE THAN TWO YEARS AFTER THE OCCURRENCE OF THE CIRCUMSTANCES UNDERLYING SUCH CLAIM, LITIGATION OR ACTION.
-
-### 9. PROPRIETARY RIGHTS.
-
-#### 9.1 Publicity.
-
-Customer consents to Uber Freight identifying Customer as a customer of Uber Freight in any publicity, press activities, marketing or other public relations and grants Uber Freight and its affiliates permission to use the name and logo of Customer in connection therewith.
-
-#### 9.2 Ownership.
-
-Uber Freight and its affiliates are and shall remain the owners of all right, title and interest in and to the Uber Freight Service, the Platform and its other products and technologies including any updates, enhancements and new versions thereof, and all related documentation and materials provided or available to Customer or Customer Users in connection with this Agreement.
-
-### 10. GENERAL CONDITIONS
-
-#### 10.1 Governing Law.
-
-Except to the extent governed by applicable United States federal law, this Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to its choice or conflict of laws provisions.
-
-#### 10.2 Entire Agreement.
-
-This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all other agreements and understandings, both written and oral, between the parties with respect to the subject matter hereof; provided that if Customer and Uber Freight are parties to one or more written and fully executed shipper-broker agreements or other services agreements (each, a “Separate Agreement”), then, except for the terms relating to LTL shipments in Section 6 which will apply to all LTL shipments, to the extent this Agreement conflicts with or lacks provisions of the Separate Agreement, such provisions of the Separate Agreement will apply in addition to the non-conflicting provisions of this Agreement.
-
-#### 10.3 Force Majeure.
-
-Nonperformance of either party under this Agreement shall be excused to the extent and during the period that performance is rendered impossible by strike, fire, flood, earthquakes, weather conditions, war, acts of terrorism, governmental acts or orders or restrictions, local or national disruptions to transportation networks or operations, fuel shortages, violent theft or any other reason where failure to perform is beyond the reasonable control and not caused by the negligence of the non-performing party.
-This Section 10.3 does not apply to Customer’s obligation to pay Fees under this Agreement.
-
-#### 10.4 Severability.
-
-If any provision or provisions of this Agreement shall be held to be invalid, illegal or unenforceable, the validity, legality and enforceability of the remaining provisions shall not in any way be affected or impaired thereby.
-
-#### 10.5 Assignment.
-
-This Agreement is not transferable and may not be assigned by Customer, in whole or in part, without the prior written consent of Uber Freight.
-Subject to the foregoing, this Agreement shall be binding upon all successors and assigns of a party.
-
-#### 10.6 Attorney’s Fees.
-
-In any litigation between the parties, the non-prevailing party shall pay the prevailing party the prevailing party’s reasonable attorney fees and all other costs of proceedings incurred in enforcing this Agreement.
-
-#### 10.7 Headings.
-
-Section headings are for convenience only and shall not be considered in the interpretation of this Agreement.
-
-#### 10.8 Independent Enterprises.
-
-Uber Freight and Customer are and shall remain independent business enterprises.
-Neither party is the representative or agent of the other and neither party shall have any power to assume any obligations on behalf of the other.
-Customer hereby represents that the individual accepting this Agreement is authorized by Customer to bind, and does hereby bind, Customer to the terms hereof.
-This Agreement does not create a joint venture, joint enterprise or partnership between the parties.
-
-#### 10.9 Confidentiality.
-
-Customer agrees to hold in confidence any confidential and proprietary information of Uber Freight that it becomes aware of in connection with the Uber Freight Service.
-
-#### 10.10 Choice of Language.
-
-It is the express wish of the parties that these terms and conditions be drawn up in English.
-Il est de la volonté expresse des parties que ces modalités et conditions soient rédigées et signées en anglais.
-These terms may be translated into other languages.
-In the event of a difference in interpretation between the English version of these terms and another version, the English version shall prevail.
+5. Transitioning Onto or Off of Quick Pay. Instituting payment to Carrier within the Quick Pay Program and the first issuance of the initial payment under the Quick Pay Program to Carrier may take up to five (5) business days from the receipt by Uber Freight of Carrier’s election to participate in the Quick Pay Program. If Carrier later opts out of the Quick Pay Program as described below, Uber Freight may take up to five (5) business days to transition Carrier to standard contractual payment terms. To opt out of the Quick Pay Program, Carrier may email Uber Freight at quickpay@uberfreight.com or opt out via the Uber Freight mobile application or website if such functionality is available. For the avoidance of doubt, if Carrier disagrees with any Changes or otherwise wants to opt out of the Quick Pay Program at any time, Carrier may stop its participation in the Quick Pay Program subject to the transition period described above.
 
 ## Return to Legal Hub
+
+== doc: uber-freight-shipper-dashboard-terms ==
+title: Uber Freight Shipper Dashboard Terms
+--
+
 
 == doc: uber-freight-shipper-platform-discount-promotion-terms ==
 title: Uber Freight Shipper Platform Discount Promotion Terms
@@ -16477,151 +15628,9 @@ Uber Health agrees to:
 ## Return to Legal Hub
 
 == doc: uber-health-dashboard-product-addendum ==
-title: **Uber Health Dashboard Product Addendum to the Uber Health General Terms and Conditions - United States of America**
+title: Uber Health Dashboard Product Addendum
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 11/12/2026
-
-# **Uber Health Dashboard Product Addendum to the Uber Health General Terms and Conditions - United States of America**
-
-This Uber Health Dashboard Product Addendum (the “**Dashboard Addendum**”) to the Uber Health General Terms and Conditions (the “**General Terms**” or “**Terms**”) is entered into by and between the company identified within the Uber Health sign-up process (“Company”) and Uber Health, LLC, a Delaware corporation (“**Uber Health**”). This Product Addendum sets forth the terms and conditions upon which Company may use the Health Dashboard.
-Undefined, capitalized terms used herein shall have the meaning ascribed to them in the General Terms.
-In the event of any conflict between the terms of the General Terms and this Product Addendum, the terms of this Product Addendum shall govern.
-Company’s use of the Health Dashboard is subject to this Product Addendum, as may be modified or updated by Uber Health as set forth in the General Terms.
-
-### 1. DEFINITIONS.
-
-The following terms, as may be used only in this Dashboard Addendum, shall have the meanings set forth below:
-
-**“Access Link”**means a unique link, via SMS or otherwise, sent to a Company User to enable Self Booking under the Company’s health benefits program.
-
-**“Company User”**means any individual for whom Company requests the Uber Service or any individual identified by Company as eligible for Self Booking.
-
-“**Eligibility and Benefits**” means, for the purposes of this Dashboard Addendum, the functionality allowing Company to self track Company User’s Uber Service allowance via the Health Dashboard.
-
-**“Guest User”**means a Company User who either (i) does not have an active Uber Rider Account, or (ii) who has not otherwise accepted the End User Terms.
-
-“**Health Dashboard**” means the browser-based online Health Product that, in connection with Uber Health’s or its Affiliates’ technology systems, enables Company to request trips on behalf of Company’s clients, customers, employees, patients, and/or other individuals.
-
-**“Item Delivery”**means an Uber Service that, in connection with Uber’s technology systems, enables Company to request delivery services from third party providers of such services (**“Service Providers”**) through the Health Dashboard. Item Delivery is currently branded “Uber Connect” in the Health Dashboard, which name is subject to change at Uber Health’s discretion.
-
-“**Number of Rides Benefit**” means a benefit plan created by Company using Eligibility and Benefits which establishes an Uber Service allowance based on a maximum number of rides allowed per Company User.
-
-“**Self Booking”**means the Uber Health feature that enables certain Company Users, who receive and accept the Access Link, to request the Uber Service directly using the Uber App, rather than through a Coordinator using the Dashboard.
-
-“**Spend Benefit**” means a benefit plan created by Company using Eligibility and Benefits which establishes an Uber Service allowance based on a maximum dollar amount allowed per Company User.
-
-### 2. PROVISION OF SERVICES TO COMPANY.
-
-**2.1. Access to Services.**Upon execution of this Dashboard Addendum, Uber Health will enable Company to access and use the Health Dashboard and the Admin Portal. The Health Dashboard will enable Company to (a) view Trip Data, (b) prepare and review activity reports using such Trip Data, (c) review and manage payments, (d) review and manage Monthly Statements (e) request trips on behalf of Company Users, (f) when permitted at Uber Health’s sole discretion, request deliveries in geographic locations within the United States of America where Item Delivery is available (**“Territory”**), and (g) utilize Eligibility and Benefits in the Territory which includes Self Booking, when available.
-
-**2.2. Company User Data.**Prior to requesting the Uber Service on behalf of any Company User, Company shall obtain from the Company User and submit to Uber Health the following information with respect to such Company User: (a) first and last name, (b) active telephone number, (c) pick-up and drop-off location, and (d) pick-up time and other optional trip related data (e.g., billing code, trip purpose, and message to Drivers) (collectively, “**Company User Data**”). Company shall ensure that all Company User Data provided to Uber Health is accurate and complete, and Uber Health shall not be liable to Company, any Company User or any other party with respect to inaccurate or incomplete Company User Data supplied to Uber Health by Company.
-
-**2.3. Contact.**Until Company has obtained a Company User’s legally-adequate consent pursuant to the Terms, or for any Company User who has opted out of receiving communications from Uber Health or its Affiliates, (a) Company shall be solely responsible for contacting, or facilitating contact with, such Company User; and (b) Uber Health shall have no responsibility for contacting or providing SMS or any messaging of any sort pursuant to this Dashboard Addendum to such Company User. Company may provide to Uber Health the name and phone number of a Designated Recipient in order for Uber Health to provide notifications regarding a Company User’s trip to such Designated Recipient, including via SMS. Uber Health shall not be liable to Company, any Company User, any Designated Recipients or any other party with respect to inaccurate or incomplete information supplied by Company related to any Designated Recipient.
-
-### 3. PAYMENTS.
-
-Company shall pay all Fees Uber Health assesses to Company for its use of the Health Dashboard in accordance with the Terms.
-
-### 4. ITEM DELIVERY TERMS.
-
-**4.1. Item Delivery Acknowledgements.**
-
-**4.1.1.**Company acknowledges that the availability of and Company’s access to Item Delivery is at Uber Health’s sole discretion and Uber Health may cease offering Item Delivery to Company at any time and for any reason.
-
-**4.1.2.**Company acknowledges that Company’s ability to obtain delivery services through the use of Item Delivery does not establish Uber Health or its Affiliates as a provider of transportation, logistics or delivery services or as a transportation carrier, and that all such transportation or logistics or delivery services are provided by independent third party contractors who are not employed by Uber Health or any of its Affiliates.
-
-**4.1.3.**Company expressly acknowledges and agrees that Uber Health and Service Providers are not common carriers. Uber Health and its Affiliates are acting solely as an administrative agent of Company to relay requests for delivery services on behalf of Company. As such, if Uber Health, its Affiliates or Service Providers are required to be common carriers in a particular state in order to provide, or to continue providing, Item Delivery, then Uber Health may terminate this Product Addendum with respect to that state upon five business days’ notice to Company and without any further responsibility or liability.
-
-**4.1.4.**Company acknowledges that Uber Health will have no liability to Company for any loss, damage, non-delivery, or delay in the delivery of items requested by Company for delivery, or any unexpected issues or changes made by Uber Health to Item Delivery in its discretion that could arise during Company’s use of Item Delivery. Uber Health does not take title to any items that are requested for delivery through Item Delivery. Company agrees that no bailment is created by Company’s use of Item Delivery, and Uber Health is not a bailee of goods.
-
-**4.2. Company Users and Item Delivery.**Prior to requesting a delivery through Item Delivery, Company shall collect and submit to Uber Health information about the primary third party sender(s) and/or recipient(s) of the items, including first and last name and active telephone number, in accordance with Section 2 of the Dashboard Addendum, and such individual(s) will be considered Company User(s).
-
-**4.3. Prohibited Items.**Company may not access Item Delivery to request delivery of any of the following prohibited items (“**Prohibited Items**”): (i) people and animals; (ii) illegal items; (iii) firearms, weapons, ammunition, and their parts; (iv) alcohol; (v) highly perishable food or beverages (e.g., raw meat or dairy products); (vi) any controlled substances on a Drug Enforcement Agency (DEA) schedule, and any controlled substance defined as such by the applicable state where delivery is requested; (vii) recreational drugs, drug paraphernalia, or tobacco products; (viii) money, gift cards, lottery tickets, or transferable securities; (ix) dangerous or hazardous items, including explosives, items that are poisonous or flammable (e.g., paints or adhesives containing a flammable liquid), substances and material identified in the Hazardous Materials Table in 49 CFR section 172.101, or material determined to be hazardous under 49 U.S.C. section 5103 et. seq. and transported in a quantity requiring placarding according to regulations prescribed under 49 CFR, Subtitle B, Chapter I, Subchapter C, hazardous waste (e.g., hypodermic needles), or medical waste; (x) stolen goods; (xi) fragile items; (xii) sexual aids or obscene or pornographic material; (xiii) livestock, regulated species (e.g., noxious weeds, prohibited seeds), or animal parts, bloods, or fluids; or (xiv) any items for which Company does not have permission or title to send.
-
-**4.4. Delivery Restrictions and Obligations.**
-
-**4.4.1.**The items requested for delivery by vehicle, together, per trip, (i) may not be greater than 30 pounds, and (ii) must fit comfortably in the trunk of a mid-size motor vehicle.The items requested for delivery by bike or scooter, to the extent available, together, per trip, (i) may not be greater than 15 pounds, and (ii) must fit comfortably in a backpack. Uber Health or its Affiliates may increase these weight limits by posting revised limits online or otherwise communicating the change to customers.
-
-**4.4.2.**Company must ensure that the items are prepared and packaged for safe delivery. Company is solely responsible for adequately packing any items against damage or temperature incursions. Company acknowledges that Service Providers shall not be responsible for packaging items.
-
-**4.4.3.**All pharmaceutical products or patient-specific healthcare items must be in opaque, tamper evident packaging, should not disclose any protected health information and should be unmarked or otherwise guard against in-transit losses.
-
-**4.4.4.**Company must ensure that items are readily available for pickup upon arrival of a Service Provider at the requested pick-up location.
-
-**4.4.5.**Company acknowledges that Service Providers are not responsible for leaving their vehicles or loading or unloading items from their vehicles unless otherwise agreed by Uber Health in writing.
-
-**4.4.6.**Unless otherwise agreed by Uber Health in writing, Company agrees to instruct the applicable personnel or Company Users at the pick-up and drop-off locations to meet the Service Provider at their vehicle and load or unload the items from the vehicle. Company agrees that it is responsible for communicating with applicable personnel or Company Users at the pick-up and drop-off locations to inform them of the Service Provider’s arrival in order to facilitate timely pick-ups and drop-offs.
-
-**4.4.7.**Company understands that Service Providers will not purchase items requested for delivery or accept payment on behalf of the recipient to the delivery.
-
-**4.4.8.**As between Uber Health and Company, Company will be responsible for all support to third party senders and recipients, including resolving any disputes or concerns from Company Users or Designated Recipients related to deliveries requested via use of Item Delivery.
-
-**4.4.9.**Company agrees that it will limit pick-up and drop-off locations for deliveries within the Territory. In addition, for pharmaceutical products, Company agrees that pick-up and drop-off locations will not cross state lines. Uber Health and its Affiliates prohibit Uber App users to use Item Delivery for peer-to-peer deliveries of pharmaceutical products. As such, Company acknowledges that Service Providers are instructed that pharmaceutical products are allowed only if either the pick-up or drop-off location is a business, such as a healthcare provider or a pharmacy.
-
-**4.4.10.**If Company uses Item Delivery to arrange delivery services and send food or beverages not otherwise prohibited by this Product Addendum, Company assumes full responsibility for such items after delivery, including any damage due to temperature sensitivity and/or tampering. Company further assumes full responsibility for chilling any perishables immediately upon delivery to help maintain the safety and quality of such items. To the extent required by applicable law, and only for the purpose of the expedited provision of items, food and beverage items are sold or delivered to third parties under Company’s retail and food delivery license privileges.
-
-**4.4.11.**Company acknowledges that Item Delivery does not enable signature collection or other proof of delivery. As such, Company agrees that it will not use Item Delivery for any items where such signature or proof of delivery is required, unless such requirements are temporarily suspended (e.g., by an insurance plan waiving signature or proof of delivery requirements for prescription pharmaceuticals during a public health emergency).
-
-**4.5.****Refusal or Rejection of Deliveries.**
-
-**4.5.1.**At a Service Provider’s sole discretion, a Service Provider may refuse to pick up or deliver the items, or cancel the delivery after acceptance for any reason; provided at all times, Service Providers must comply with Uber’s Community Guidelines.
-
-**4.5.2.**Company understands that if a Service Provider refuses to accept an item due to size or weight, or such item is a Prohibited Item, or because the Service Provider is asked to purchase such item, Company may be responsible for: (1) a cancellation fee; and (2) any Return Fees. Cancellation fees will be considered User Charges.
-
-**4.6. Delivery, Redelivery, and Undeliverable Packages.**
-
-**4.6.1.**If the Service Provider is not able to complete the delivery because, for example, the recipient is not at the delivery location to accept the delivery or the delivery otherwise cannot be completed according to Company’s drop-off instructions, the Service Provider may attempt to arrange for the return of the items to Company. Company acknowledges and agrees that Company may be charged for any costs associated with a delivery failure or a return delivery (**“Return Fees”**). Return Fees will be considered User Charges.
-
-**4.6.2.**For all pharmaceutical products, Company shall accept, or ensure that its pharmacy customers (if applicable) accept, any and all returns. For all other items, if the Service Provider is not able to return the items, Company acknowledges and agrees that the items may be left at the original pick-up location, an Uber Greenlight Hub (if available in the particular market), with local law enforcement or, provided Company sends the Service Provider written instruction via the Uber Service, at the delivery location. To the extent feasible and if requested by Company, Uber Health will also attempt to facilitate an exchange of the undelivered items between Company and the Service Provider. Company acknowledges and agrees that Company may be charged additional fees in connection with the return, redelivery or disposal of the items, which will also be considered Return Fees.
-
-### 5. ITEM DELIVERY WARRANTIES.
-
-**5.1.**In addition to the warranties set forth in the Terms, to the extent that items requested for delivery include prescription pharmaceuticals, over the counter pharmaceuticals, medical test kits, medical devices, food or beverages, Company’s representation and warranty in the Terms —that it is in compliance and shall remain in compliance with all applicable laws, rules and regulations—includes without limitation all laws, rules and regulations relating to its business, and if applicable, the services it provides to its customers, the delivery of items, and: (i) for pharmaceutical items, state pharmacy laws, the Controlled Substances Act, DEA requirements, time or temperature controls required for safety or government or commercial payor requirements, (ii) for food and beverages, laws governing health and safety, such as time or temperature controls required for food safety, and for (iii) medical test kits or other medical devices, FDA regulations and the requirements under applicable medical device registrations or emergency use authorizations.
-
-**5.2.**To the extent that items requested for delivery include food or beverages, Company additionally represents and warrants that: (1) all information about the items made available by Company relating to calorie count, ingredients, nutritional information, or allergen information, will at all times remain accurate and comply with applicable laws, rules, and regulations; (2) Company will package food and beverage items separately from potentially harmful products; and (3) if a third party has requested that Company include certain items, Company will not replace unavailable items with different items without the written consent of the third party.
-
-**5.3.**Company further represents and warrants that it will limit pick-up and drop-off locations for deliveries to within the Territory.
-
-### 6. INSURANCE.
-
-To the extent that Company is using Item Delivery for any pharmaceutical products, Company agrees to maintain Commercial General Liability (including contractual liability, personal and advertising injury and products and completed operations), Professional Errors and Omissions insurance, and if Customer is a pharmacy, then also Druggist Liability insurance in the following limits: one million dollars (US$1,000,000) per occurrence and two million dollars (US$2,000,000) in the aggregate for bodily injury and property damage.
-Company’s Commercial General Liability, Professional Errors and Omissions and Druggist Liability policies shall cover Uber Health as an additional insured.
-
-### 7. ELIGIBILITY AND BENEFITS DISCLAIMERS AND REPRESENTATIONS AND WARRANTIES.
-
-**7.1.**The availability of, and Company’s access to, Eligibility and Benefits is at Uber Health’s sole discretion and Uber Health may cease offering Eligibility and Benefits to Company at any time and for any reason.
-
-**7.3.**Eligibility and Benefits does not establish Uber Health or its Affiliates as a health insurer, healthcare clearinghouse, pharmacy benefit manager, benefits administrator, guarantor or any other type of healthcare entity.
-
-**7.4.**Company represents and warrants that: (a) Company is solely responsible for all information provided by Company for Eligibility and Benefits, including but not limited to setting and updating Uber Service allowance limits as well as Company User eligibility status; (b) Company is solely responsible for the payment of all Uber Services requested by Company regardless of whether Company User has exhausted their Uber Service allowance; (c) Company understands that: (i) for rides requested via the Health Dashboard, Eligibility and Benefits must fully cover the Uber Service (i.e. if only $5 are available and a ride costs $10 the full cost of the ride will be charged to Company outside of the Uber Service allowance), (ii) Rides, including scheduled rides, are subject to the current Uber Service allowance in place at the time of booking, and (iii) Company is solely responsible for any restrictions placed upon the Uber Service allowance including but not limited to location, duration, ride type, and cost limits.
-
-### 8. SELF BOOKING TERMS
-
-**8.1. Access Link.**Uber Health will send an Access Link to each Company User identified by Company in the Health Dashboard as eligible for Self Booking. The phone number provided by Company in the Health Dashboard will receive the Access Link. The Access Link can only be used by the Uber Rider Account tied to that phone number.
-
-**8.2. Benefit Utilization.**
-
-**8.2.1.**Rides scheduled via Self Booking count against the Company User’s applicable benefit limits (e.g., Number of Rides Benefit or Spend Benefit).
-
-**8.2.2.**Trip adjustments, cancellations, or post-trip fees (e.g., no-shows) will be deducted from a Spend Benefit but will not be deducted from a Number of Rides Benefit.
-
-**8.3. Fees and Payment Terms.**All applicable User Charges, including post-trip charges, cancellation fees, and overutilizations due to the actual User Charges exceeding the estimated fare at the time of the ride request, will be billed to the Company. Company agrees that Company is solely responsible for all User Charges incurred Company User via Self Booking.
-
-### 9. INDEMNIFICATION.
-
-**9.1.**Company acknowledges that it may elect to utilize the Health Dashboard to request the Uber Service for Guest Users. Any such election is at Company’s sole discretion, and Company therefore will, to the fullest extent permitted by law, indemnify, defend, and hold harmless Uber Health, its Affiliates, and their directors, officers, employees, consultants, agents, successors, and assigns from and against any and all liabilities, damages, losses, costs, and expenses (including reasonable outside attorney fees) with respect to any third-party Claim arising out of or related to the use of the Uber Service by any Guest User.
-
-**9.2.**In addition to Company’s indemnity obligations set forth above and under the Terms, Company will also indemnify, defend and hold harmless Uber Health, its Affiliates and its and their directors, officers, employees, consultants, agents, successors, and assigns from and against any and all claims, liabilities, damages, losses, costs and expenses (including reasonable outside attorney fees) with respect to any third party claim, suit, action or proceeding arising out of or related to: (a) the use of Item Delivery by any Company User or Designated Recipient; (b) any personal injury or damage to property arising from the items requested by Company for delivery; or (c) Company’s inclusion of a Prohibited Item.
-
-## Return to Legal Hub
 
 == doc: uber-health-general-terms ==
 title: Uber Health General Terms and Conditions - United States of America
@@ -17882,7 +16891,24 @@ TrueCar operates the TrueCar Auto Buying Program and Uber is not responsible for
 == doc: zero-tolerance-policy ==
 title: Zero Tolerance Policy
 --
+Select language:
 
+English
+
+Last modified: 5/19/2023
+
+# Zero Tolerance Policy
+
+Uber does not tolerate the use of alcohol or drugs by drivers using the Uber app.
+If you believe your driver may be under the influence of drugs or alcohol, please ask the driver to END THE TRIP IMMEDIATELY.
+Then exit the car and call 911.
+
+After the driver has ended the trip, please report any feedback directly in the app by tapping Help from the menu and selecting your issue.
+You can also get in contact by visiting [help.uber.com](https://help.uber.com/) or emailing [customercomplaints@uber.com](mailto:customercomplaints@uber.com).
+
+Read Uber's [Community Guidelines](https://www.uber.com/legal/en/document/?name=general-community-guidelines) to learn more about how Uber enforces this policy.
+
+## Return to Legal Hub
 
 == doc: zero-tolerance-policy-us ==
 title: **Zero Tolerance Policy**
