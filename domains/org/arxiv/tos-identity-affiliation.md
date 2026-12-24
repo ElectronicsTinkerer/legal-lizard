@@ -16,7 +16,7 @@ arXiv recommends a consistent representation of your name to aid search and disc
 
 Linking your ORCID to your arXiv account is recommended to connect your arXiv papers to your scholarly record.
 
-**[Link my arXiv account with ORCID](https://arxiv.org/user/confirm_orcid_id)**
+**[Link my arXiv account with ORCID](https://arxiv.org/user-account/link-orcid)**
 
 ### Has your name changed?
 
