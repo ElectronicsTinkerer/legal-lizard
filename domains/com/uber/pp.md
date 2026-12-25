@@ -7,7 +7,7 @@ We’re committed to keeping that trust.
 That starts with helping you understand our privacy practices.
 
 This notice describes the personal data (“data”) we collect, how it’s used and shared, and your choices regarding this data.
-We recommend that you read this along with our [privacy overview](https://www.uber.com/global/en/privacy/overview/), which highlights key points about our privacy practices.
+We recommend that you read this along with our [privacy overview](https://www.uber.com/us/en/privacy/overview/), which highlights key points about our privacy practices.
 
 To learn about how Uber’s pricing works, see Uber’s pricing process [here](https://www.uber.com/us/en/marketplace/pricing/).
 
@@ -168,7 +168,7 @@ Please contact us [here](https://help.uber.com/riders/article/submit-a-privacy-i
 
 3. **From other sources**
 
-**Please go [here](https://www.uber.com/global/en/privacy/overview/) for a summary of the data we collect and how we use it.**
+**Please go [here](https://www.uber.com/us/en/privacy/overview/) for a summary of the data we collect and how we use it.**
 
 Uber collects the following data:
 
