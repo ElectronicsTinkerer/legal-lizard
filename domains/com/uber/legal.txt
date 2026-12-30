@@ -2284,9 +2284,41 @@ Last updated: 08/19/20
 ## Return to Legal Hub
 
 == doc: dine-out-uber-cash-terms ==
-title: Dine Out Uber Cash Terms
+title: **Dine Out Uber Cash Terms and Conditions**
 --
+United States
 
+English
+
+Last modified: 8/7/2026
+
+## **Dine Out Uber Cash Terms and Conditions**
+
+## 
+
+Uber Eats users who receive a Dine Out offer of an Uber Cash award are eligible to receive Uber Cash after (1) dining at a participating restaurant either via a booking made in the Uber Eats app, or where applicable, by walking into the restaurant, and (2) uploading your receipt of the completed restaurant purchase within the Uber Eats app while physically at the restaurant (granting Uber Eats app access to your device’s location is required). OpenTable Experiences are excluded from this offer and are not eligible to earn Uber Cash.
+
+When dining at a participating restaurant on Uber Eats, the receipt may be submitted within 4 hours after the reservation time.
+After submitting your receipt, Uber will verify the receipt and, if approved, award Uber Cash to your wallet in the Uber Eats app.
+Uber Cash granted via this offer may be used on any future purchases on Uber or Uber Eats and expires 30 days after being awarded.
+Use of Uber Cash is subject to the[terms](https://www.uber.com/legal/en/document/?name=uber-cash-terms-of-use&country=united-states&lang=en); limitations on redemption may apply.
+Uber reserves the right to reject any receipt, withhold or revoke any offer or Uber Cash award, or disqualify any participant where Uber suspects fraud, abuse, or a violation of these Terms.
+For percentage-based offers calculated on the purchase total, the total is inclusive of taxes and fees, but excludes gratuity.
+
+A receipt may be uploaded to receive Uber Cash by only one diner; attempts by others in a dining party to submit the same receipt will be rejected.
+This Dine Out Uber Cash offer may be redeemed by each Uber user:
+
+- once per day;
+
+- up to three times per calendar week;
+
+- up to five times per calendar month; and
+
+- no more than three times at the same restaurant per calendar month.
+
+For more information on Dine Out Reservations, click[here](https://help.uber.com/en/ubereats/restaurants/article/dine-out-reservations-how-it-works?nodeId=75fc085a-a9e6-4e2b-b387-15962b6d1766). Offer subject to change or cancellation in Uber’s discretion at any time prior to an award of Uber Cash.
+
+## Return to Legal Hub
 
 == doc: driver-to-hero-data-sharing-policy ==
 title: **Which information does Uber share with your Hero?**
@@ -2432,43 +2464,9 @@ Users who submit false information to Uber or otherwise engage in fraudulent act
 ## Return to Legal Hub
 
 == doc: ev-data-sharing-terms ==
-title: Electric Vehicle Data Sharing Terms & Conditions
+title: Ev Data Sharing Terms
 --
-Select language:
 
-English
-
-Last modified: 2/10/2026
-
-# Electric Vehicle Data Sharing Terms & Conditions
-
-These Electric Vehicle Data Sharing Terms & Conditions supplement the Platform Access Agreement and all other contracts that govern your access to and use of the Uber Platform.
-By opting into electric vehicle (EV) data sharing, you authorize and consent to sharing your vehicle’s battery data with Uber so Uber can offer on-demand ride offers within your estimated available mileage range.
-You acknowledge that you have the necessary rights and licenses, consents, permissions, waivers and releases to share your EV’s battery data.
-
-Uber will periodically receive your EV’s estimated available battery range and use the data to offer eligible on-demand trips that are shorter than your estimated available remaining battery range.
-If Uber is unable to collect your estimated available battery range, you will receive on-demand ride offers as normal.
-
-Available battery range will vary based on your vehicle type and manufacturer’s range estimation functionality.
-In addition, range estimates depend on factors such as battery type and size, battery age, weather, speed of travel, idle time, city, acceleration, elevation, and use of vehicle features like air conditioner, heater, radio and heated or cooled seats, and many others.
-
-Uber is providing an estimated available mileage range that is an estimate based on the information we receive from your EV and internal data, and there may be a difference between your EV’s *estimated* range and *actual* travel range.
-Estimated available mileage ranges are estimates only and may not be accurate.
-You are encouraged to monitor your EV’s actual battery range before accepting trips.
-**By agreeing to these EV Battery Sharing Terms and Conditions, you understand that you may receive fewer trip offers or experience higher wait times between offers to account for eligible trips that meet your estimated available battery range.**
-
-Vehicle battery data sharing only applies to on-demand rides trips; it does not apply to Reserve or Eats trips.
-Only certain EVs are eligible.
-You can revoke future sharing at any time by disabling vehicle data sharing for all your vehicles (to disable, navigate to Menu > Vehicles > Connect your Vehicles).
-
-To enable these features and support their functionality and accuracy, Uber may work with third-party partners such as [Volteras](https://www.volteras.com/) and [Smartcar](https://smartcar.com/). In this context, Uber shares certain vehicle-related data, such as your VIN, with these partners and receives battery-related data in return.
-These partners process such data under their own privacy notices and in accordance with applicable data protection laws.
-
-Any electric vehicles you add in the future will be subject to the same data sharing and these terms.
-You can manage your connections and opt out of data sharing with these partners at any time.
-Uber will only receive and use the data as described in these terms.
-
-## Return to Legal Hub
 
 == doc: firearms-prohibition-policy ==
 title: **Uber Firearms Prohibition Policy**
@@ -3179,75 +3177,9 @@ We may provide a certification from our records custodian but are generally not 
 ## Return to Legal Hub
 
 == doc: home-currency-pricing-terms ==
-title: **Preferred Currency Pricing**
+title: Home Currency Pricing Terms
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 12/19/2026
-
-# **Preferred Currency Pricing**
-
-Uber’s Preferred Currency Pricing enables you to pay for charges for transportation services in your home currency when you are traveling abroad.
-
-Uber offers Preferred Currency Pricing in select locations; these terms apply when making use of Preferred Currency Pricing.
-
-When you are traveling in a market where Preferred Currency Pricing is available, Uber may automatically assign your home currency as your 'Preferred Currency' in your wallet.**“Preferred Currency”**refers to the currency selected in your wallet as the preferred currency for billing of transportation services offered on the Uber platform.
-If we are unable to determine your home currency or if you have not designated a Preferred Currency, trip fare prices will be displayed in the Local Currency and you will be charged in that currency.
-“**Local Currency**” refers to the currency of the location where you book the ride.
-You may change your Preferred Currency at any time by logging on to the Uber app and navigating to the ‘Preferred Currency’ settings in your wallet.
-Your updated preferences will apply on subsequent Uber rides.
-
-For all eligible rides, your fare will be displayed in your Preferred Currency.
-Unless otherwise stated herein or you opt out of Preferred Currency Pricing, you will view trip fare prices and will be charged in your Preferred Currency.**Use of Preferred Currency Pricing will be subject to a currency conversion fee equal to 1.5% of the Local Currency value of the total trip fare**(including all applicable taxes and fees as required by law and after application of any eligible discounts or promotions) (“**Conversion Fee**”). A lower Conversion Fee may apply in certain markets.The exchange rate applied to your total amount is based on rates provided by our financial partner.
-Uber does not set the exchange rate.
-The exchange rate will be displayed in the fare breakdown provided to you prior to booking and purchasing your ride.
-Preferred Currency is an optional feature and you always have the ability to opt out of paying in your Preferred Currency at checkout or selecting a different payment profile before booking your ride to avoid the Conversion Fee.
-
-For Reserve trips, the exchange rate applied to your trip fare is determined when your trip is completed, not at the time of booking, and the amount charged in your Preferred Currency may therefore differ from the estimate shown at booking.
-If a cancellation fee applies, the exchange rate will be applied at the time of cancellation.
-
-Your credit card issuer or bank may impose additional fees, which may increase the overall cost of your purchase.
-The Conversion Fee assessed by Uber will apply even if your credit card does not charge a foreign transaction fee.
-Please refer to your credit card’s applicable terms and conditions or contact your credit card issuer to learn more about fees that may apply to foreign transactions.
-Uber does not represent or guarantee that utilizing Preferred Currency Pricing will provide any cost savings over using your credit card’s currency conversion process.
-
-MAKE SURE YOU UNDERSTAND THE COSTS OF CURRENCY CONVERSION AS THEY MAY BE DIFFERENT DEPENDING ON WHETHER YOU SELECT YOUR HOME CURRENCY OR THE TRANSACTION CURRENCY.
-
-You will receive a receipt at the end of your trip with all charges (including the Conversion Fee) outlined in the Local Currency as well as in your Preferred Currency and in the regions where required, the relevant euro foreign exchange reference rates issued by the European Central Bank.
-
-Preferred Currency Pricing is available for select Uber rides only, and cannot be used for any other Uber products or services at this time.
-Preferred Currency Pricing may not be used with certain selected payment methods, including certain pre-paid travel cards and debit multi-currency cards.
-Uber Cash cannot be used in conjunction with Preferred Currency Pricing.
-
-For eligible business profile trips linked to an organization, the organization’s currency preference will apply.
-If your organization uses Preferred Currency Pricing, a conversion fee may be charged on all portions of the trip, including amounts you pay personally beyond your organization's coverage.
-Check your Wallet's 'Preferred Currency' settings to view details.
-
-Preferred Currency Pricing is offered only in supported countries and currencies.
-If you are booking a ride in a country where Preferred Currency Pricing is not supported, trip fares will be displayed in the Local Currency only (even if a Preferred Currency is designated in your wallet). For more information on Preferred Currency Pricing, visit our[Help Center](https://help.uber.com/riders/article/currency-preferences?nodeId=5516e136-de14-4b09-9db8-97e59c499201).
-
-Uber reserves the right to amend or cancel Preferred Currency Pricing at any time.
-Your continued use of Preferred Currency Pricing will indicate your acceptance of any amendment of these terms.
-
-Preferred Currency Pricing is a service provided by Uber B.V.
-in connection with transactions occurring in the Eurozone, the United Kingdom, Mexico, Colombia, and United Arab Emirates.
-Preferred Currency Pricing is made available by Uber Technologies Inc. for transactions occurring in the United States, by Uber International Technologies Corporation for transactions occurring in Canada, by Uber Japan K.K.
-for transactions occurring in Japan, and by Uber do Brasil Tecnologia Ltda for transactions occurring in Brazil.
-The place of supply and the VAT treatment are determined by your country of residence, in accordance with applicable tax laws.
-
-Except for services provided by Uber B.V.,**Uber does not provide FX services**.
-
-If you are outside Brazil and choose to pay in BRL as your Preferred Currency instead of the Local Currency, third-party payment and FX partners process the international payment and currency conversion through authorized financial institutions.
-Applicable Brazilian tax (IOF) is calculated upon currency conversion and may be charged separately by those partners, not Uber, in addition to the amount initially shown.
-Consistent with the disclosures provided to you and with your consent, Uber may collect and share your CPF with these partners to satisfy anti-money laundering and foreign exchange regulatory requirements (modifying your CPF may require re-confirmation).
-
-## Return to Legal Hub
 
 == doc: non-discrimination-policy ==
 title: **Uber Non-Discrimination Policy**
@@ -4228,112 +4160,9 @@ United States
 ## Return to Legal Hub
 
 == doc: pp-consumer-health-data ==
-title: Consumer Health Data Privacy Policy and Notice
+title: Pp Consumer Health Data
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 10/15/2025
-
-# Consumer Health Data Privacy Policy and Notice
-
-This Consumer Health Data Privacy Policy and Notice (“Policy”) describes Uber’s processing of consumer health data under Washington’s My Health My Data Act and Nevada’s Health Privacy Law.
-This Policy supplements the information regarding Uber’s processing of user personal data described in its [Privacy Notice](https://www.uber.com/legal/en/document/?name=privacy-notice&country=united-states&lang=en).
-
-### Consumer Health Data We Collect
-
-For purposes of this Policy, “consumer health data” (“CHD”) shall have the meaning set forth in Washington’s My Health My Data Act, which defines CHD as “personal information that is linked or reasonably linkable to a consumer and that identifies the consumer’s past, present, or future physical or mental health status.”
-
-This may include some personal data that Uber collects in connection with your use of our services, including:
-
-- Precise location information that could reasonably indicate your attempt to acquire or receive health services or supplies. For example, Uber collects precise location information from riders and/or drivers during trips, including those to hospitals or other locations where you could receive health-related services.
-
-- Usage of Uber services or features that may indicate information regarding your health or receipt of health services or supplies. For example, we may collect such information when you request trips in [wheelchair accessible vehicles](https://www.uber.com/us/en/ride/uberwav/), indicate your allergies when submitting food delivery requests to merchants, use in-app accessibility features that may indicate disabilities, or request wait-time fee waivers due to disabilities.
-
-- Information relating to deliveries of prescription drugs or other items that may relate to your health.
-
-- Photographs, including those which Uber may use to detect and prevent fraud.
-
-- Other information that may be used to infer or derive data related to individuals’ physical or mental health status.
-
-CHD does NOT include information that meets the definition of “protected health information” under the Health Insurance Portability and Accountability Act of 1996.
-
-### Sources of Consumer Health Data
-
-We collect personal data, which may include CHD, from the sources described in the ***The data we collect***section (Section III.A) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice). This includes collecting data:
-
-- When you submit it to Uber.
-
-- When you use Uber’s services. This includes collecting location data, and transaction data including the type of services requested or provided and trip or order details (such as date and time, requested pick-up and drop off addresses, distance traveled and items ordered).
-
-- From Uber account owners who request services for or on behalf of other users, or who enable other users to request or receive services through their business accounts.
-
-- Other sources, such as public health officials.
-
-For additional information on the personal data Uber collects, please see the ***The data we collect*** section(Section III.A) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice).
-
-### How We Use Consumer Health Data
-
-We collect and use personal data, which may include CHD, to provide the services that you request.
-This includes using personal data to enable transportation, delivery and other services/features, including for purposes of calculating prices and fares; using location data to navigate rider pick-ups and order drop-offs; calculating ETAs, and tracking the progress of rides or deliveries; matching available drivers and delivery persons to users requesting services; and enabling accessibility features.
-
-We also collect and use personal data, including CHD, for purposes of:
-
-- **Safety, fraud protection and security.**We may use CHD to help maintain the safety, security, and integrity of our services and users, including to prevent, detect, and combat fraud.
-
-- **For customer support**. This includes using CHD to investigate and address user concerns and to monitor and improve our customer support responses and processes.
-
-- **Research and development.**This includes analysis, machine learning, product development, research, and testing.
-
-- **Legal proceedings and requirements.**We may use CHD to investigate or address claims or disputes relating to use of Uber’s services, to satisfy requirements under applicable laws, regulations, operating licenses or agreements, insurance policies, or pursuant to legal process or governmental request, including from law enforcement.
-
-For additional information on our uses of personal data, please see the ***How we use data* section**(Section III.B) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice).
-
-### Sharing Consumer Health Data
-
-We may share CHD for purposes of providing services that you request.
-
-For example, we share:
-
-- your first name, delivery address, and order information (including drug prescriptions, special instructions, allergies or food preferences) with the restaurant or merchant you order from, and with the delivery person.
-
-- your first name and last initial with your driver or delivery person, as well as the location of your pick-up or trip/order destination.
-
-- your data when you use a feature that involves data sharing with other users, such as ETA sharing or certain accessibility features.
-
-We may also share personal data, which may include CHD, with your consent.
-For example, we enable riders to share their real-time location data with their drivers or delivery persons (as applicable).
-
-We may also share personal data, which may include CHD:
-
-- with our subsidiaries and affiliates to help us provide our services or conduct data processing on our behalf.
-
-- with payment processors and facilitators, including [PayPal](https://www.paypal.com/privacy) and [Hyperwallet](https://www.hyperwallet.com/privacy-policy/).
-
-- with Uber service providers, including cloud storage providers, customer support platform and service providers, service providers that assist Uber to enhance the safety and security of Uber apps and services, and service providers that provide us with artificial intelligence and machine learning tools and services.
-
-- with [Google](https://policies.google.com/privacy?hl=en-US), in connection with the use of Google Maps in Uber’s apps.
-
-- for legal reasons or in the event of a dispute. This includes sharing users’ data if we believe it’s required by applicable law, regulation, operating license or agreement, legal process or governmental request, insurance policy, or where the disclosure is otherwise appropriate due to safety or similar concerns. This also includes sharing data with law enforcement officials, public health officials, other government authorities, airports (if required by the airport authorities as a condition of operating on airport property), insurance companies, or other third parties as necessary to enforce our Terms of Service, user agreements, or other policies; to protect Uber’s rights or property or the rights, safety, or property of others; or in the event of a claim or dispute relating to the use of our services.
-
-For more information on Uber’s sharing of personal data, please see the ***Data sharing and disclosure***section (Section III.D) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice).
-
-### 
-
-### How to Exercise Your Rights
-
-The laws of your state may provide you with certain rights with respect to consumer health data, including the rights to access or delete your data.
-
-You can submit these requests [here](https://help.uber.com/riders/article/submit-a-privacy-inquiry?nodeId=489292a2-27ce-42f5-9a47-d4dd017559fd), and/or through Uber’s [Privacy Center](https://privacy.uber.com/privacy/center).
-
-If your request is denied, you may appeal that decision by contacting us [here](https://help.uber.com/riders/article/submit-a-privacy-inquiry?nodeId=489292a2-27ce-42f5-9a47-d4dd017559fd). If your appeal is unsuccessful, and you are a resident of Washington, you can raise a concern or lodge a complaint with the Washington State Attorney General [here](http://www.atg.wa.gov/file-complaint).
-
-## Return to Legal Hub
 
 == doc: pp-overview ==
 title: Pp Overview
@@ -7242,9 +7071,64 @@ title: Tos Gift Cards
 
 
 == doc: tos-kid-account ==
-title: Tos Kid Account
+title: **Kid Account Terms of Use (Parent or Guardian)**
 --
+United States
 
+Select language:
+
+English
+
+Last modified: 10/13/2026
+
+These terms apply to the use of the Services by your child (10-12 years old), or by you in connection with your child.
+Terminology in these Kid Account Terms of Use that is not otherwise defined has the meanings in the[General Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=canada&lang=en).
+
+# **Kid Account Terms of Use (Parent or Guardian)**
+
+By creating an Uber account for your child (“Kid Account”), you attest that you have legal authority to act on your child’s behalf, and have conferred with any other parent or legal guardian of the child, if and where required.
+You attest that your child (referred to below as your “Kid”) is between the ages of 10 and 12. You acknowledge that Uber may, but is not obligated to, take reasonable steps to verify your Kid’s age and eligibility to use a Kid Account and your legal authority to act on behalf of your Kid.
+You acknowledge and understand Uber has no duty or obligation to confer with, or seek consent from, any other parent/guardian.
+You consent to Uber’s use of your Kid’s personal information with Uber, if and where required.
+If you have provided a phone number for your Kid in connection with their Kid Account, you agree that Uber may contact your Kid regarding their trip(s), such as sending trip notifications and updates, and facilitating the use or functionality of any safety features.
+If you choose not to provide a phone number for your Kid, you understand that the previously-listed functionalities will not be available.
+You also understand that should you wish for your Kid to no longer have a Kid Account, you are responsible for deleting or otherwise removing their account from your Uber Family profile.
+
+IMPORTANT: PLEASE BE ADVISED THAT THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use)APPLIES TO THIS AGREEMENT AND CONTAINS PROVISIONS THAT GOVERN HOW CLAIMS BETWEEN YOU AND YOUR KID, AND UBER, CAN BE BROUGHT, INCLUDING AN ARBITRATION AGREEMENT AND/OR REQUIREMENT.
+PLEASE REVIEW THE ARBITRATION AGREEMENT CAREFULLY, AS IT REQUIRES YOU AND YOUR KID TO RESOLVE ALL DISPUTES WITH UBER ON AN INDIVIDUAL BASIS AND, WITH LIMITED EXCEPTIONS, THROUGH FINAL AND BINDING ARBITRATION.
+BY ENTERING INTO THIS AGREEMENT, YOU EXPRESSLY ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTAND ALL OF THE TERMS OF THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use)AND HAVE TAKEN TIME TO CONSIDER THE CONSEQUENCES OF THIS IMPORTANT DECISION FOR YOU AND YOUR KID.
+
+If you have provided a phone number for your Kid in connection with their Kid Account, you consent to Uber communicating directly with your Kid by phone call or messaging (e.g. text), including by automated means, in connection with their Kid Account.
+By providing a phone number for a third party in connection with your use of the Kids Account, you agree that the third party can receive communications at that number from Uber.
+
+Message and data rates may apply.
+You further understand and agree that there is no expectation of privacy as between you and your Kid with regard to information either of you provide to Uber.
+
+You agree that only you, adults who you designate to support pickup or dropoff, your Kid, and other minors aged 10-17 (with parental consent) may accompany your Kid on a trip using the Kid Account.
+You are fully responsible for ensuring that the Kid Account is only used for authorized purposes.
+You acknowledge that transportation involves inherent risks and that you are solely responsible for deciding whether it is appropriate for your Kid to travel unaccompanied or with adult guests, and for instructing your Kid on the safe use of Services.
+
+Your local jurisdiction may have laws and regulations governing when, where, or how your Kid may use the Uber App and Services.
+You understand you are responsible for knowing and obeying all laws or regulations that could impact your Kid’s use of their account and the Uber App.
+Your local jurisdiction may also have laws and regulations governing how Uber must respond in the event of an incident involving your Kid or their authorized adult guests, and you understand that Uber may be required to take certain actions, including mandatory reporting to designated authorities.
+
+Where allowed by local, provincial, state, and/or federal law and enabled in the Uber App, Uber may facilitate the use of certain safety features in connection with the Kid Account, which may include, livestreaming, audio and/or video recording on your Kid’s trips.
+By using the Kid Account, you consent to livestreaming and/or recording by drivers (using their phone, dashcams, Uber App, or other recording methods) on your Kid’s trips.
+This feature is not a substitute for your own supervision.
+You are responsible for familiarizing yourself and your Kid with the available Kid Account safety features and for enabling and using them as appropriate.
+Uber does not warrant that any livestreaming and/or recording feature will prevent, detect, or resolve any safety incident.
+
+You agree that you are financially responsible for your Kid’s Kid Account.
+You also agree to indemnify and hold harmless Uber for any and all conduct by your Kid, or those taking trips using the Kid Account, or any breach of these Kid Account Terms of Use.
+
+You acknowledge the[Privacy Notice](https://www.uber.com/global/en/privacy/uber-for-teens-privacy-notice/), which governs the use of your data, and the[Children and Teen’s Privacy Notice](https://www.uber.com/global/en/privacy/uber-for-teens-privacy-notice/), which governs the use of data of your Kid.
+You also acknowledge the[Community Guidelines](https://www.uber.com/legal/document/?name=general-community-guidelines), and understand that both your account and the Kid Account may be impacted if you or your Kid fails to adhere to those Guidelines or these Kid Account Terms of Use.
+You further understand that the[General Terms of Use](https://www.uber.com/legal/document/?name=general-terms-of-use)apply to your Kid’s use of the Uber Services and their Kid Account, including but not limited to the arbitration provisions therein.
+You also understand and agree that the[Uber Reserve Terms of Use](https://www.uber.com/legal/en/document/?name=uber-reserve-terms&country=united-states&lang=en)shall apply to you with respect to your use of the Kid Account.
+
+You acknowledge that if Uber has reason to believe that your Kid is not eligible to use a Kid Account or that the Kid Account is being used in violation of these Kid Account Terms of Use, the General Terms of Use, or applicable law, Uber may, in its sole discretion and without liability, suspend, restrict, disable, or terminate the Kid Account and delete associated data.
+
+## Return to Legal Hub
 
 == doc: tos-mobility-solutions ==
 title: MOBILITY SOLUTIONS SERVICES TERMS AND CONDITIONS
@@ -8953,65 +8837,9 @@ You further understand that the [General Terms of Use](https://www.uber.com/lega
 ## Return to Legal Hub
 
 == doc: tos-teens-parents ==
-title: **Teen Account Terms of Use (Parent or Guardian)**
+title: Tos Teens Parents
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 10/21/2026
-
-These terms apply to the use of the Services by your teenager, or by you in connection with your teenager.
-Terminology in these Teen Account Terms of Use that is not otherwise defined has the meanings in the[General Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=canada&lang=en&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81).
-
-# **Teen Account Terms of Use (Parent or Guardian)**
-
-By creating an Uber account for your teenager (“Teen Account”), you attest that you have legal authority to act on your child’s behalf, and have conferred with any other parent or legal guardian of the child, if and where required.
-You attest that your child (referred to below as your “Teen”) is between the ages of 13 and 17. You acknowledge and understand Uber has no duty or obligation to confer with, or seek consent from, any other parent/guardian.
-You represent you have obtained the consent of your Teen to share their personal information with Uber, if and where required.
-You have or will review the[Teen Account Terms of Use](https://www.uber.com/legal/document/?name=uber-teens-terms-of-use---teens&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)with your Teen, and on behalf of your Teen, you agree to those Terms.
-You agree that Uber may contact your Teen regarding issues and incidents reported by you or others.
-By creating a Teen Account, you hereby confirm authorization for each and every prearranged ride for your Teen.
-You may revoke that authorization at any time by removing your teen from your duly authorized family account.
-You also understand that should you wish for your Teen to no longer have access to their Teen Account, you are responsible for revoking their access by removing them from your Uber Family profile.
-
-IMPORTANT: PLEASE BE ADVISED THAT THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)APPLIES TO THIS AGREEMENT AND CONTAINS PROVISIONS THAT GOVERN HOW CLAIMS BETWEEN YOU AND YOUR TEEN, AND UBER, CAN BE BROUGHT, INCLUDING AN ARBITRATION AGREEMENT AND/OR REQUIREMENT.
-PLEASE REVIEW THE ARBITRATION AGREEMENT CAREFULLY, AS IT REQUIRES YOU AND YOUR TEEN TO RESOLVE ALL DISPUTES WITH UBER ON AN INDIVIDUAL BASIS AND, WITH LIMITED EXCEPTIONS, THROUGH FINAL AND BINDING ARBITRATION.
-BY ENTERING INTO THIS AGREEMENT, YOU EXPRESSLY ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTAND ALL OF THE TERMS OF THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)AND HAVE TAKEN TIME TO CONSIDER THE CONSEQUENCES OF THIS IMPORTANT DECISION FOR YOU AND YOUR TEEN.
-
-You consent to Uber communicating directly with your Teen, including in situations where they or others (e.g., a driver) may report an issue or incident.
-This communication may occur through the Uber App, over the phone, by email, or otherwise.
-Uber may, at its discretion, make a good faith effort to notify you and secure your presence before speaking with your Teen.
-However, your involvement is not a prerequisite to any communication with your Teen.
-You further understand and agree that there is no expectation of privacy as between you and your Teen with regard to information either of you provide to Uber.
-
-You agree that only you, your Teen, and adult and minor guests on trips (13-17 years old with parental consent) may access the Services using the Teen Account.
-Minor guests may not ride using the Teen Account without parental consent and without your Teen also on the trip, and may not otherwise use the Teen Account to access Services.
-You and your Teen are fully responsible for ensuring that the Teen Account is only used for authorized purposes.
-
-Your local jurisdiction may have laws and regulations governing when, where, or how your Teen may use the Uber App and Services.
-You understand you and your Teen are responsible for knowing and obeying all laws or regulations that could impact your Teen’s use of their account and the Uber App.
-Your local jurisdiction may also have laws and regulations governing how Uber must respond in the event of an incident involving your Teen or their authorized guests, and you understand that Uber may be required to take certain actions, including mandatory reporting to designated authorities.
-
-Where allowed by local, provincial, state, and/or federal law and enabled in the Uber App, Uber may facilitate the use of audio and/or video recording on your trips.
-By permitting use of the Teen Account and allowing the Uber App to access your Teen’s mobile device’s microphone, you consent to in-app audio recording on your trips via your Teen’s mobile device.
-Should you not wish to provide that consent, you or your Teen may disable the in-app feature on their mobile device.
-
-You also consent to recording by drivers if they so choose (using their phone, dashcams, Uber App, or other recording methods) on your Teen’s trips.
-
-You agree that you are financially responsible for your Teen’s use of their Teen Account as well as use of the Teen Account by any other person.
-You also agree to indemnify and hold harmless Uber for any and all conduct by your Teen and those taking trips using the Teen Account.
-
-You acknowledge the[Privacy Notice](https://www.uber.com/legal/document/?name=privacy-notice&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81), and understand it governs our use of both your data and that of your Teen.
-You also acknowledge the[Community Guidelines](https://www.uber.com/legal/document/?name=general-community-guidelines&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81), and understand that both your account and the Teen Account may be impacted if you or your Teen fails to adhere to those Guidelines or these Teen Account Terms of Use.
-You further understand that the[General Terms of Use](https://www.uber.com/legal/document/?name=general-terms-of-use&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)apply to your Teen’s use of the Uber Services and their Teen Account, including but not limited to the arbitration provisions therein.
-You also understand and agree that the[Uber Reserve Terms of Use](https://www.uber.com/legal/en/document/?name=uber-reserve-terms&country=united-states&lang=en&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)shall apply to you with respect to your Teen’s use of their Teen Account.
-
-## Return to Legal Hub
 
 == doc: tos-uber-cash ==
 title: **Uber Cash User Agreement**
@@ -15385,31 +15213,9 @@ Notwithstanding Section 15, any arbitration conducted pursuant to the terms of t
 ## Return to Legal Hub
 
 == doc: uber-freight-instant-cashouts-terms ==
-title: **Uber Freight Instant Cashouts Terms and Conditions**
+title: Uber Freight Instant Cashouts Terms
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 8/13/2025
-
-# **Uber Freight Instant Cashouts Terms and Conditions**
-
-Uber Freight Instant Cashouts provides motor carriers (“Carriers”) contracted with Uber Freight LLC or its broker affiliates (“Uber Freight”) with the ability to choose to receive compensation for completed Selected Shipments (defined below) instantly in exchange for agreeing to a discount to the contractually agreed compensation amount (the “Instant Cashout Program”).
-
-By choosing to participate in the Instant Cashout Program, Carrier agrees to the following Instant Cashout Program terms and conditions:
-
-1. Election to Participate in Instant Cashouts. Carrier may indicate in the Uber Freight carrier app, web portal or similar electronic platform where such election is available (the “UF Platform”) if it wishes to select certain completed shipments (the “Selected Shipments”) to participate in the Instant Cashout Program.
-
-2. Discounted Amounts. With respect to Selected Shipments, Uber Freight agrees to pay to Carrier the carrier rate amount confirmed by Uber Freight, less a discount (the “Discounted Amount”) as indicated in the UF Platform. The discount amount is subject to change in Uber Freight’s discretion, and will be displayed in the UF Platform when the Carrier selects the Selected Shipments that will participate in the Instant Cashout Program.
-
-3. Instant Cashouts. Uber Freight will release payment of the Discounted Amount to Carrier immediately following Carrier’s confirmation of the Selected Loads it desires to participate in the Instant Cashout Program. Payment will be issued to the Carrier into the debit card or bank account indicated by the Carrier in the UF Platform.
-
-## Return to Legal Hub
 
 == doc: uber-freight-international-trading-terms ==
 title: UBER FREIGHT INTERNATIONAL INC. (UFI)
@@ -16230,12 +16036,73 @@ In the event of a difference in interpretation between the English version of th
 == doc: uber-freight-shipper-platform-discount-promotion-terms ==
 title: Uber Freight Shipper Platform Discount Promotion Terms
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 8/7/2023
+
+# Uber Freight Shipper Platform Discount Promotion Terms
+
+Qualified Customers will receive a 10% discount on the linehaul rate of that Qualified Customer’s first truckload tendered and delivered on the Uber Freight shipper platform by the Expiration Date displayed on the Uber Freight shipper platform (the “Introductory Discount”). The Introductory Discount will be applied on the invoice for the Qualified Customer’s first load.
+
+A Qualified Customer will not be eligible for the Introductory Discount if, as determined by Uber Freight: (i) it has previously tendered and delivered a load with Uber Freight; (ii) it did not complete all the actions required to earn the Introductory Discount; (iii) it is reasonably suspected by Uber Freight that it committed fraud or otherwise acted in a non−bona fide manner in connection with its participation in this program; or (iv) it violated applicable law or any other agreements with Uber Freight.
+
+A “Qualified Customer” is one that (i) is a new user of the Uber Freight shipper platform and (ii) successfully tenders and has at least one (1) truckload delivered on the Uber Freight shipper platform by the Expiration Date.
+
+This Introductory Discount does not apply to LTL or Ratelock loads.
+The Introductory Discount is non transferable.
+These terms are subject to change at any time and will be effective upon posting of updated terms; refer to this website for current information.
+Continued participation in the program after any update will mean that you have agreed to the update.
+In addition to the terms set forth herein, this program is also subject to the[Uber Freight Shipper Platform Terms and Conditions](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=uber-freight-shipper-dashboard-terms-and-conditions-of-service) as updated from time to time.
+
+## Return to Legal Hub
 
 == doc: uber-freight-shipper-platform-referral-terms ==
-title: Uber Freight Shipper Platform Referral Terms
+title: Uber Freight Shipping Referral Program Terms and Conditions
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 10/22/2025
+
+# Uber Freight Shipping Referral Program Terms and Conditions
+
+By participating in the program described below, you are agreeing to the terms and conditions set forth herein.
+This Uber Freight Shipping Referral Program begins at 12:01am PT on September 1, 2020, and ends at 11:59 pm PT on December 31, 2026 (“Eligibility Period”).
+
+Qualified Referral(s) (defined below) will receive a $500 Visa® Reward via email after at least one load is tendered to the Uber Freight Shipping platform and delivered and paid for.
+The Visa® Reward will be emailed to the email address associated with the Qualified Referral’s Uber Freight account.
+
+Once the Qualified Referral completes one tendered and delivered load during the Eligibility Period, the Referring Party (defined below) will receive a $500 Visa® Reward via email; the Visa® Reward will be emailed to the email address associated with the Referring Party’s Uber Freight shipping platform account.
+The Visa® Reward that the Referring Party receives will be sent on the 1st or 15th of the month, depending on when the Qualified Referral’s first load is delivered.
+
+In order for the Referring Party to be eligible for referral awards, the email address associated with the Qualified Referral’s Uber Freight account must match the email address provided by the Referring Party.
+
+A “Qualified Referral” is a shipper that (i) signs up for the Uber Freight Shipping platform, (ii) is a first-time user of the Uber Freight Shipping platform, (iii) successfully tenders and has at least one FTL load delivered on the Uber Freight Shipping platform during the Eligibility Period, (iv) has not been previously referred by another company, and (v) has a billing address different from that of the Referring Party.
+
+A “Referring Party” is a referring shipper company that (i) uses the Uber Freight Shipping Platform Referral Program form on this page to refer Qualified Referral(s), and (ii) has already tendered at least one FTL delivered and paid load with Uber Freight.
+
+A Referring Party will not be eligible to receive a referral award that otherwise would have been payable to it if, as determined by Uber Freight, (i) it did not complete all the actions required to earn the referral award; (ii) it is reasonably suspected by Uber Freight that it committed fraud or otherwise acted in a non−bona fide manner in connection with its participation in the Uber Freight Shipping Platform Referral Program; (iii) it violated applicable law or any other agreements with Uber Freight; or (iv) its Qualified Referral violates applicable law or any of its agreements with Uber Freight.
+
+There is a limit of thirty (30) Qualified Referrals per Referring Party.
+The Visa® Reward is intended for the Referring Party only.
+Uber Freight Shipping Platform Referral Program Terms and Conditions are subject to change at any time and will be effective upon posting of updated terms; refer to this website for current information.
+Continued participation in the Uber Freight Shipping Platform Referral Program after any update will mean that you have agreed to the update.
+In addition to the Uber Freight Shipping Platform Referral Program Terms and Conditions set forth herein, this referral program is also subject to Uber’s Terms of Use as updated from time to time.
+Additional terms and conditions regarding use of a Visa® Reward card may also apply.
+Uber Freight is not responsible for the products or services of third parties.
+
+## Return to Legal Hub
 
 == doc: uber-freight-terms-of-use ==
 title: Uber Freight Terms Of Use
@@ -16243,14 +16110,263 @@ title: Uber Freight Terms Of Use
 
 
 == doc: uber-health-business-associate-addendum ==
-title: Uber Health Business Associate Addendum
+title: Uber Health Business Associate Addendum to the Uber Health General Terms and Conditions - United States of America
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 6/3/2025
+
+# Uber Health Business Associate Addendum to the Uber Health General Terms and Conditions - United States of America
+
+This Uber Health Business Associate Addendum (“**BAA**”) to the Uber Health General Terms and Conditions (the “**General Terms**” or “**Terms**”) is entered into by and between the company identified within the Uber Health sign-up process (“**Company**”) and Uber Health, LLC (“**Uber Health**”). The Terms are hereby incorporated by reference hereto.
+Undefined, capitalized terms used herein shall have the meaning ascribed to them in the Terms that Uber Health and Company previously entered into.
+To the extent that this BAA conflicts with any other agreement or understanding between the parties, including the Terms and/or any Product Addendum, this BAA shall control with respect to Uber Health’s obligations regarding PHI.
+
+WHEREAS, the parties desire to ensure that their respective rights and responsibilities under the Agreement reflect all applicable legal requirements relating to Protected Health Information (“**PHI**”) under HIPAA (each, as defined herein);
+
+WHEREAS, Company is a Covered Entity or Business Associate (each, as defined herein) subject to HIPAA;
+
+WHEREAS, HIPAA requires Covered Entities and Business Associates to enter into Business Associate Agreements with Business Associates and Subcontractor (as defined herein) Business Associates, respectively, that create, receive, transmit, or maintain PHI for or on behalf of Covered Entities or Business Associates;
+
+WHEREAS, the purpose of the Agreement between the parties is to enable Company to utilize Health Products which enable Company to request on-demand ground transportation or other services provided by Drivers for individuals selected by Company;
+
+WHEREAS, Uber Health may receive, create, transmit, or maintain certain personal data about individuals who are provided transportation services through Company’s utilization of the Health Products, and such data might include PHI subject to HIPAA; and
+
+WHEREAS, the parties agree that the purpose of this BAA is to satisfy the standards and requirements of HIPAA, if and to the extent applicable, with regard to any PHI that Uber Health may create, receive, transmit, or maintain from or on Company’s behalf.
+
+NOW, THEREFORE, in respect of good and valuable consideration, the receipt and sufficiency of which is hereby acknowledged, the parties agree as follows:
+
+### 1. Definitions.
+
+The following terms used in this BAA shall have the same meaning as those terms in HIPAA: Breach, Business Associate (“**BA**”), Covered Entity, Data Aggregation, De-Identification, Designated Record Set, Disclosure, Health Care Operations, Individual, Individually Identifiable Health Information, Minimum Necessary, Organized Health Care Arrangement, Required By Law, Secretary, Security Incident, Subcontractor, Unsecured Protected Health Information, and Use.
+In addition, the following definitions apply:
+
+**“HIPAA”** means the Health Insurance Portability and Accountability Act of 1996, and the Health Information Technology for Economic and Clinical Health Act enacted as part of the American Recovery and Reinvestment Act of 2009 (HITECH), including all subsequent amendments to either Act, and including all regulations and guidance issued thereunder, including but not limited to the Privacy, Security, Breach Notification, and Enforcement Rules at 45 CFR Part 160 and Part 164.
+
+**“Protected Health Information”** or **“PHI”** has the meaning provided at 45 CFR 160.103 and in reference to this BAA, means PHI, if any, that Uber Health creates, receives, transmits, or maintains from or on behalf of Company pursuant to this BAA.
+
+### 2. Obligations and Activities of Uber Health.
+
+Uber Health agrees to:
+
+**2.1.** Not use or disclose PHI other than as permitted or required by this BAA or law.
+
+**2.2.** Use appropriate safeguards, and comply with Subpart C of 45 CFR Part 164 with respect to electronic PHI, to prevent use or disclosure of PHI other than as provided for by this BAA.
+
+**2.3.** Promptly, as required by HIPAA, report to Company any use or disclosure of PHI not provided for by this BAA of which it becomes aware, including Breaches of Unsecured PHI, as required at 45 CFR 164.410. Notices of a Breach of Unsecured PHI shall include, to the extent the information is reasonably available at the time, the identities of each Individual whose Unsecured PHI has been, or is believed by Uber Health to have been, compromised as a result of the Breach, and any other information reasonably available to Uber Health about the Breach that is required to be included in notices required under 45 CFR 164.404(c). Uber Health shall cooperate with Company and shall supplement such information in a timely manner as more information becomes available. Uber Health shall not make any notifications directly to Individuals, the Secretary, or the media, unless otherwise agreed to in writing by the parties.
+
+**2.4.** In accordance with 45 CFR 164.502(e)(1)(ii) and 164.308(b)(2), if applicable, ensure that any Subcontractors that create, receive, maintain, or transmit PHI on behalf of Uber Health agree to the same restrictions, conditions, and requirements that apply to Uber Health with respect to such information.
+
+**2.5.** Make PHI in a Designated Record Set available to Company as necessary to satisfy Company’s obligations under 45 CFR 164.524.
+
+**2.6.** Make any amendment(s) to PHI in a Designated Record Set as directed by Company pursuant to 45 CFR 164.526, or take other measures as necessary to satisfy Company’s obligations under 45 CFR 164.526.
+
+**2.7.** Maintain and make available to Company the information required to provide an accounting of disclosures as necessary to satisfy Company’s obligations under 45 CFR 164.528.
+
+**2.8.** To the extent that Uber Health agrees in writing to carry out any of Company's obligations under Subpart E of 45 CFR Part 164, comply with any applicable requirements of Subpart E in the performance of such obligations.
+
+**2.9.** Make uses and disclosures consistent with the Minimum Necessary requirements of HIPAA.
+
+**2.10.** Make its internal practices, books, and records available to the Secretary for purposes of determining compliance with HIPAA.
+
+### 3. Permitted Uses and Disclosures by Uber Health.
+
+**3.1.** Uber Health may only use or disclose PHI as specified in this BAA and as necessary to perform the services set forth in the Agreement.
+
+**3.2.** Uber Health may use or disclose PHI as Required By Law.
+
+**3.3.** Uber Health may provide Data Aggregation services relating to the Health Care Operations of Company and may conduct De-Identification of PHI in accordance with 45 CFR 164.514(a)-(c).
+
+**3.4.** Uber Health may not use or disclose PHI in a manner that would violate Subpart E of 45 CFR Part 164 if done by Company, except for the specific uses and disclosures set forth below.
+
+**3.4.1.** Uber Health may use PHI for the proper management and administration of Uber Health or to carry out the legal responsibilities of Uber Health.
+
+**3.4.2.** Uber Health may disclose PHI for the proper management and administration of Uber Health or to carry out the legal responsibilities of Uber Health, provided the disclosures are Required By Law, or Uber Health obtains reasonable assurances from the person or entity to whom the information is disclosed that the information will remain confidential and be used or further disclosed only as Required By Law or for the purposes for which it was disclosed to such person or entity, and such person or entity notifies Uber Health of any instances of which it is aware in which the confidentiality of the information has been breached.
+
+**3.5.** Uber Health may use and disclose PHI (a) to obtain an authorization from Company Users that complies with the requirements set forth in 45 C.F.R. § 164.508 and permits Uber Health to disclose PHI to an Affiliate, and (b) use and disclose PHI pursuant to any such authorizations that are executed by Company Users. The Affiliate will only use and disclose PHI in such circumstances in a manner consistent with its privacy notice and not as a business associate.
+
+### 4. Term and Termination.
+
+**4.1. Term**. The term of this BAA shall be effective as of Company’s acceptance of the Terms, and shall continue unless or until this BAA is terminated in accordance herewith.
+
+**4.2. Termination of Agreement.** This BAA shall automatically terminate in the event that the Agreement between the parties is terminated, subject to Sections 4.4 and 5.6 of this BAA.
+
+**4.3. Termination for Cause**. Uber Health authorizes termination of this BAA by Company, if Company determines Uber Health has violated a material term of this BAA and Uber Health has not cured the breach or ended the violation within a reasonable time specified by Company.
+
+**4.4. Obligations of Uber Health Upon Termination**. Upon termination of this BAA for any reason, Uber Health shall return or destroy all PHI that Uber Health still maintains in any form, except that Uber Health may retain PHI (a) as Required By Law or regulation, (b) if Uber Health reasonably determines that such return or destruction is not feasible, (c) for its own management and administration purposes, or (d) to carry out its legal responsibilities. If any PHI is thus retained by Uber Health or any of its Subcontractors, Uber Health shall continue to comply with its obligations under this BAA and HIPAA with regard to such PHI, including protecting it in accordance with the safeguards of the Security Rule.
+
+### 5. Miscellaneous.
+
+**5.1. Regulatory References**. A reference in this BAA to a section in HIPAA means the section as in effect or as amended.
+
+**5.2. Amendment**. The parties agree to take such action as is necessary to amend this BAA from time to time as necessary for compliance with HIPAA and any other applicable law. If the parties cannot agree as to a necessary amendment, either party may terminate the Agreement and this BAA with ten (10) days’ prior written notice to the other party.
+
+**5.3. Interpretation**. Any ambiguity in this BAA shall be interpreted to permit compliance with HIPAA.
+
+**5.4. Independent Parties; No Agency Relationship**. The parties agree and acknowledge that the relationship between the parties created by the Agreement and this BAA is that of independent contractors and not an agency relationship. Uber Health is not, and may not hold itself out as, an agent of Company for any purpose.
+
+**5.5. No Third-Party Beneficiaries**. Nothing expressed or implied in this BAA is intended or shall be deemed to confer upon any person other than Company, Uber Health, and their respective successors and assigns, any rights, obligations, remedies or liabilities.
+
+**5.6. Survival**. The obligations created by this BAA with respect to PHI shall survive so long as, and to the extent that, Uber Health or any Subcontractors of Uber Health, retain any PHI.
+
+**5.7. Superseding Agreement**. This BAA supersedes any and all previous business associate agreements between the parties.
+
+**5.8.** **Notices**. Uber Health shall submit any notice required or permitted to be delivered to Company by this BAA to the email address provided during account setup or the email address of the admin account on file. Company shall submit any notice required or permitted to be delivered to Uber Health by this BAA to [LegalNotices@health.uber.com](mailto:LegalNotices@health.uber.com). Each party agrees to notify the other party promptly of any change to its email address for receipt of notices.
+
+## Return to Legal Hub
 
 == doc: uber-health-dashboard-product-addendum ==
-title: Uber Health Dashboard Product Addendum
+title: **Uber Health Dashboard Product Addendum to the Uber Health General Terms and Conditions - United States of America**
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 11/12/2026
+
+# **Uber Health Dashboard Product Addendum to the Uber Health General Terms and Conditions - United States of America**
+
+This Uber Health Dashboard Product Addendum (the “**Dashboard Addendum**”) to the Uber Health General Terms and Conditions (the “**General Terms**” or “**Terms**”) is entered into by and between the company identified within the Uber Health sign-up process (“Company”) and Uber Health, LLC, a Delaware corporation (“**Uber Health**”). This Product Addendum sets forth the terms and conditions upon which Company may use the Health Dashboard.
+Undefined, capitalized terms used herein shall have the meaning ascribed to them in the General Terms.
+In the event of any conflict between the terms of the General Terms and this Product Addendum, the terms of this Product Addendum shall govern.
+Company’s use of the Health Dashboard is subject to this Product Addendum, as may be modified or updated by Uber Health as set forth in the General Terms.
+
+### 1. DEFINITIONS.
+
+The following terms, as may be used only in this Dashboard Addendum, shall have the meanings set forth below:
+
+**“Access Link”**means a unique link, via SMS or otherwise, sent to a Company User to enable Self Booking under the Company’s health benefits program.
+
+**“Company User”**means any individual for whom Company requests the Uber Service or any individual identified by Company as eligible for Self Booking.
+
+“**Eligibility and Benefits**” means, for the purposes of this Dashboard Addendum, the functionality allowing Company to self track Company User’s Uber Service allowance via the Health Dashboard.
+
+**“Guest User”**means a Company User who either (i) does not have an active Uber Rider Account, or (ii) who has not otherwise accepted the End User Terms.
+
+“**Health Dashboard**” means the browser-based online Health Product that, in connection with Uber Health’s or its Affiliates’ technology systems, enables Company to request trips on behalf of Company’s clients, customers, employees, patients, and/or other individuals.
+
+**“Item Delivery”**means an Uber Service that, in connection with Uber’s technology systems, enables Company to request delivery services from third party providers of such services (**“Service Providers”**) through the Health Dashboard. Item Delivery is currently branded “Uber Connect” in the Health Dashboard, which name is subject to change at Uber Health’s discretion.
+
+“**Number of Rides Benefit**” means a benefit plan created by Company using Eligibility and Benefits which establishes an Uber Service allowance based on a maximum number of rides allowed per Company User.
+
+“**Self Booking”**means the Uber Health feature that enables certain Company Users, who receive and accept the Access Link, to request the Uber Service directly using the Uber App, rather than through a Coordinator using the Dashboard.
+
+“**Spend Benefit**” means a benefit plan created by Company using Eligibility and Benefits which establishes an Uber Service allowance based on a maximum dollar amount allowed per Company User.
+
+### 2. PROVISION OF SERVICES TO COMPANY.
+
+**2.1. Access to Services.**Upon execution of this Dashboard Addendum, Uber Health will enable Company to access and use the Health Dashboard and the Admin Portal. The Health Dashboard will enable Company to (a) view Trip Data, (b) prepare and review activity reports using such Trip Data, (c) review and manage payments, (d) review and manage Monthly Statements (e) request trips on behalf of Company Users, (f) when permitted at Uber Health’s sole discretion, request deliveries in geographic locations within the United States of America where Item Delivery is available (**“Territory”**), and (g) utilize Eligibility and Benefits in the Territory which includes Self Booking, when available.
+
+**2.2. Company User Data.**Prior to requesting the Uber Service on behalf of any Company User, Company shall obtain from the Company User and submit to Uber Health the following information with respect to such Company User: (a) first and last name, (b) active telephone number, (c) pick-up and drop-off location, and (d) pick-up time and other optional trip related data (e.g., billing code, trip purpose, and message to Drivers) (collectively, “**Company User Data**”). Company shall ensure that all Company User Data provided to Uber Health is accurate and complete, and Uber Health shall not be liable to Company, any Company User or any other party with respect to inaccurate or incomplete Company User Data supplied to Uber Health by Company.
+
+**2.3. Contact.**Until Company has obtained a Company User’s legally-adequate consent pursuant to the Terms, or for any Company User who has opted out of receiving communications from Uber Health or its Affiliates, (a) Company shall be solely responsible for contacting, or facilitating contact with, such Company User; and (b) Uber Health shall have no responsibility for contacting or providing SMS or any messaging of any sort pursuant to this Dashboard Addendum to such Company User. Company may provide to Uber Health the name and phone number of a Designated Recipient in order for Uber Health to provide notifications regarding a Company User’s trip to such Designated Recipient, including via SMS. Uber Health shall not be liable to Company, any Company User, any Designated Recipients or any other party with respect to inaccurate or incomplete information supplied by Company related to any Designated Recipient.
+
+### 3. PAYMENTS.
+
+Company shall pay all Fees Uber Health assesses to Company for its use of the Health Dashboard in accordance with the Terms.
+
+### 4. ITEM DELIVERY TERMS.
+
+**4.1. Item Delivery Acknowledgements.**
+
+**4.1.1.**Company acknowledges that the availability of and Company’s access to Item Delivery is at Uber Health’s sole discretion and Uber Health may cease offering Item Delivery to Company at any time and for any reason.
+
+**4.1.2.**Company acknowledges that Company’s ability to obtain delivery services through the use of Item Delivery does not establish Uber Health or its Affiliates as a provider of transportation, logistics or delivery services or as a transportation carrier, and that all such transportation or logistics or delivery services are provided by independent third party contractors who are not employed by Uber Health or any of its Affiliates.
+
+**4.1.3.**Company expressly acknowledges and agrees that Uber Health and Service Providers are not common carriers. Uber Health and its Affiliates are acting solely as an administrative agent of Company to relay requests for delivery services on behalf of Company. As such, if Uber Health, its Affiliates or Service Providers are required to be common carriers in a particular state in order to provide, or to continue providing, Item Delivery, then Uber Health may terminate this Product Addendum with respect to that state upon five business days’ notice to Company and without any further responsibility or liability.
+
+**4.1.4.**Company acknowledges that Uber Health will have no liability to Company for any loss, damage, non-delivery, or delay in the delivery of items requested by Company for delivery, or any unexpected issues or changes made by Uber Health to Item Delivery in its discretion that could arise during Company’s use of Item Delivery. Uber Health does not take title to any items that are requested for delivery through Item Delivery. Company agrees that no bailment is created by Company’s use of Item Delivery, and Uber Health is not a bailee of goods.
+
+**4.2. Company Users and Item Delivery.**Prior to requesting a delivery through Item Delivery, Company shall collect and submit to Uber Health information about the primary third party sender(s) and/or recipient(s) of the items, including first and last name and active telephone number, in accordance with Section 2 of the Dashboard Addendum, and such individual(s) will be considered Company User(s).
+
+**4.3. Prohibited Items.**Company may not access Item Delivery to request delivery of any of the following prohibited items (“**Prohibited Items**”): (i) people and animals; (ii) illegal items; (iii) firearms, weapons, ammunition, and their parts; (iv) alcohol; (v) highly perishable food or beverages (e.g., raw meat or dairy products); (vi) any controlled substances on a Drug Enforcement Agency (DEA) schedule, and any controlled substance defined as such by the applicable state where delivery is requested; (vii) recreational drugs, drug paraphernalia, or tobacco products; (viii) money, gift cards, lottery tickets, or transferable securities; (ix) dangerous or hazardous items, including explosives, items that are poisonous or flammable (e.g., paints or adhesives containing a flammable liquid), substances and material identified in the Hazardous Materials Table in 49 CFR section 172.101, or material determined to be hazardous under 49 U.S.C. section 5103 et. seq. and transported in a quantity requiring placarding according to regulations prescribed under 49 CFR, Subtitle B, Chapter I, Subchapter C, hazardous waste (e.g., hypodermic needles), or medical waste; (x) stolen goods; (xi) fragile items; (xii) sexual aids or obscene or pornographic material; (xiii) livestock, regulated species (e.g., noxious weeds, prohibited seeds), or animal parts, bloods, or fluids; or (xiv) any items for which Company does not have permission or title to send.
+
+**4.4. Delivery Restrictions and Obligations.**
+
+**4.4.1.**The items requested for delivery by vehicle, together, per trip, (i) may not be greater than 30 pounds, and (ii) must fit comfortably in the trunk of a mid-size motor vehicle.The items requested for delivery by bike or scooter, to the extent available, together, per trip, (i) may not be greater than 15 pounds, and (ii) must fit comfortably in a backpack. Uber Health or its Affiliates may increase these weight limits by posting revised limits online or otherwise communicating the change to customers.
+
+**4.4.2.**Company must ensure that the items are prepared and packaged for safe delivery. Company is solely responsible for adequately packing any items against damage or temperature incursions. Company acknowledges that Service Providers shall not be responsible for packaging items.
+
+**4.4.3.**All pharmaceutical products or patient-specific healthcare items must be in opaque, tamper evident packaging, should not disclose any protected health information and should be unmarked or otherwise guard against in-transit losses.
+
+**4.4.4.**Company must ensure that items are readily available for pickup upon arrival of a Service Provider at the requested pick-up location.
+
+**4.4.5.**Company acknowledges that Service Providers are not responsible for leaving their vehicles or loading or unloading items from their vehicles unless otherwise agreed by Uber Health in writing.
+
+**4.4.6.**Unless otherwise agreed by Uber Health in writing, Company agrees to instruct the applicable personnel or Company Users at the pick-up and drop-off locations to meet the Service Provider at their vehicle and load or unload the items from the vehicle. Company agrees that it is responsible for communicating with applicable personnel or Company Users at the pick-up and drop-off locations to inform them of the Service Provider’s arrival in order to facilitate timely pick-ups and drop-offs.
+
+**4.4.7.**Company understands that Service Providers will not purchase items requested for delivery or accept payment on behalf of the recipient to the delivery.
+
+**4.4.8.**As between Uber Health and Company, Company will be responsible for all support to third party senders and recipients, including resolving any disputes or concerns from Company Users or Designated Recipients related to deliveries requested via use of Item Delivery.
+
+**4.4.9.**Company agrees that it will limit pick-up and drop-off locations for deliveries within the Territory. In addition, for pharmaceutical products, Company agrees that pick-up and drop-off locations will not cross state lines. Uber Health and its Affiliates prohibit Uber App users to use Item Delivery for peer-to-peer deliveries of pharmaceutical products. As such, Company acknowledges that Service Providers are instructed that pharmaceutical products are allowed only if either the pick-up or drop-off location is a business, such as a healthcare provider or a pharmacy.
+
+**4.4.10.**If Company uses Item Delivery to arrange delivery services and send food or beverages not otherwise prohibited by this Product Addendum, Company assumes full responsibility for such items after delivery, including any damage due to temperature sensitivity and/or tampering. Company further assumes full responsibility for chilling any perishables immediately upon delivery to help maintain the safety and quality of such items. To the extent required by applicable law, and only for the purpose of the expedited provision of items, food and beverage items are sold or delivered to third parties under Company’s retail and food delivery license privileges.
+
+**4.4.11.**Company acknowledges that Item Delivery does not enable signature collection or other proof of delivery. As such, Company agrees that it will not use Item Delivery for any items where such signature or proof of delivery is required, unless such requirements are temporarily suspended (e.g., by an insurance plan waiving signature or proof of delivery requirements for prescription pharmaceuticals during a public health emergency).
+
+**4.5.****Refusal or Rejection of Deliveries.**
+
+**4.5.1.**At a Service Provider’s sole discretion, a Service Provider may refuse to pick up or deliver the items, or cancel the delivery after acceptance for any reason; provided at all times, Service Providers must comply with Uber’s Community Guidelines.
+
+**4.5.2.**Company understands that if a Service Provider refuses to accept an item due to size or weight, or such item is a Prohibited Item, or because the Service Provider is asked to purchase such item, Company may be responsible for: (1) a cancellation fee; and (2) any Return Fees. Cancellation fees will be considered User Charges.
+
+**4.6. Delivery, Redelivery, and Undeliverable Packages.**
+
+**4.6.1.**If the Service Provider is not able to complete the delivery because, for example, the recipient is not at the delivery location to accept the delivery or the delivery otherwise cannot be completed according to Company’s drop-off instructions, the Service Provider may attempt to arrange for the return of the items to Company. Company acknowledges and agrees that Company may be charged for any costs associated with a delivery failure or a return delivery (**“Return Fees”**). Return Fees will be considered User Charges.
+
+**4.6.2.**For all pharmaceutical products, Company shall accept, or ensure that its pharmacy customers (if applicable) accept, any and all returns. For all other items, if the Service Provider is not able to return the items, Company acknowledges and agrees that the items may be left at the original pick-up location, an Uber Greenlight Hub (if available in the particular market), with local law enforcement or, provided Company sends the Service Provider written instruction via the Uber Service, at the delivery location. To the extent feasible and if requested by Company, Uber Health will also attempt to facilitate an exchange of the undelivered items between Company and the Service Provider. Company acknowledges and agrees that Company may be charged additional fees in connection with the return, redelivery or disposal of the items, which will also be considered Return Fees.
+
+### 5. ITEM DELIVERY WARRANTIES.
+
+**5.1.**In addition to the warranties set forth in the Terms, to the extent that items requested for delivery include prescription pharmaceuticals, over the counter pharmaceuticals, medical test kits, medical devices, food or beverages, Company’s representation and warranty in the Terms —that it is in compliance and shall remain in compliance with all applicable laws, rules and regulations—includes without limitation all laws, rules and regulations relating to its business, and if applicable, the services it provides to its customers, the delivery of items, and: (i) for pharmaceutical items, state pharmacy laws, the Controlled Substances Act, DEA requirements, time or temperature controls required for safety or government or commercial payor requirements, (ii) for food and beverages, laws governing health and safety, such as time or temperature controls required for food safety, and for (iii) medical test kits or other medical devices, FDA regulations and the requirements under applicable medical device registrations or emergency use authorizations.
+
+**5.2.**To the extent that items requested for delivery include food or beverages, Company additionally represents and warrants that: (1) all information about the items made available by Company relating to calorie count, ingredients, nutritional information, or allergen information, will at all times remain accurate and comply with applicable laws, rules, and regulations; (2) Company will package food and beverage items separately from potentially harmful products; and (3) if a third party has requested that Company include certain items, Company will not replace unavailable items with different items without the written consent of the third party.
+
+**5.3.**Company further represents and warrants that it will limit pick-up and drop-off locations for deliveries to within the Territory.
+
+### 6. INSURANCE.
+
+To the extent that Company is using Item Delivery for any pharmaceutical products, Company agrees to maintain Commercial General Liability (including contractual liability, personal and advertising injury and products and completed operations), Professional Errors and Omissions insurance, and if Customer is a pharmacy, then also Druggist Liability insurance in the following limits: one million dollars (US$1,000,000) per occurrence and two million dollars (US$2,000,000) in the aggregate for bodily injury and property damage.
+Company’s Commercial General Liability, Professional Errors and Omissions and Druggist Liability policies shall cover Uber Health as an additional insured.
+
+### 7. ELIGIBILITY AND BENEFITS DISCLAIMERS AND REPRESENTATIONS AND WARRANTIES.
+
+**7.1.**The availability of, and Company’s access to, Eligibility and Benefits is at Uber Health’s sole discretion and Uber Health may cease offering Eligibility and Benefits to Company at any time and for any reason.
+
+**7.3.**Eligibility and Benefits does not establish Uber Health or its Affiliates as a health insurer, healthcare clearinghouse, pharmacy benefit manager, benefits administrator, guarantor or any other type of healthcare entity.
+
+**7.4.**Company represents and warrants that: (a) Company is solely responsible for all information provided by Company for Eligibility and Benefits, including but not limited to setting and updating Uber Service allowance limits as well as Company User eligibility status; (b) Company is solely responsible for the payment of all Uber Services requested by Company regardless of whether Company User has exhausted their Uber Service allowance; (c) Company understands that: (i) for rides requested via the Health Dashboard, Eligibility and Benefits must fully cover the Uber Service (i.e. if only $5 are available and a ride costs $10 the full cost of the ride will be charged to Company outside of the Uber Service allowance), (ii) Rides, including scheduled rides, are subject to the current Uber Service allowance in place at the time of booking, and (iii) Company is solely responsible for any restrictions placed upon the Uber Service allowance including but not limited to location, duration, ride type, and cost limits.
+
+### 8. SELF BOOKING TERMS
+
+**8.1. Access Link.**Uber Health will send an Access Link to each Company User identified by Company in the Health Dashboard as eligible for Self Booking. The phone number provided by Company in the Health Dashboard will receive the Access Link. The Access Link can only be used by the Uber Rider Account tied to that phone number.
+
+**8.2. Benefit Utilization.**
+
+**8.2.1.**Rides scheduled via Self Booking count against the Company User’s applicable benefit limits (e.g., Number of Rides Benefit or Spend Benefit).
+
+**8.2.2.**Trip adjustments, cancellations, or post-trip fees (e.g., no-shows) will be deducted from a Spend Benefit but will not be deducted from a Number of Rides Benefit.
+
+**8.3. Fees and Payment Terms.**All applicable User Charges, including post-trip charges, cancellation fees, and overutilizations due to the actual User Charges exceeding the estimated fare at the time of the ride request, will be billed to the Company. Company agrees that Company is solely responsible for all User Charges incurred Company User via Self Booking.
+
+### 9. INDEMNIFICATION.
+
+**9.1.**Company acknowledges that it may elect to utilize the Health Dashboard to request the Uber Service for Guest Users. Any such election is at Company’s sole discretion, and Company therefore will, to the fullest extent permitted by law, indemnify, defend, and hold harmless Uber Health, its Affiliates, and their directors, officers, employees, consultants, agents, successors, and assigns from and against any and all liabilities, damages, losses, costs, and expenses (including reasonable outside attorney fees) with respect to any third-party Claim arising out of or related to the use of the Uber Service by any Guest User.
+
+**9.2.**In addition to Company’s indemnity obligations set forth above and under the Terms, Company will also indemnify, defend and hold harmless Uber Health, its Affiliates and its and their directors, officers, employees, consultants, agents, successors, and assigns from and against any and all claims, liabilities, damages, losses, costs and expenses (including reasonable outside attorney fees) with respect to any third party claim, suit, action or proceeding arising out of or related to: (a) the use of Item Delivery by any Company User or Designated Recipient; (b) any personal injury or damage to property arising from the items requested by Company for delivery; or (c) Company’s inclusion of a Prohibited Item.
+
+## Return to Legal Hub
 
 == doc: uber-health-general-terms ==
 title: Uber Health General Terms and Conditions - United States of America
@@ -16435,9 +16551,43 @@ Company shall promptly notify Uber Health in the event that Company learns or ha
 ## Return to Legal Hub
 
 == doc: uber-health-gpo-addendum ==
-title: Uber Health Gpo Addendum
+title: Uber Health GPO Addendum to the Uber Health General Terms and Conditions - United States of America
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 5/29/2026
+
+# Uber Health GPO Addendum to the Uber Health General Terms and Conditions - United States of America
+
+This Uber Health GPO Addendum (the "**GPO Addendum**”) to the Uber Health General Terms and Conditions (the “**General Terms**” or “**Terms**”) is entered into by and between the company identified within the Uber Health sign-up process (“Company”) and Uber Health, LLC, a Delaware corporation (“**Uber Health**”). This GPO Addendum sets forth the terms and conditions upon which Company may use any and all Health Product(s). Undefined, capitalized terms used herein shall have the meaning ascribed to them in the General Terms or in a respective, applicable Product Addendum.
+In the event of any conflict between the terms of the General Terms and this Product Addendum, the terms of this GPO Addendum shall govern.
+Company’s use of the Health Products is subject to this GPO Addendum, as may be modified or updated by Uber Health as set forth in the General Terms.
+
+### 1. DEFINITIONS.
+
+The following terms, as may be used in this GPO Addendum, shall have the meanings set forth below:
+
+**1.1. “GPO”** means a group purchasing organization, which has negotiated certain terms and conditions on behalf of its GPO Member(s).
+
+**1.2. “GPO Agreement”**means a valid, fully executed agreement between GPO and another party.
+
+**1.2.1. Vizient**. For the purposes of this GPO Addendum, the GPO Agreement between Uber and Vizient is “Vizient-Uber Health GPO Agreement #SV8080.”
+
+**1.2.2. Premier.** For the purposes of this GPO Addendum, the GPO Agreement between Uber and Premier is “Premier-Uber Health GPO Agreement # PP-SV-428.”
+
+**1.2.3. Healthtrust.** For the purposes of this GPO Addendum, the GPO Agreement between Uber and Healthtrust is “Healthtrust-Uber GPO Agreement # HPG-140847.”
+
+### 2. PROVISION OF SERVICES TO COMPANY.
+
+**2.1. Access to Health Products.** Uber Health will enable Company to access and use the Health Products pursuant the Terms. Notwithstanding, in the event of a conflict between the Terms and an applicable GPO Agreement, the terms of the applicable GPO Agreement will control.
+
+## Return to Legal Hub
 
 == doc: uber-one-parking-benefit-terms ==
 title: **Uber One Parking Benefit Terms**
@@ -16474,133 +16624,9 @@ Uber reserves the right to modify or discontinue this benefit, including the app
 ## Return to Legal Hub
 
 == doc: uber-parking-supplemental-terms ==
-title: **Uber Parking Supplemental Terms and Conditions**
+title: Uber Parking Supplemental Terms
 --
-United States
 
-Select language:
-
-English
-
-Last modified: 11/12/2026
-
-# **Uber Parking Supplemental Terms and Conditions**
-
-**1. Scope and Relationship to Other Terms**
-
-These Uber Parking Supplemental Terms ("**Parking Terms**") govern your access to and use of Uber Parking, the feature within the Uber platform that lets you search for, reserve, and pay for off-street parking at participating parking facilities.
-Your use of Uber Parking is also subject to the Uber[General Terms of Use](https://www.uber.com/us/en/legal/general-terms-of-use/)(the "**General Terms**"), the Uber Privacy Notice, and the Uber Community Guidelines, each of which is incorporated by reference.
-Where these Parking Terms conflict with the General Terms as to Uber Parking specifically, these Parking Terms control.
-All other provisions of the General Terms continue to apply in full, including Section 2 (Arbitration Agreement), Section 7 (Payment), Section 8 (Disclaimers; Limitation of Liability; and Indemnity), and Section 9 (Other Provisions).
-
-**2. What Uber Parking Is, and Who Does What**
-
-Uber Parking is a booking and payment surface.
-The parking itself is supplied by the independent owner, operator, lessor or manager of each facility (each, a "**Facility Operator**"). Parking inventory, pricing, availability, access methods, reviews, facility rules, and cancellation policies are sourced from**SpotHero, Inc.**("**SpotHero**"), an Uber subsidiary that operates independently of Uber, that markets Facility Operators’ parking inventory to customers for reservation as a marketing and technology service provider to each Facility Operator, and that receives such information from each applicable Facility Operator.
-
-Uber is the merchant of record for reservations you make through Uber Parking.
-Uber charges you, issues your receipt, and is responsible for processing refunds and adjustments that Uber authorizes.
-Neither Uber nor SpotHero is a parking operator.
-Neither Uber nor SpotHero owns, operates, controls or manages any parking facility, nor do they accept custody of any vehicle, and they are not responsible for the acts or omissions of any Facility Operator.
-Neither Uber nor SpotHero establishes the prices for parking spots.
-Parking inventory, pricing, availability, access instructions, and facility rules are supplied by Facility Operators to SpotHero.
-
-Your right to occupy a parking space is granted by the Facility Operator, not by Uber or SpotHero.
-Your use of the facility is subject to the Facility Operator's rules and policies, if any, posted onsite at the Facility, set forth or referenced in these Parking Terms, or otherwise made available to you at the time of booking.
-By completing a reservation you agree to comply with those rules.
-
-For reservations at facilities operated by the Facility Operator, Metropolis, your use of the facility is also subject to the Metropolis Terms and Conditions:[https://www.metropolis.io/terms](https://www.metropolis.io/terms). Metropolis’s handling of your personal information is described in the Metropolis Privacy Policy:[https://www.metropolis.io/privacy](https://www.metropolis.io/privacy)
-
-**3. Eligibility and Availability**
-
-Uber Parking is available only in markets where Uber has enabled it.
-Availability may be limited or withdrawn at any time.
-Uber Parking is available only to users who hold a valid Uber account in good standing.
-
-You are responsible for holding a valid driver's license and any registration and insurance required by law for the vehicle you park.
-Uber does not verify licenses, registration or insurance.
-
-**4. Reservations**
-
-**Making a reservation.**When you submit a reservation, Uber requests confirmation from SpotHero. Your reservation is not formed until you receive a confirmation from Uber. Inventory and pricing are dynamic and are revalidated when you open a facility's details and again when you tap Confirm & pay. If the space is no longer available, or the price or times have changed, you will be told before any charge is made and you may choose whether to proceed.
-
-**Availability is not guaranteed by Uber.**Uber does not guarantee that a parking space will be physically available on arrival. If you have a reservation and a parking space is unavailable when you arrive, contact Support. You may choose to cancel your reservation and receive a refund to your original payment method, or rebook. If you are unable to rebook your reservation, you will receive a refund to your original payment method. This is your exclusive remedy for a reservation that is not honored, and it is in addition to any rights you have under applicable law that cannot be waived.
-
-**Reservation details are your responsibility.**You are responsible for entering the correct arrival and departure times, location, and vehicle information. Reservations are personal to you and may not be resold or transferred.
-
-**Facility restrictions.**Facilities may impose restrictions including vehicle height and size limits, no re-entry, overnight limits, and oversize-vehicle surcharges. Restrictions are disclosed before you book based on information supplied by the Facility Operator. If your vehicle does not comply, the Facility Operator may refuse entry, and no refund will be due unless you cancel before the applicable cancellation deadline under Section 6.
-
-**5. Pricing, Taxes, Fees and Payment**
-
-**Price displayed.**The price shown for a facility is the total price for the time window you have selected, inclusive of all mandatory fees. Applicable taxes are included in the total presented before you confirm. A fare breakdown is available before payment.
-
-**Oversize vehicle fees.**Certain parking facilities may charge additional fees for oversized vehicles based on vehicle dimensions or other criteria established by the Facility Operator. If Uber is unable to determine whether your vehicle qualifies as oversized based on the vehicle information you provide at the time of booking, any applicable oversize vehicle fee may not be included in the total price displayed at checkout. If your vehicle meets the Facility Operator's oversize criteria, the Facility Operator may charge you an additional, nonrefundable fee upon arrival at the facility.
-
-**Taxes.**Prices include applicable parking, occupancy, sales, use and similar taxes. The Facility Operators are responsible for filing and remitting applicable taxes to the applicable taxing jurisdictions, except in jurisdictions where SpotHero has assumed responsibility for filing and remitting such taxes on behalf of the Facility Operators. In those jurisdictions, SpotHero will file and remit the applicable taxes to the applicable taxing authorities.
-
-**Payment.**By confirming your parking reservation, you authorize Uber– acting as the limited collection agent on behalf of the Facility Operator – to charge your selected payment method for the total reservation amount, including all applicable service fees and taxes, and for any additional amounts that you authorize after booking or incur in connection with changes to your reservation after booking, including extensions. Payment made to Uber fully satisfies your payment obligation to the Facility Operator. Uber may charge your payment method the full, upfront cost of the reservation immediately upon booking or place a temporary pre-authorization hold.
-
-Supported methods are those shown at checkout, which currently include eligible credit and debit cards, Apple Pay, Google Pay, Uber Cash, and Uber gift card balances loaded to Uber Cash.
-
-**Charges on site.**Charges you incur at the facility outside your reservation — including but not limited to overstay, valet gratuities, damage, citations, and towing charges — are between you and the Facility Operator and are not covered by your Uber Parking payment.
-
-**Additional charges for changes.**If you extend or otherwise change a reservation in a way that increases the price, the additional amount is charged as a separate transaction at the time of the change.
-
-**6. Changes, Cancellations and Refunds**
-
-**Cancellation policy.**Unless stated otherwise during checkout, you may cancel for a full refund up to one minute before your reservation start time. Certain facilities, particularly event venues, may impose more restrictive deadlines. If you cancel your reservation before the applicable cancellation deadline, you will receive a refund to your original payment method. Except as provided in Section 4 (Availability is not guaranteed by Uber) once your reservation start time has passed, or once your parking pass has been used to enter the facility, the reservation cannot be cancelled and no refund or credit is due.
-
-**Changes to Reservation Times.**Prior to the start of your reservation, you may change the start or end time of your reservation where supported by the facility, or cancel your reservation subject to the applicable cancellation policy. Once your reservation has begun, you may change the end time of your reservation where supported by the facility, but you may not shorten your reservation to a time that has already passed. Where supported by the facility, shortening or extending your reservation may result in a price adjustment. If an extension results in a price increase, you will be charged the additional amount when you make the change. If shortening results in a price decrease, any applicable refund will be issued to your original payment method after your reservation ends.
-
-**7. Your Parking Pass, Vehicle Information and Entry**
-
-Uber will provide reservation holders with a parking pass, which may include a QR code, access code, or license-plate-based entry, together with entry instructions supplied by the Facility Operator.
-You are responsible for presenting a valid pass and for following the facility's entry procedure.
-Uber is not responsible for entry failures caused by facility equipment, staffing, or Facility Operator error, but will assist in seeking a remedy under Section 4.
-
-**Vehicle information.**You must provide accurate vehicle information. A license plate is required at facilities that use license-plate recognition. Where a facility uses license-plate recognition, your plate number is shared with that facility and its systems for entry and enforcement. Updates to a saved vehicle's license plate apply automatically to your existing and future reservations. You may not delete a vehicle associated with an active reservation that requires it.
-
-**Navigation.**Directions and entrance guidance are provided for convenience, are based on third-party data, and may be inaccurate. You remain responsible for driving safely and complying with traffic laws.
-
-**8. Communications**
-
-You agree that Uber and SpotHero may send you communications relating to your reservation by email and text message.
-Message and data rates may apply.
-You may stop text messages by replying STOP, which may prevent you from receiving reservation updates.
-Marketing communications are separate and are governed by your marketing preferences.
-
-**9. Uber One Benefits**
-
-Eligible Uber One members in the United States can earn Uber Credits on completed Uber Parking reservations, calculated on the total booking amount including base rate, taxes and applicable fees.
-Reward eligibility, timing, and amounts are subject to applicable terms and conditions presented at time of booking and the[Uber One Parking Benefit Terms](https://www.uber.com/us/en/legal/uber-one-parking-benefit-terms/).
-
-**10. Ratings and Facility Information**
-
-Facility descriptions, photographs, amenities, accessibility attributes, availability, pricing and ratings are supplied by SpotHero and Facility Operators.
-Uber does not independently verify this information and does not warrant that it is accurate, complete or current.
-Ratings reflect the experiences of parkers and are not endorsements by Uber.
-
-**11. Disclaimers, Liability and Support**
-
-Uber is responsible as merchant of record for charging you correctly and for processing refunds and adjustments that Uber authorizes.
-Uber is not responsible for the condition, security, safety, or operation of any parking facility, for the availability of any space beyond the remedy in Section 4, or for loss of or damage to any vehicle or its contents.
-Claims of that kind are between you and the Facility Operator.
-
-All disclaimers and limitations of liability in Section 8 of the General Terms apply to Uber Parking.
-Nothing in these Parking Terms limits any liability that cannot be limited under applicable law.
-
-**12. Dispute Resolution**
-
-Disputes arising out of or relating to Uber Parking, including disputes about charges, refunds and Uber One benefits, are governed by the Arbitration Agreement in Section 2 of the General Terms, to the fullest extent permitted by law.
-Disputes concerning the physical parking service, facility conduct, or vehicle loss or damage may also involve the Facility Operator and are subject to that operator's terms.
-
-**13. Changes to These Terms**
-
-Uber may modify these Parking Terms in accordance with the General Terms.
-Material changes will be notified where required by law.
-Changes do not apply retroactively to reservations already confirmed.
-
-## Return to Legal Hub
 
 == doc: uber-pro-program-terms ==
 title: **Uber Pro Terms And Conditions**
@@ -17477,7 +17503,24 @@ TrueCar operates the TrueCar Auto Buying Program and Uber is not responsible for
 == doc: zero-tolerance-policy ==
 title: Zero Tolerance Policy
 --
+Select language:
 
+English
+
+Last modified: 5/19/2023
+
+# Zero Tolerance Policy
+
+Uber does not tolerate the use of alcohol or drugs by drivers using the Uber app.
+If you believe your driver may be under the influence of drugs or alcohol, please ask the driver to END THE TRIP IMMEDIATELY.
+Then exit the car and call 911.
+
+After the driver has ended the trip, please report any feedback directly in the app by tapping Help from the menu and selecting your issue.
+You can also get in contact by visiting [help.uber.com](https://help.uber.com/) or emailing [customercomplaints@uber.com](mailto:customercomplaints@uber.com).
+
+Read Uber's [Community Guidelines](https://www.uber.com/legal/en/document/?name=general-community-guidelines) to learn more about how Uber enforces this policy.
+
+## Return to Legal Hub
 
 == doc: zero-tolerance-policy-us ==
 title: **Zero Tolerance Policy**
