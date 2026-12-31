@@ -2464,9 +2464,43 @@ Users who submit false information to Uber or otherwise engage in fraudulent act
 ## Return to Legal Hub
 
 == doc: ev-data-sharing-terms ==
-title: Ev Data Sharing Terms
+title: Electric Vehicle Data Sharing Terms & Conditions
 --
+Select language:
 
+English
+
+Last modified: 2/10/2026
+
+# Electric Vehicle Data Sharing Terms & Conditions
+
+These Electric Vehicle Data Sharing Terms & Conditions supplement the Platform Access Agreement and all other contracts that govern your access to and use of the Uber Platform.
+By opting into electric vehicle (EV) data sharing, you authorize and consent to sharing your vehicle’s battery data with Uber so Uber can offer on-demand ride offers within your estimated available mileage range.
+You acknowledge that you have the necessary rights and licenses, consents, permissions, waivers and releases to share your EV’s battery data.
+
+Uber will periodically receive your EV’s estimated available battery range and use the data to offer eligible on-demand trips that are shorter than your estimated available remaining battery range.
+If Uber is unable to collect your estimated available battery range, you will receive on-demand ride offers as normal.
+
+Available battery range will vary based on your vehicle type and manufacturer’s range estimation functionality.
+In addition, range estimates depend on factors such as battery type and size, battery age, weather, speed of travel, idle time, city, acceleration, elevation, and use of vehicle features like air conditioner, heater, radio and heated or cooled seats, and many others.
+
+Uber is providing an estimated available mileage range that is an estimate based on the information we receive from your EV and internal data, and there may be a difference between your EV’s *estimated* range and *actual* travel range.
+Estimated available mileage ranges are estimates only and may not be accurate.
+You are encouraged to monitor your EV’s actual battery range before accepting trips.
+**By agreeing to these EV Battery Sharing Terms and Conditions, you understand that you may receive fewer trip offers or experience higher wait times between offers to account for eligible trips that meet your estimated available battery range.**
+
+Vehicle battery data sharing only applies to on-demand rides trips; it does not apply to Reserve or Eats trips.
+Only certain EVs are eligible.
+You can revoke future sharing at any time by disabling vehicle data sharing for all your vehicles (to disable, navigate to Menu > Vehicles > Connect your Vehicles).
+
+To enable these features and support their functionality and accuracy, Uber may work with third-party partners such as [Volteras](https://www.volteras.com/) and [Smartcar](https://smartcar.com/). In this context, Uber shares certain vehicle-related data, such as your VIN, with these partners and receives battery-related data in return.
+These partners process such data under their own privacy notices and in accordance with applicable data protection laws.
+
+Any electric vehicles you add in the future will be subject to the same data sharing and these terms.
+You can manage your connections and opt out of data sharing with these partners at any time.
+Uber will only receive and use the data as described in these terms.
+
+## Return to Legal Hub
 
 == doc: firearms-prohibition-policy ==
 title: **Uber Firearms Prohibition Policy**
@@ -3177,9 +3211,75 @@ We may provide a certification from our records custodian but are generally not 
 ## Return to Legal Hub
 
 == doc: home-currency-pricing-terms ==
-title: Home Currency Pricing Terms
+title: **Preferred Currency Pricing**
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 12/19/2026
+
+# **Preferred Currency Pricing**
+
+Uber’s Preferred Currency Pricing enables you to pay for charges for transportation services in your home currency when you are traveling abroad.
+
+Uber offers Preferred Currency Pricing in select locations; these terms apply when making use of Preferred Currency Pricing.
+
+When you are traveling in a market where Preferred Currency Pricing is available, Uber may automatically assign your home currency as your 'Preferred Currency' in your wallet.**“Preferred Currency”**refers to the currency selected in your wallet as the preferred currency for billing of transportation services offered on the Uber platform.
+If we are unable to determine your home currency or if you have not designated a Preferred Currency, trip fare prices will be displayed in the Local Currency and you will be charged in that currency.
+“**Local Currency**” refers to the currency of the location where you book the ride.
+You may change your Preferred Currency at any time by logging on to the Uber app and navigating to the ‘Preferred Currency’ settings in your wallet.
+Your updated preferences will apply on subsequent Uber rides.
+
+For all eligible rides, your fare will be displayed in your Preferred Currency.
+Unless otherwise stated herein or you opt out of Preferred Currency Pricing, you will view trip fare prices and will be charged in your Preferred Currency.**Use of Preferred Currency Pricing will be subject to a currency conversion fee equal to 1.5% of the Local Currency value of the total trip fare**(including all applicable taxes and fees as required by law and after application of any eligible discounts or promotions) (“**Conversion Fee**”). A lower Conversion Fee may apply in certain markets.The exchange rate applied to your total amount is based on rates provided by our financial partner.
+Uber does not set the exchange rate.
+The exchange rate will be displayed in the fare breakdown provided to you prior to booking and purchasing your ride.
+Preferred Currency is an optional feature and you always have the ability to opt out of paying in your Preferred Currency at checkout or selecting a different payment profile before booking your ride to avoid the Conversion Fee.
+
+For Reserve trips, the exchange rate applied to your trip fare is determined when your trip is completed, not at the time of booking, and the amount charged in your Preferred Currency may therefore differ from the estimate shown at booking.
+If a cancellation fee applies, the exchange rate will be applied at the time of cancellation.
+
+Your credit card issuer or bank may impose additional fees, which may increase the overall cost of your purchase.
+The Conversion Fee assessed by Uber will apply even if your credit card does not charge a foreign transaction fee.
+Please refer to your credit card’s applicable terms and conditions or contact your credit card issuer to learn more about fees that may apply to foreign transactions.
+Uber does not represent or guarantee that utilizing Preferred Currency Pricing will provide any cost savings over using your credit card’s currency conversion process.
+
+MAKE SURE YOU UNDERSTAND THE COSTS OF CURRENCY CONVERSION AS THEY MAY BE DIFFERENT DEPENDING ON WHETHER YOU SELECT YOUR HOME CURRENCY OR THE TRANSACTION CURRENCY.
+
+You will receive a receipt at the end of your trip with all charges (including the Conversion Fee) outlined in the Local Currency as well as in your Preferred Currency and in the regions where required, the relevant euro foreign exchange reference rates issued by the European Central Bank.
+
+Preferred Currency Pricing is available for select Uber rides only, and cannot be used for any other Uber products or services at this time.
+Preferred Currency Pricing may not be used with certain selected payment methods, including certain pre-paid travel cards and debit multi-currency cards.
+Uber Cash cannot be used in conjunction with Preferred Currency Pricing.
+
+For eligible business profile trips linked to an organization, the organization’s currency preference will apply.
+If your organization uses Preferred Currency Pricing, a conversion fee may be charged on all portions of the trip, including amounts you pay personally beyond your organization's coverage.
+Check your Wallet's 'Preferred Currency' settings to view details.
+
+Preferred Currency Pricing is offered only in supported countries and currencies.
+If you are booking a ride in a country where Preferred Currency Pricing is not supported, trip fares will be displayed in the Local Currency only (even if a Preferred Currency is designated in your wallet). For more information on Preferred Currency Pricing, visit our[Help Center](https://help.uber.com/riders/article/currency-preferences?nodeId=5516e136-de14-4b09-9db8-97e59c499201).
+
+Uber reserves the right to amend or cancel Preferred Currency Pricing at any time.
+Your continued use of Preferred Currency Pricing will indicate your acceptance of any amendment of these terms.
+
+Preferred Currency Pricing is a service provided by Uber B.V.
+in connection with transactions occurring in the Eurozone, the United Kingdom, Mexico, Colombia, and United Arab Emirates.
+Preferred Currency Pricing is made available by Uber Technologies Inc. for transactions occurring in the United States, by Uber International Technologies Corporation for transactions occurring in Canada, by Uber Japan K.K.
+for transactions occurring in Japan, and by Uber do Brasil Tecnologia Ltda for transactions occurring in Brazil.
+The place of supply and the VAT treatment are determined by your country of residence, in accordance with applicable tax laws.
+
+Except for services provided by Uber B.V.,**Uber does not provide FX services**.
+
+If you are outside Brazil and choose to pay in BRL as your Preferred Currency instead of the Local Currency, third-party payment and FX partners process the international payment and currency conversion through authorized financial institutions.
+Applicable Brazilian tax (IOF) is calculated upon currency conversion and may be charged separately by those partners, not Uber, in addition to the amount initially shown.
+Consistent with the disclosures provided to you and with your consent, Uber may collect and share your CPF with these partners to satisfy anti-money laundering and foreign exchange regulatory requirements (modifying your CPF may require re-confirmation).
+
+## Return to Legal Hub
 
 == doc: non-discrimination-policy ==
 title: **Uber Non-Discrimination Policy**
@@ -4160,9 +4260,112 @@ United States
 ## Return to Legal Hub
 
 == doc: pp-consumer-health-data ==
-title: Pp Consumer Health Data
+title: Consumer Health Data Privacy Policy and Notice
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 10/15/2025
+
+# Consumer Health Data Privacy Policy and Notice
+
+This Consumer Health Data Privacy Policy and Notice (“Policy”) describes Uber’s processing of consumer health data under Washington’s My Health My Data Act and Nevada’s Health Privacy Law.
+This Policy supplements the information regarding Uber’s processing of user personal data described in its [Privacy Notice](https://www.uber.com/legal/en/document/?name=privacy-notice&country=united-states&lang=en).
+
+### Consumer Health Data We Collect
+
+For purposes of this Policy, “consumer health data” (“CHD”) shall have the meaning set forth in Washington’s My Health My Data Act, which defines CHD as “personal information that is linked or reasonably linkable to a consumer and that identifies the consumer’s past, present, or future physical or mental health status.”
+
+This may include some personal data that Uber collects in connection with your use of our services, including:
+
+- Precise location information that could reasonably indicate your attempt to acquire or receive health services or supplies. For example, Uber collects precise location information from riders and/or drivers during trips, including those to hospitals or other locations where you could receive health-related services.
+
+- Usage of Uber services or features that may indicate information regarding your health or receipt of health services or supplies. For example, we may collect such information when you request trips in [wheelchair accessible vehicles](https://www.uber.com/us/en/ride/uberwav/), indicate your allergies when submitting food delivery requests to merchants, use in-app accessibility features that may indicate disabilities, or request wait-time fee waivers due to disabilities.
+
+- Information relating to deliveries of prescription drugs or other items that may relate to your health.
+
+- Photographs, including those which Uber may use to detect and prevent fraud.
+
+- Other information that may be used to infer or derive data related to individuals’ physical or mental health status.
+
+CHD does NOT include information that meets the definition of “protected health information” under the Health Insurance Portability and Accountability Act of 1996.
+
+### Sources of Consumer Health Data
+
+We collect personal data, which may include CHD, from the sources described in the ***The data we collect***section (Section III.A) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice). This includes collecting data:
+
+- When you submit it to Uber.
+
+- When you use Uber’s services. This includes collecting location data, and transaction data including the type of services requested or provided and trip or order details (such as date and time, requested pick-up and drop off addresses, distance traveled and items ordered).
+
+- From Uber account owners who request services for or on behalf of other users, or who enable other users to request or receive services through their business accounts.
+
+- Other sources, such as public health officials.
+
+For additional information on the personal data Uber collects, please see the ***The data we collect*** section(Section III.A) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice).
+
+### How We Use Consumer Health Data
+
+We collect and use personal data, which may include CHD, to provide the services that you request.
+This includes using personal data to enable transportation, delivery and other services/features, including for purposes of calculating prices and fares; using location data to navigate rider pick-ups and order drop-offs; calculating ETAs, and tracking the progress of rides or deliveries; matching available drivers and delivery persons to users requesting services; and enabling accessibility features.
+
+We also collect and use personal data, including CHD, for purposes of:
+
+- **Safety, fraud protection and security.**We may use CHD to help maintain the safety, security, and integrity of our services and users, including to prevent, detect, and combat fraud.
+
+- **For customer support**. This includes using CHD to investigate and address user concerns and to monitor and improve our customer support responses and processes.
+
+- **Research and development.**This includes analysis, machine learning, product development, research, and testing.
+
+- **Legal proceedings and requirements.**We may use CHD to investigate or address claims or disputes relating to use of Uber’s services, to satisfy requirements under applicable laws, regulations, operating licenses or agreements, insurance policies, or pursuant to legal process or governmental request, including from law enforcement.
+
+For additional information on our uses of personal data, please see the ***How we use data* section**(Section III.B) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice).
+
+### Sharing Consumer Health Data
+
+We may share CHD for purposes of providing services that you request.
+
+For example, we share:
+
+- your first name, delivery address, and order information (including drug prescriptions, special instructions, allergies or food preferences) with the restaurant or merchant you order from, and with the delivery person.
+
+- your first name and last initial with your driver or delivery person, as well as the location of your pick-up or trip/order destination.
+
+- your data when you use a feature that involves data sharing with other users, such as ETA sharing or certain accessibility features.
+
+We may also share personal data, which may include CHD, with your consent.
+For example, we enable riders to share their real-time location data with their drivers or delivery persons (as applicable).
+
+We may also share personal data, which may include CHD:
+
+- with our subsidiaries and affiliates to help us provide our services or conduct data processing on our behalf.
+
+- with payment processors and facilitators, including [PayPal](https://www.paypal.com/privacy) and [Hyperwallet](https://www.hyperwallet.com/privacy-policy/).
+
+- with Uber service providers, including cloud storage providers, customer support platform and service providers, service providers that assist Uber to enhance the safety and security of Uber apps and services, and service providers that provide us with artificial intelligence and machine learning tools and services.
+
+- with [Google](https://policies.google.com/privacy?hl=en-US), in connection with the use of Google Maps in Uber’s apps.
+
+- for legal reasons or in the event of a dispute. This includes sharing users’ data if we believe it’s required by applicable law, regulation, operating license or agreement, legal process or governmental request, insurance policy, or where the disclosure is otherwise appropriate due to safety or similar concerns. This also includes sharing data with law enforcement officials, public health officials, other government authorities, airports (if required by the airport authorities as a condition of operating on airport property), insurance companies, or other third parties as necessary to enforce our Terms of Service, user agreements, or other policies; to protect Uber’s rights or property or the rights, safety, or property of others; or in the event of a claim or dispute relating to the use of our services.
+
+For more information on Uber’s sharing of personal data, please see the ***Data sharing and disclosure***section (Section III.D) of Uber’s [Privacy Notice](https://www.uber.com/legal/en/document/?country=united-states&lang=en&name=privacy-notice).
+
+### 
+
+### How to Exercise Your Rights
+
+The laws of your state may provide you with certain rights with respect to consumer health data, including the rights to access or delete your data.
+
+You can submit these requests [here](https://help.uber.com/riders/article/submit-a-privacy-inquiry?nodeId=489292a2-27ce-42f5-9a47-d4dd017559fd), and/or through Uber’s [Privacy Center](https://privacy.uber.com/privacy/center).
+
+If your request is denied, you may appeal that decision by contacting us [here](https://help.uber.com/riders/article/submit-a-privacy-inquiry?nodeId=489292a2-27ce-42f5-9a47-d4dd017559fd). If your appeal is unsuccessful, and you are a resident of Washington, you can raise a concern or lodge a complaint with the Washington State Attorney General [here](http://www.atg.wa.gov/file-complaint).
+
+## Return to Legal Hub
 
 == doc: pp-overview ==
 title: Pp Overview
@@ -8837,9 +9040,65 @@ You further understand that the [General Terms of Use](https://www.uber.com/lega
 ## Return to Legal Hub
 
 == doc: tos-teens-parents ==
-title: Tos Teens Parents
+title: **Teen Account Terms of Use (Parent or Guardian)**
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 10/21/2026
+
+These terms apply to the use of the Services by your teenager, or by you in connection with your teenager.
+Terminology in these Teen Account Terms of Use that is not otherwise defined has the meanings in the[General Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=canada&lang=en&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81).
+
+# **Teen Account Terms of Use (Parent or Guardian)**
+
+By creating an Uber account for your teenager (“Teen Account”), you attest that you have legal authority to act on your child’s behalf, and have conferred with any other parent or legal guardian of the child, if and where required.
+You attest that your child (referred to below as your “Teen”) is between the ages of 13 and 17. You acknowledge and understand Uber has no duty or obligation to confer with, or seek consent from, any other parent/guardian.
+You represent you have obtained the consent of your Teen to share their personal information with Uber, if and where required.
+You have or will review the[Teen Account Terms of Use](https://www.uber.com/legal/document/?name=uber-teens-terms-of-use---teens&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)with your Teen, and on behalf of your Teen, you agree to those Terms.
+You agree that Uber may contact your Teen regarding issues and incidents reported by you or others.
+By creating a Teen Account, you hereby confirm authorization for each and every prearranged ride for your Teen.
+You may revoke that authorization at any time by removing your teen from your duly authorized family account.
+You also understand that should you wish for your Teen to no longer have access to their Teen Account, you are responsible for revoking their access by removing them from your Uber Family profile.
+
+IMPORTANT: PLEASE BE ADVISED THAT THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)APPLIES TO THIS AGREEMENT AND CONTAINS PROVISIONS THAT GOVERN HOW CLAIMS BETWEEN YOU AND YOUR TEEN, AND UBER, CAN BE BROUGHT, INCLUDING AN ARBITRATION AGREEMENT AND/OR REQUIREMENT.
+PLEASE REVIEW THE ARBITRATION AGREEMENT CAREFULLY, AS IT REQUIRES YOU AND YOUR TEEN TO RESOLVE ALL DISPUTES WITH UBER ON AN INDIVIDUAL BASIS AND, WITH LIMITED EXCEPTIONS, THROUGH FINAL AND BINDING ARBITRATION.
+BY ENTERING INTO THIS AGREEMENT, YOU EXPRESSLY ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTAND ALL OF THE TERMS OF THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)AND HAVE TAKEN TIME TO CONSIDER THE CONSEQUENCES OF THIS IMPORTANT DECISION FOR YOU AND YOUR TEEN.
+
+You consent to Uber communicating directly with your Teen, including in situations where they or others (e.g., a driver) may report an issue or incident.
+This communication may occur through the Uber App, over the phone, by email, or otherwise.
+Uber may, at its discretion, make a good faith effort to notify you and secure your presence before speaking with your Teen.
+However, your involvement is not a prerequisite to any communication with your Teen.
+You further understand and agree that there is no expectation of privacy as between you and your Teen with regard to information either of you provide to Uber.
+
+You agree that only you, your Teen, and adult and minor guests on trips (13-17 years old with parental consent) may access the Services using the Teen Account.
+Minor guests may not ride using the Teen Account without parental consent and without your Teen also on the trip, and may not otherwise use the Teen Account to access Services.
+You and your Teen are fully responsible for ensuring that the Teen Account is only used for authorized purposes.
+
+Your local jurisdiction may have laws and regulations governing when, where, or how your Teen may use the Uber App and Services.
+You understand you and your Teen are responsible for knowing and obeying all laws or regulations that could impact your Teen’s use of their account and the Uber App.
+Your local jurisdiction may also have laws and regulations governing how Uber must respond in the event of an incident involving your Teen or their authorized guests, and you understand that Uber may be required to take certain actions, including mandatory reporting to designated authorities.
+
+Where allowed by local, provincial, state, and/or federal law and enabled in the Uber App, Uber may facilitate the use of audio and/or video recording on your trips.
+By permitting use of the Teen Account and allowing the Uber App to access your Teen’s mobile device’s microphone, you consent to in-app audio recording on your trips via your Teen’s mobile device.
+Should you not wish to provide that consent, you or your Teen may disable the in-app feature on their mobile device.
+
+You also consent to recording by drivers if they so choose (using their phone, dashcams, Uber App, or other recording methods) on your Teen’s trips.
+
+You agree that you are financially responsible for your Teen’s use of their Teen Account as well as use of the Teen Account by any other person.
+You also agree to indemnify and hold harmless Uber for any and all conduct by your Teen and those taking trips using the Teen Account.
+
+You acknowledge the[Privacy Notice](https://www.uber.com/legal/document/?name=privacy-notice&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81), and understand it governs our use of both your data and that of your Teen.
+You also acknowledge the[Community Guidelines](https://www.uber.com/legal/document/?name=general-community-guidelines&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81), and understand that both your account and the Teen Account may be impacted if you or your Teen fails to adhere to those Guidelines or these Teen Account Terms of Use.
+You further understand that the[General Terms of Use](https://www.uber.com/legal/document/?name=general-terms-of-use&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)apply to your Teen’s use of the Uber Services and their Teen Account, including but not limited to the arbitration provisions therein.
+You also understand and agree that the[Uber Reserve Terms of Use](https://www.uber.com/legal/en/document/?name=uber-reserve-terms&country=united-states&lang=en&uclick_id=487ed86b-b3b8-42d5-bee7-f5629688df81)shall apply to you with respect to your Teen’s use of their Teen Account.
+
+## Return to Legal Hub
 
 == doc: tos-uber-cash ==
 title: **Uber Cash User Agreement**
@@ -16624,9 +16883,133 @@ Uber reserves the right to modify or discontinue this benefit, including the app
 ## Return to Legal Hub
 
 == doc: uber-parking-supplemental-terms ==
-title: Uber Parking Supplemental Terms
+title: **Uber Parking Supplemental Terms and Conditions**
 --
+United States
 
+Select language:
+
+English
+
+Last modified: 11/12/2026
+
+# **Uber Parking Supplemental Terms and Conditions**
+
+**1. Scope and Relationship to Other Terms**
+
+These Uber Parking Supplemental Terms ("**Parking Terms**") govern your access to and use of Uber Parking, the feature within the Uber platform that lets you search for, reserve, and pay for off-street parking at participating parking facilities.
+Your use of Uber Parking is also subject to the Uber[General Terms of Use](https://www.uber.com/us/en/legal/general-terms-of-use/)(the "**General Terms**"), the Uber Privacy Notice, and the Uber Community Guidelines, each of which is incorporated by reference.
+Where these Parking Terms conflict with the General Terms as to Uber Parking specifically, these Parking Terms control.
+All other provisions of the General Terms continue to apply in full, including Section 2 (Arbitration Agreement), Section 7 (Payment), Section 8 (Disclaimers; Limitation of Liability; and Indemnity), and Section 9 (Other Provisions).
+
+**2. What Uber Parking Is, and Who Does What**
+
+Uber Parking is a booking and payment surface.
+The parking itself is supplied by the independent owner, operator, lessor or manager of each facility (each, a "**Facility Operator**"). Parking inventory, pricing, availability, access methods, reviews, facility rules, and cancellation policies are sourced from**SpotHero, Inc.**("**SpotHero**"), an Uber subsidiary that operates independently of Uber, that markets Facility Operators’ parking inventory to customers for reservation as a marketing and technology service provider to each Facility Operator, and that receives such information from each applicable Facility Operator.
+
+Uber is the merchant of record for reservations you make through Uber Parking.
+Uber charges you, issues your receipt, and is responsible for processing refunds and adjustments that Uber authorizes.
+Neither Uber nor SpotHero is a parking operator.
+Neither Uber nor SpotHero owns, operates, controls or manages any parking facility, nor do they accept custody of any vehicle, and they are not responsible for the acts or omissions of any Facility Operator.
+Neither Uber nor SpotHero establishes the prices for parking spots.
+Parking inventory, pricing, availability, access instructions, and facility rules are supplied by Facility Operators to SpotHero.
+
+Your right to occupy a parking space is granted by the Facility Operator, not by Uber or SpotHero.
+Your use of the facility is subject to the Facility Operator's rules and policies, if any, posted onsite at the Facility, set forth or referenced in these Parking Terms, or otherwise made available to you at the time of booking.
+By completing a reservation you agree to comply with those rules.
+
+For reservations at facilities operated by the Facility Operator, Metropolis, your use of the facility is also subject to the Metropolis Terms and Conditions:[https://www.metropolis.io/terms](https://www.metropolis.io/terms). Metropolis’s handling of your personal information is described in the Metropolis Privacy Policy:[https://www.metropolis.io/privacy](https://www.metropolis.io/privacy)
+
+**3. Eligibility and Availability**
+
+Uber Parking is available only in markets where Uber has enabled it.
+Availability may be limited or withdrawn at any time.
+Uber Parking is available only to users who hold a valid Uber account in good standing.
+
+You are responsible for holding a valid driver's license and any registration and insurance required by law for the vehicle you park.
+Uber does not verify licenses, registration or insurance.
+
+**4. Reservations**
+
+**Making a reservation.**When you submit a reservation, Uber requests confirmation from SpotHero. Your reservation is not formed until you receive a confirmation from Uber. Inventory and pricing are dynamic and are revalidated when you open a facility's details and again when you tap Confirm & pay. If the space is no longer available, or the price or times have changed, you will be told before any charge is made and you may choose whether to proceed.
+
+**Availability is not guaranteed by Uber.**Uber does not guarantee that a parking space will be physically available on arrival. If you have a reservation and a parking space is unavailable when you arrive, contact Support. You may choose to cancel your reservation and receive a refund to your original payment method, or rebook. If you are unable to rebook your reservation, you will receive a refund to your original payment method. This is your exclusive remedy for a reservation that is not honored, and it is in addition to any rights you have under applicable law that cannot be waived.
+
+**Reservation details are your responsibility.**You are responsible for entering the correct arrival and departure times, location, and vehicle information. Reservations are personal to you and may not be resold or transferred.
+
+**Facility restrictions.**Facilities may impose restrictions including vehicle height and size limits, no re-entry, overnight limits, and oversize-vehicle surcharges. Restrictions are disclosed before you book based on information supplied by the Facility Operator. If your vehicle does not comply, the Facility Operator may refuse entry, and no refund will be due unless you cancel before the applicable cancellation deadline under Section 6.
+
+**5. Pricing, Taxes, Fees and Payment**
+
+**Price displayed.**The price shown for a facility is the total price for the time window you have selected, inclusive of all mandatory fees. Applicable taxes are included in the total presented before you confirm. A fare breakdown is available before payment.
+
+**Oversize vehicle fees.**Certain parking facilities may charge additional fees for oversized vehicles based on vehicle dimensions or other criteria established by the Facility Operator. If Uber is unable to determine whether your vehicle qualifies as oversized based on the vehicle information you provide at the time of booking, any applicable oversize vehicle fee may not be included in the total price displayed at checkout. If your vehicle meets the Facility Operator's oversize criteria, the Facility Operator may charge you an additional, nonrefundable fee upon arrival at the facility.
+
+**Taxes.**Prices include applicable parking, occupancy, sales, use and similar taxes. The Facility Operators are responsible for filing and remitting applicable taxes to the applicable taxing jurisdictions, except in jurisdictions where SpotHero has assumed responsibility for filing and remitting such taxes on behalf of the Facility Operators. In those jurisdictions, SpotHero will file and remit the applicable taxes to the applicable taxing authorities.
+
+**Payment.**By confirming your parking reservation, you authorize Uber– acting as the limited collection agent on behalf of the Facility Operator – to charge your selected payment method for the total reservation amount, including all applicable service fees and taxes, and for any additional amounts that you authorize after booking or incur in connection with changes to your reservation after booking, including extensions. Payment made to Uber fully satisfies your payment obligation to the Facility Operator. Uber may charge your payment method the full, upfront cost of the reservation immediately upon booking or place a temporary pre-authorization hold.
+
+Supported methods are those shown at checkout, which currently include eligible credit and debit cards, Apple Pay, Google Pay, Uber Cash, and Uber gift card balances loaded to Uber Cash.
+
+**Charges on site.**Charges you incur at the facility outside your reservation — including but not limited to overstay, valet gratuities, damage, citations, and towing charges — are between you and the Facility Operator and are not covered by your Uber Parking payment.
+
+**Additional charges for changes.**If you extend or otherwise change a reservation in a way that increases the price, the additional amount is charged as a separate transaction at the time of the change.
+
+**6. Changes, Cancellations and Refunds**
+
+**Cancellation policy.**Unless stated otherwise during checkout, you may cancel for a full refund up to one minute before your reservation start time. Certain facilities, particularly event venues, may impose more restrictive deadlines. If you cancel your reservation before the applicable cancellation deadline, you will receive a refund to your original payment method. Except as provided in Section 4 (Availability is not guaranteed by Uber) once your reservation start time has passed, or once your parking pass has been used to enter the facility, the reservation cannot be cancelled and no refund or credit is due.
+
+**Changes to Reservation Times.**Prior to the start of your reservation, you may change the start or end time of your reservation where supported by the facility, or cancel your reservation subject to the applicable cancellation policy. Once your reservation has begun, you may change the end time of your reservation where supported by the facility, but you may not shorten your reservation to a time that has already passed. Where supported by the facility, shortening or extending your reservation may result in a price adjustment. If an extension results in a price increase, you will be charged the additional amount when you make the change. If shortening results in a price decrease, any applicable refund will be issued to your original payment method after your reservation ends.
+
+**7. Your Parking Pass, Vehicle Information and Entry**
+
+Uber will provide reservation holders with a parking pass, which may include a QR code, access code, or license-plate-based entry, together with entry instructions supplied by the Facility Operator.
+You are responsible for presenting a valid pass and for following the facility's entry procedure.
+Uber is not responsible for entry failures caused by facility equipment, staffing, or Facility Operator error, but will assist in seeking a remedy under Section 4.
+
+**Vehicle information.**You must provide accurate vehicle information. A license plate is required at facilities that use license-plate recognition. Where a facility uses license-plate recognition, your plate number is shared with that facility and its systems for entry and enforcement. Updates to a saved vehicle's license plate apply automatically to your existing and future reservations. You may not delete a vehicle associated with an active reservation that requires it.
+
+**Navigation.**Directions and entrance guidance are provided for convenience, are based on third-party data, and may be inaccurate. You remain responsible for driving safely and complying with traffic laws.
+
+**8. Communications**
+
+You agree that Uber and SpotHero may send you communications relating to your reservation by email and text message.
+Message and data rates may apply.
+You may stop text messages by replying STOP, which may prevent you from receiving reservation updates.
+Marketing communications are separate and are governed by your marketing preferences.
+
+**9. Uber One Benefits**
+
+Eligible Uber One members in the United States can earn Uber Credits on completed Uber Parking reservations, calculated on the total booking amount including base rate, taxes and applicable fees.
+Reward eligibility, timing, and amounts are subject to applicable terms and conditions presented at time of booking and the[Uber One Parking Benefit Terms](https://www.uber.com/us/en/legal/uber-one-parking-benefit-terms/).
+
+**10. Ratings and Facility Information**
+
+Facility descriptions, photographs, amenities, accessibility attributes, availability, pricing and ratings are supplied by SpotHero and Facility Operators.
+Uber does not independently verify this information and does not warrant that it is accurate, complete or current.
+Ratings reflect the experiences of parkers and are not endorsements by Uber.
+
+**11. Disclaimers, Liability and Support**
+
+Uber is responsible as merchant of record for charging you correctly and for processing refunds and adjustments that Uber authorizes.
+Uber is not responsible for the condition, security, safety, or operation of any parking facility, for the availability of any space beyond the remedy in Section 4, or for loss of or damage to any vehicle or its contents.
+Claims of that kind are between you and the Facility Operator.
+
+All disclaimers and limitations of liability in Section 8 of the General Terms apply to Uber Parking.
+Nothing in these Parking Terms limits any liability that cannot be limited under applicable law.
+
+**12. Dispute Resolution**
+
+Disputes arising out of or relating to Uber Parking, including disputes about charges, refunds and Uber One benefits, are governed by the Arbitration Agreement in Section 2 of the General Terms, to the fullest extent permitted by law.
+Disputes concerning the physical parking service, facility conduct, or vehicle loss or damage may also involve the Facility Operator and are subject to that operator's terms.
+
+**13. Changes to These Terms**
+
+Uber may modify these Parking Terms in accordance with the General Terms.
+Material changes will be notified where required by law.
+Changes do not apply retroactively to reservations already confirmed.
+
+## Return to Legal Hub
 
 == doc: uber-pro-program-terms ==
 title: **Uber Pro Terms And Conditions**
