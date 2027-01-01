@@ -2376,92 +2376,7 @@ If you want to stop sharing these details with your Hero, [delete](https://help.
 == doc: drowsy-driving-policy ==
 title: Drowsy Driving Policy
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 6/17/2021
-
-# Drowsy Driving Policy
-
-Every driver or delivery person who uses the Uber platform has a responsibility to drive safely and follow the established rules of the road.
-If we receive serious or repeated reports of drowsy driving, the driver or delivery person may lose access to their account, as stated in their Platform Access Agreement with Uber.*****
-
-### What is drowsy driving?
-
-Drowsy driving is driving when you are tired; here are some ways drivers and riders may notice that someone is driving drowsy:
-
-- Appearing tired, exhausted, or sleepy
-
-- Frequently blinking, having trouble keeping their head up and/or eyes on the road
-
-- Frequently yawning
-
-- Nodding off
-
-- Following other vehicles too closely
-
-- Unable to keep their vehicle in the lane or on the road
-
-### Why is drowsy driving unsafe?
-
-According to the Governors Highway Safety Association ([GHSA](https://www.ghsa.org/)), a lack of sleep may lead to and may cause:
-
-- Slower reaction times
-
-- Impaired judgment, situational awareness, and vision
-
-- Increased levels of risk-taking
-
-- Frequent blinking or microsleep, where someone literally dozes off for a few seconds while driving
-
-- Problems with information processing
-
-- Memory impairment (for example, around how many hours they’ve driven)
-
-- Attention failure (for example, not paying attention to traffic signs)
-
-### How can a driver prevent drowsy driving? Here are some tips from GHSA:
-
-- **Be well rested before hitting the road.** Several nights of fewer than 7-8 hours of sleep slows reaction time and results in a sleep debt. It may take several nights of being well rested to repay that debt and make someone ready for a long road trip.
-
-- **Schedule frequent breaks on long trips.** Stop every 2 hours or 100 miles.
-
-- **Do not drink alcohol.**Just one beer when someone is sleep-deprived mimics the effect of 2 or 3 when they’re well rested.
-
-- **Do not rely on caffeine to stay awake.** Sleep is the only proven remedy when someone is tired.
-
-### How does Uber receive reports that a driver is driving drowsy?
-
-Riders can contact customer support and report instances when their driver drove drowsy.
-(See “What is drowsy driving?” above for more information on what types of behaviors a rider may report.)
-
-### How does a rider let Uber know about the way a driver is driving?
-
-Uber is committed to helping every experience for riders and drivers feel safe, respectful, and positive.
-If a rider feels that their driver was driving in an unsafe manner during a trip, we ask them to let us know by reaching out to our customer support team [here](https://help.uber.com/riders/article/my-driver-drove-dangerously?nodeId=833301f6-392f-486a-b274-4d57db2c19aa) or in the Uber app.
-
-### What happens to the driver if a rider reports they were driving while drowsy?
-
-A complaint of drowsy driving may temporarily affect a driver’s access to the Driver app for 6 hours.
-Serious or repeated claims of drowsy driving can result in permanent loss of access to the Driver app.
-
-### Will a driver be affected by false rider reports?
-
-Our teams proactively review each report for signs of fraud.
-We are continually implementing new processes and technology to identify and discourage user fraud.
-Any report we find to be related to fraud would not affect a driver’s safety history or their status on the Driver app.
-Users who submit false information to Uber or otherwise engage in fraudulent activity violate Uber’s Community Guidelines and risk losing access to the Uber platform.
-
-*****For more information about the types of conduct that can cause a user to lose access to the Uber platform, read our [Community Guidelines](https://www.uber.com/legal/en/document/?name=general-community-guidelines&country=united-states&lang=en); [go here](https://www.uber.com/us/en/drive/safety/deactivations/) to understand why drivers and delivery people lose account access.
-
-**Note:**Our Community Guidelines apply to everyone who uses the Uber platform, including drivers, riders, delivery people, Uber Eats users, and merchants. Drivers and delivery people are independent third-party providers and not actual agents, ostensible agents, or employees of Uber.
-
-## Return to Legal Hub
 
 == doc: ev-data-sharing-terms ==
 title: Electric Vehicle Data Sharing Terms & Conditions
@@ -4158,7 +4073,7 @@ Uber does not sell Candidate personal data.
 #### COOKIES AND THIRD PARTY TECHNOLOGIES
 
 We may allow others to provide online audience measurement and analytics services for us, to serve advertisements on our behalf across the Internet, and to track and report on the performance of those advertisements.
-These entities may use cookies, web beacons, SDKs, and other technologies to identify your device when you visit our site, including[Uber’s Careers page](https://www.uber.com/us/en/careers/). For more information about these technologies and service providers, please refer to our[Cookie Policy](https://www.uber.com/legal/privacy/cookies/).
+These entities may use cookies, web beacons, SDKs, and other technologies to identify your device when you visit our site, including[Uber’s Careers page](https://www.uber.com/ve/en/careers/). For more information about these technologies and service providers, please refer to our[Cookie Policy](https://www.uber.com/legal/privacy/cookies/).
 
 #### CANDIDATE DATA RETENTION AND DELETION
 
@@ -6889,113 +6804,9 @@ This provision shall not affect the Severability and Survivability section of th
 ## Return to Legal Hub
 
 == doc: tos-drive-pass ==
-title: Drive Pass Agreement
+title: Tos Drive Pass
 --
-Select jurisdiction:
 
-United States
-
-Select language:
-
-English
-
-Last modified: 9/28/2020
-
-# Drive Pass Agreement
-
-This Drive Pass Agreement is between you and your company/business (“*you*”) and Uber Technologies, Inc., (“*Uber*”).
-
-You are also party to a Platform Access Agreement (“*your PAA*”) by and between you Uber.
-For the sake of clarity and depending on the context, references to “we,” “our” and “us” mean Uber.
-Capitalized terms used herein but not defined shall have the meanings ascribed to them in your PAA.
-This Drive Pass Agreement applies only to your provision of P2P Service in California.
-
-This Drive Pass Agreement governs your purchase and use of the “Drive Pass,” a product that allows you to pay a fixed amount upfront in exchange for not paying a separate, per-trip Service Fee for ride requests included in the Drive Pass.
-In connection with each purchase of a Drive Pass you will be presented with offers (described below). The offer selected in connection with your Drive Pass purchase is referred to as “your Offer”.
-
-By accepting this Drive Pass Agreement, or by purchasing the Drive Pass, you confirm that you have read, understand, and accept the provisions of this Drive Pass Agreement as well as of the terms of your Offer and intend to be bound by each of them (collectively, the “*Drive Pass Documents*”). Each Drive Pass Document is effective as of the date and time you accept it.
-
-### 1. Selecting an Offer.
-
-The Offer
-
-You may receive an offer in-app to purchase the Drive Pass which will apply to a set number of ride requests during a set period (“*Pass Period*”) and area (together, the “*Offer*”). There may be several Offers available through Drive Pass and each Offer may consist of different perks and may be subject to additional and different prices, conditions, policies, and restrictions.
-Please refer to your Offer for details and restrictions before purchasing Drive Pass.
-
-Ride Requests; No Cancellations or Refunds
-
-Every eligible ride request (see restrictions below) you receive after purchasing your Drive Pass counts as one ride request in your Drive Pass, whether you accept, cancel, or decline.
-Rider cancellations will not count as ride requests in your Drive Pass.
-
-The number of ride requests you receive will depend on where, when, and how often you drive and you should think about how often you plan to drive when deciding which Drive Pass to purchase.
-Purchasing the Drive Pass does not guarantee that you will receive any ride requests during the Pass Period and the purchase of the Drive Pass is non-transferable and non-refundable even if you do not receive the number of ride requests set forth in your Offer or decline or cancel those requests.
-Your Drive Pass will expire on the earlier of the date on which you have received the number of ride requests indicated in your Offer you accepted or the end of the Pass Period.
-You cannot pause or temporarily suspend your Drive Pass during the Pass Period.
-
-Restrictions
-
-- Unless otherwise stated in the Offer, Drive Pass can only be used with UberX and Uber Green trips in California.
-
-- Drive Pass may not be combined with driver promotions, including but not limited to quest and boost.
-
-- Deliveries via Uber, including with Uber Eats, Uber Connect, and Uber Direct, are not eligible for Drive Pass.
-
-- You may not have more than one active Drive Pass at a time.
-
-### 2. Drive Pass Price and Service Fee.
-
-Price
-
-Drive Pass can only be purchased using your balance in your Drive Wallet.
-Prices may vary week to week.
-When you purchase a Drive Pass, you will be charged the price specified in the Driver App (“*Drive Pass Price*”) and such Drive Pass Price will be immediately deducted from your Driver Wallet, which may include gratuities.
-In cases where your Driver Wallet balance becomes less than zero as a result of charging the Drive Pass Price, you agree that we may recoup the Drive Pass Price from your account immediately upon such balance being positive and that we may continue to recoup any positive balance in your Driver Wallet until the Drive Pass Price is paid in full.
-You will not be able to cash out until the Drive Pass Price has been paid in full.
-
-For example, if you have a negative balance of $50 after purchasing a Drive Pass, and you earn $25 the following day, then we will recoup the $25 immediately.
-The remaining $25 will be recouped as you earn more.
-
-Service Fee
-
-Drive Pass allows you to pay a fixed amount upfront in exchange for not paying a separate, per-trip Service Fee for ride requests included in Drive Pass.
-If you purchase a Drive Pass, then your payment of the Drive Pass Price will constitute your payment of the Service Fee for the ride requests included in the Drive Pass.
-As a result, you will not be charged any subsequent per-trip Service Fee for the ride requests included in the Drive Pass.
-For the avoidance of doubt, you will not be charged a fee to access our Platform.
-
-### 3. Changes to Drive Pass and this Drive Pass Agreement.
-
-You agree that Uber may cease offering Drive Pass or modify this Drive Pass Agreement at our discretion, at any time with notice.
-However, if you purchased a Drive Pass and Uber terminates offering Drive Pass or makes material changes to the Drive Pass Agreement that would impact your use of the Drive Pass while you have an active Drive Pass, then Uber will, as determined by Uber in its sole discretion, either: (a) provide you a pro rata refund of the Drive Pass Price based on the number of ride requests remaining in your Drive Pass at the time Uber terminates offering Drive Pass or (b) honor the terms of the Drive Pass Agreement before implementing the changes solely for the duration of the active Drive Pass.
-
-You also agree that Uber may terminate your Drive Pass and this Drive Pass Agreement during the Pass Period without notice if we determine in our sole discretion that a Material Breach or Violation has occurred.
-Uber will not provide any refund in cases where a Material Breach or Violation has occurred.
-
-### 4. Assignment.
-
-Uber may freely assign or transfer this Drive Pass Agreement or any of our rights or obligations with respect to any Drive Pass, in whole or in part, without your prior consent.
-You agree not to assign this Drive Pass Agreement or your Drive Pass, in whole or in part, without Uber’s prior written consent, and any attempted assignment without such consent is void.
-
-### 5. Limitation of Liability.
-
-IN ADDITION TO ANY OTHER LIMITATIONS IN THE DRIVE PASS AGREEMENT, UBER’S TOTAL LIABILITY, WHETHER IN CONTRACT, WARRANTY, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF DRIVE PASS, WILL NOT EXCEED THE DRIVE PASS PRICE OF THE LAST DRIVE PASS YOU PURCHASED.
-THIS LIMITATION OF LIABILITY WILL APPLY TO THE FULLEST EXTENT PERMITTED BY LAW AND WILL SURVIVE CANCELLATION OR TERMINATION OF YOUR DRIVE PASS OR THIS DRIVE PASS AGREEMENT.
-
-### 6. Other Applicable Agreements; Conflicts
-
-Upon acceptance, the Drive Pass Documents are incorporated by reference and a part of your PAA.
-Except where modified above, the remainder of the PAA shall remain unchanged.
-This Drive Pass Agreement replaces and supersedes any previous drive pass agreement that you have accepted.
-
-In addition to the Drive Pass Documents, each Drive Pass is also governed by the Agreement, including other applicable terms, conditions, policies, limitations and requirements set forth in the app or on the Uber website.
-Conflicts between the Drive Pass Documents and the Agreement shall be governed by Section 12.4 of the Agreement.
-
-To the extent of any conflict between this Drive Pass Agreement and the terms of your Offer, the terms of your Offer shall control with respect to such conflict.
-
-### 7. Contact Us.
-
-If you have questions regarding Drive Pass, you may [contact us by logging on to](https://help.uber.com/riders/section/uber-rewards?nodeId=b49f7fe3-2305-4fff-ac21-1780de0f1b35) [drivers.uber.com](https://auth.uber.com/login/session) [and navigating to the “Contact Us” section.](https://help.uber.com/riders/section/uber-rewards?nodeId=b49f7fe3-2305-4fff-ac21-1780de0f1b35)
-
-## Return to Legal Hub
 
 == doc: tos-evie ==
 title: Uber EVI Estimator Terms of Use
@@ -7274,64 +7085,9 @@ title: Tos Gift Cards
 
 
 == doc: tos-kid-account ==
-title: **Kid Account Terms of Use (Parent or Guardian)**
+title: Tos Kid Account
 --
-United States
 
-Select language:
-
-English
-
-Last modified: 10/13/2026
-
-These terms apply to the use of the Services by your child (10-12 years old), or by you in connection with your child.
-Terminology in these Kid Account Terms of Use that is not otherwise defined has the meanings in the[General Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=canada&lang=en).
-
-# **Kid Account Terms of Use (Parent or Guardian)**
-
-By creating an Uber account for your child (“Kid Account”), you attest that you have legal authority to act on your child’s behalf, and have conferred with any other parent or legal guardian of the child, if and where required.
-You attest that your child (referred to below as your “Kid”) is between the ages of 10 and 12. You acknowledge that Uber may, but is not obligated to, take reasonable steps to verify your Kid’s age and eligibility to use a Kid Account and your legal authority to act on behalf of your Kid.
-You acknowledge and understand Uber has no duty or obligation to confer with, or seek consent from, any other parent/guardian.
-You consent to Uber’s use of your Kid’s personal information with Uber, if and where required.
-If you have provided a phone number for your Kid in connection with their Kid Account, you agree that Uber may contact your Kid regarding their trip(s), such as sending trip notifications and updates, and facilitating the use or functionality of any safety features.
-If you choose not to provide a phone number for your Kid, you understand that the previously-listed functionalities will not be available.
-You also understand that should you wish for your Kid to no longer have a Kid Account, you are responsible for deleting or otherwise removing their account from your Uber Family profile.
-
-IMPORTANT: PLEASE BE ADVISED THAT THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use)APPLIES TO THIS AGREEMENT AND CONTAINS PROVISIONS THAT GOVERN HOW CLAIMS BETWEEN YOU AND YOUR KID, AND UBER, CAN BE BROUGHT, INCLUDING AN ARBITRATION AGREEMENT AND/OR REQUIREMENT.
-PLEASE REVIEW THE ARBITRATION AGREEMENT CAREFULLY, AS IT REQUIRES YOU AND YOUR KID TO RESOLVE ALL DISPUTES WITH UBER ON AN INDIVIDUAL BASIS AND, WITH LIMITED EXCEPTIONS, THROUGH FINAL AND BINDING ARBITRATION.
-BY ENTERING INTO THIS AGREEMENT, YOU EXPRESSLY ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTAND ALL OF THE TERMS OF THE[GENERAL TERMS OF USE](https://www.uber.com/legal/document/?name=general-terms-of-use)AND HAVE TAKEN TIME TO CONSIDER THE CONSEQUENCES OF THIS IMPORTANT DECISION FOR YOU AND YOUR KID.
-
-If you have provided a phone number for your Kid in connection with their Kid Account, you consent to Uber communicating directly with your Kid by phone call or messaging (e.g. text), including by automated means, in connection with their Kid Account.
-By providing a phone number for a third party in connection with your use of the Kids Account, you agree that the third party can receive communications at that number from Uber.
-
-Message and data rates may apply.
-You further understand and agree that there is no expectation of privacy as between you and your Kid with regard to information either of you provide to Uber.
-
-You agree that only you, adults who you designate to support pickup or dropoff, your Kid, and other minors aged 10-17 (with parental consent) may accompany your Kid on a trip using the Kid Account.
-You are fully responsible for ensuring that the Kid Account is only used for authorized purposes.
-You acknowledge that transportation involves inherent risks and that you are solely responsible for deciding whether it is appropriate for your Kid to travel unaccompanied or with adult guests, and for instructing your Kid on the safe use of Services.
-
-Your local jurisdiction may have laws and regulations governing when, where, or how your Kid may use the Uber App and Services.
-You understand you are responsible for knowing and obeying all laws or regulations that could impact your Kid’s use of their account and the Uber App.
-Your local jurisdiction may also have laws and regulations governing how Uber must respond in the event of an incident involving your Kid or their authorized adult guests, and you understand that Uber may be required to take certain actions, including mandatory reporting to designated authorities.
-
-Where allowed by local, provincial, state, and/or federal law and enabled in the Uber App, Uber may facilitate the use of certain safety features in connection with the Kid Account, which may include, livestreaming, audio and/or video recording on your Kid’s trips.
-By using the Kid Account, you consent to livestreaming and/or recording by drivers (using their phone, dashcams, Uber App, or other recording methods) on your Kid’s trips.
-This feature is not a substitute for your own supervision.
-You are responsible for familiarizing yourself and your Kid with the available Kid Account safety features and for enabling and using them as appropriate.
-Uber does not warrant that any livestreaming and/or recording feature will prevent, detect, or resolve any safety incident.
-
-You agree that you are financially responsible for your Kid’s Kid Account.
-You also agree to indemnify and hold harmless Uber for any and all conduct by your Kid, or those taking trips using the Kid Account, or any breach of these Kid Account Terms of Use.
-
-You acknowledge the[Privacy Notice](https://www.uber.com/global/en/privacy/uber-for-teens-privacy-notice/), which governs the use of your data, and the[Children and Teen’s Privacy Notice](https://www.uber.com/global/en/privacy/uber-for-teens-privacy-notice/), which governs the use of data of your Kid.
-You also acknowledge the[Community Guidelines](https://www.uber.com/legal/document/?name=general-community-guidelines), and understand that both your account and the Kid Account may be impacted if you or your Kid fails to adhere to those Guidelines or these Kid Account Terms of Use.
-You further understand that the[General Terms of Use](https://www.uber.com/legal/document/?name=general-terms-of-use)apply to your Kid’s use of the Uber Services and their Kid Account, including but not limited to the arbitration provisions therein.
-You also understand and agree that the[Uber Reserve Terms of Use](https://www.uber.com/legal/en/document/?name=uber-reserve-terms&country=united-states&lang=en)shall apply to you with respect to your use of the Kid Account.
-
-You acknowledge that if Uber has reason to believe that your Kid is not eligible to use a Kid Account or that the Kid Account is being used in violation of these Kid Account Terms of Use, the General Terms of Use, or applicable law, Uber may, in its sole discretion and without liability, suspend, restrict, disable, or terminate the Kid Account and delete associated data.
-
-## Return to Legal Hub
 
 == doc: tos-mobility-solutions ==
 title: MOBILITY SOLUTIONS SERVICES TERMS AND CONDITIONS
@@ -15472,9 +15228,31 @@ Notwithstanding Section 15, any arbitration conducted pursuant to the terms of t
 ## Return to Legal Hub
 
 == doc: uber-freight-instant-cashouts-terms ==
-title: Uber Freight Instant Cashouts Terms
+title: **Uber Freight Instant Cashouts Terms and Conditions**
 --
+Select jurisdiction:
 
+United States
+
+Select language:
+
+English
+
+Last modified: 8/13/2025
+
+# **Uber Freight Instant Cashouts Terms and Conditions**
+
+Uber Freight Instant Cashouts provides motor carriers (“Carriers”) contracted with Uber Freight LLC or its broker affiliates (“Uber Freight”) with the ability to choose to receive compensation for completed Selected Shipments (defined below) instantly in exchange for agreeing to a discount to the contractually agreed compensation amount (the “Instant Cashout Program”).
+
+By choosing to participate in the Instant Cashout Program, Carrier agrees to the following Instant Cashout Program terms and conditions:
+
+1. Election to Participate in Instant Cashouts. Carrier may indicate in the Uber Freight carrier app, web portal or similar electronic platform where such election is available (the “UF Platform”) if it wishes to select certain completed shipments (the “Selected Shipments”) to participate in the Instant Cashout Program.
+
+2. Discounted Amounts. With respect to Selected Shipments, Uber Freight agrees to pay to Carrier the carrier rate amount confirmed by Uber Freight, less a discount (the “Discounted Amount”) as indicated in the UF Platform. The discount amount is subject to change in Uber Freight’s discretion, and will be displayed in the UF Platform when the Carrier selects the Selected Shipments that will participate in the Instant Cashout Program.
+
+3. Instant Cashouts. Uber Freight will release payment of the Discounted Amount to Carrier immediately following Carrier’s confirmation of the Selected Loads it desires to participate in the Instant Cashout Program. Payment will be issued to the Carrier into the debit card or bank account indicated by the Carrier in the UF Platform.
+
+## Return to Legal Hub
 
 == doc: uber-freight-international-trading-terms ==
 title: UBER FREIGHT INTERNATIONAL INC. (UFI)
