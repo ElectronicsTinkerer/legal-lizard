@@ -97,7 +97,7 @@ Uber does not sell Candidate personal data.
 #### COOKIES AND THIRD PARTY TECHNOLOGIES
 
 We may allow others to provide online audience measurement and analytics services for us, to serve advertisements on our behalf across the Internet, and to track and report on the performance of those advertisements.
-These entities may use cookies, web beacons, SDKs, and other technologies to identify your device when you visit our site, including[Uber’s Careers page](https://www.uber.com/ve/en/careers/). For more information about these technologies and service providers, please refer to our[Cookie Policy](https://www.uber.com/legal/privacy/cookies/).
+These entities may use cookies, web beacons, SDKs, and other technologies to identify your device when you visit our site, including[Uber’s Careers page](https://www.uber.com/us/en/careers/). For more information about these technologies and service providers, please refer to our[Cookie Policy](https://www.uber.com/legal/privacy/cookies/).
 
 #### CANDIDATE DATA RETENTION AND DELETION
 
